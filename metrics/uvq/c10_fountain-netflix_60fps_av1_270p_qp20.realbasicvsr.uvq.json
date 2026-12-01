@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:27:19",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "compression": 3.968941020965576,
+  "content": 3.8816455364227296,
+  "distortion": 4.335720443725586,
+  "compression_content": 4.141732597351075,
+  "compression_distortion": 4.099283027648926,
+  "content_distortion": 4.505512714385986,
+  "compression_content_distortion": 4.46129732131958,
+  "uvq_score": 4.46129732131958
+}

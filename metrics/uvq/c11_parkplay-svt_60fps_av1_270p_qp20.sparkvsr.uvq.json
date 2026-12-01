@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:36:04",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "compression": 4.418233966827392,
+  "content": 3.6919235706329347,
+  "distortion": 4.6559093475341795,
+  "compression_content": 4.1875794410705565,
+  "compression_distortion": 4.695287418365479,
+  "content_distortion": 4.380822467803955,
+  "compression_content_distortion": 4.440239715576172,
+  "uvq_score": 4.440239715576172
+}

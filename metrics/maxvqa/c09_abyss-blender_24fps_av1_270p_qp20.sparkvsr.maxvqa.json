@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:39:31",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.sparkvsr.mkv",
+  "high quality vs low quality": 0.8011089419259502,
+  "good content vs bad content": 0.7463452615440407,
+  "organized composition vs chaotic composition": 0.536563042770205,
+  "vibrant color vs faded color": 0.7507823056509318,
+  "contrastive lighting vs gloomy lighting": 0.7303741026141068,
+  "consistent trajectory vs incoherent trajectory": 0.8634005673863351,
+  "good aesthetics vs bad aesthetics": 0.7545696855648659,
+  "sharp vs fuzzy": 0.8752437103305926,
+  "in-focus vs out-of-focus": 0.8385816924578101,
+  "noiseless vs noisy": 0.8701109933599956,
+  "clear-motion vs blurry-motion": 0.5471256415274182,
+  "stable vs shaky": 0.9577559501776896,
+  "well-exposed vs poorly-exposed": 0.8475123880778803,
+  "original vs compressed": 0.8335820622029086,
+  "fluent vs choppy": 0.807769548649726,
+  "clear vs severely degraded": 0.8045680756180781,
+  "overall_score": 0.7853371231161586
+}

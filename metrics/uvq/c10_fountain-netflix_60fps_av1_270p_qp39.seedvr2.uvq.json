@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:30:36",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.seedvr2.mkv",
+  "compression": 3.819585371017456,
+  "content": 3.48127703666687,
+  "distortion": 4.037003803253174,
+  "compression_content": 3.8383020877838137,
+  "compression_distortion": 3.930481767654419,
+  "content_distortion": 4.044293212890625,
+  "compression_content_distortion": 4.18528299331665,
+  "uvq_score": 4.18528299331665
+}

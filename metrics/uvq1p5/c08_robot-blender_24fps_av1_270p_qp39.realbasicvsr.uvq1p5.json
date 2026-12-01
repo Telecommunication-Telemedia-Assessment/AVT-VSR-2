@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:30:05",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.realbasicvsr.mkv",
+  "uvq1p5_score": 4.257345676422119,
+  "per_frame_scores": [
+    4.237833023071289,
+    4.2861175537109375,
+    4.25437068939209,
+    4.251061916351318
+  ],
+  "frame_indices": [
+    0,
+    24,
+    48,
+    72
+  ]
+}

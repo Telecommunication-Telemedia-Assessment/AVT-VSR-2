@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:08:22",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.dove.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 26.286968708025,
+  "min_score": 23.6094417572,
+  "max_score": 28.981098175,
+  "frame_scores": [
+    25.0766773224,
+    26.4362030029,
+    23.6094417572,
+    25.2080249786,
+    28.981098175,
+    24.9856338501,
+    28.3904685974,
+    27.6082019806
+  ],
+  "fps": 2
+}

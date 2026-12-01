@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:57:39",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.lanczos.mkv",
+  "compression": 3.7973219871521,
+  "content": 4.563515853881836,
+  "distortion": 3.773044967651367,
+  "compression_content": 4.013608360290528,
+  "compression_distortion": 3.7866418838500975,
+  "content_distortion": 3.4621392726898192,
+  "compression_content_distortion": 3.546220636367798,
+  "uvq_score": 3.546220636367798
+}

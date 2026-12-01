@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:41:06",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.lanczos.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 22.542759180075,
+  "min_score": 14.2022819519,
+  "max_score": 40.7311935425,
+  "frame_scores": [
+    40.7311935425,
+    18.2908649445,
+    18.6919822693,
+    18.9842414856,
+    14.2022819519,
+    22.6287155151,
+    22.7685852051,
+    24.0442085266
+  ],
+  "fps": 2
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:37:43",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.5218164995312691,
+  "lpips-vgg_min": 0.5143148899078369,
+  "lpips-vgg_max": 0.5279740691184998,
+  "num_frames": 8,
+  "frame_distances": [
+    0.5231097340583801,
+    0.516926109790802,
+    0.516294002532959,
+    0.5240557789802551,
+    0.5143148899078369,
+    0.5247066020965576,
+    0.5279740691184998,
+    0.5271508097648621
+  ]
+}

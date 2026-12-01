@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:30:21",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 34.809217453,
+  "min_score": 29.5493602753,
+  "max_score": 43.9003829956,
+  "frame_scores": [
+    29.7335681915,
+    29.5493602753,
+    43.9003829956,
+    39.4343910217,
+    30.1726379395,
+    34.0550765991,
+    38.4754066467,
+    33.1529159546
+  ],
+  "fps": 2
+}

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:10:22",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.flashvsr.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.6427016258239746
+}

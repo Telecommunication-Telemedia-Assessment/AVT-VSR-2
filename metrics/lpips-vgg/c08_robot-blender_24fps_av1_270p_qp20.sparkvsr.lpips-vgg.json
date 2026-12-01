@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 06:58:54",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.sparkvsr.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.4025765284895897,
+  "lpips-vgg_min": 0.3437635898590088,
+  "lpips-vgg_max": 0.43380627036094666,
+  "num_frames": 8,
+  "frame_distances": [
+    0.420828640460968,
+    0.3437635898590088,
+    0.407415509223938,
+    0.4100615978240967,
+    0.4048346281051636,
+    0.4048967957496643,
+    0.3950051963329315,
+    0.43380627036094666
+  ]
+}

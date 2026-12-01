@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:53:02",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp20.lanczos.mkv",
+  "high quality vs low quality": 0.3476036732828914,
+  "good content vs bad content": 0.3523929131755481,
+  "organized composition vs chaotic composition": 0.18496955007830654,
+  "vibrant color vs faded color": 0.5466418151345077,
+  "contrastive lighting vs gloomy lighting": 0.5162090005971255,
+  "consistent trajectory vs incoherent trajectory": 0.605220515625878,
+  "good aesthetics vs bad aesthetics": 0.38272596768075395,
+  "sharp vs fuzzy": 0.4292266480863288,
+  "in-focus vs out-of-focus": 0.37238275999668385,
+  "noiseless vs noisy": 0.478799121651391,
+  "clear-motion vs blurry-motion": 0.14459552370653445,
+  "stable vs shaky": 0.898792754600532,
+  "well-exposed vs poorly-exposed": 0.6103813537200568,
+  "original vs compressed": 0.4334166031258764,
+  "fluent vs choppy": 0.5727403971416988,
+  "clear vs severely degraded": 0.30810808013745955,
+  "overall_score": 0.4490129173588483
+}

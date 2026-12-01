@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:10:49",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp39.dove.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 25.9477847475,
+  "min_score": 22.88199124,
+  "max_score": 28.05052033,
+  "frame_scores": [
+    28.05052033,
+    25.91194733,
+    26.93037239,
+    27.41640003,
+    22.88199124,
+    26.82612481,
+    24.92961196,
+    24.63530989
+  ],
+  "fps": 2
+}

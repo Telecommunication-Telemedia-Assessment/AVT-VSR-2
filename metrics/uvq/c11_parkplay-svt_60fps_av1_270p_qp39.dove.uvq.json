@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:36:37",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp39.dove.mkv",
+  "compression": 4.212998294830323,
+  "content": 3.664225625991821,
+  "distortion": 4.231446170806885,
+  "compression_content": 4.116311550140381,
+  "compression_distortion": 4.321094989776611,
+  "content_distortion": 4.133309650421142,
+  "compression_content_distortion": 4.282636070251465,
+  "uvq_score": 4.282636070251465
+}

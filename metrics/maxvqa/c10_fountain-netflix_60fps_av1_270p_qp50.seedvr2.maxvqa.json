@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:07:21",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.seedvr2.mkv",
+  "high quality vs low quality": 0.640122477466523,
+  "good content vs bad content": 0.620230293203806,
+  "organized composition vs chaotic composition": 0.30477999252253407,
+  "vibrant color vs faded color": 0.7484333673706756,
+  "contrastive lighting vs gloomy lighting": 0.6898594064437984,
+  "consistent trajectory vs incoherent trajectory": 0.7626898310188408,
+  "good aesthetics vs bad aesthetics": 0.6419957833004327,
+  "sharp vs fuzzy": 0.7553603688850197,
+  "in-focus vs out-of-focus": 0.6206991827159936,
+  "noiseless vs noisy": 0.7816842456971774,
+  "clear-motion vs blurry-motion": 0.289440806568727,
+  "stable vs shaky": 0.9248110546921932,
+  "well-exposed vs poorly-exposed": 0.8030116610100672,
+  "original vs compressed": 0.7322293809177928,
+  "fluent vs choppy": 0.7572012807923352,
+  "clear vs severely degraded": 0.6311540555680362,
+  "overall_score": 0.6689814492608721
+}

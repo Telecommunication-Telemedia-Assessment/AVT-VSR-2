@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 20:55:21",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp50.swinir.mkv",
+  "uvq1p5_score": 4.10498046875,
+  "per_frame_scores": [
+    4.143156051635742,
+    4.128979682922363,
+    4.0729827880859375,
+    4.074802875518799
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

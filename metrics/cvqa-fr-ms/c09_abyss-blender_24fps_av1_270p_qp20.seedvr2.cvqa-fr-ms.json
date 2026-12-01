@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:16:20",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 4.221228871981927
+}

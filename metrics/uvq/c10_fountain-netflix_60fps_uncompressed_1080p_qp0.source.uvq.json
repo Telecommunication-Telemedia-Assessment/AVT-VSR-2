@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:34:09",
+  "distorted": "c10_fountain-netflix_60fps_uncompressed_1080p_qp0.source.mkv",
+  "compression": 3.846496057510376,
+  "content": 3.30694317817688,
+  "distortion": 4.438546371459961,
+  "compression_content": 3.7346263408660887,
+  "compression_distortion": 4.094060754776001,
+  "content_distortion": 4.145740985870361,
+  "compression_content_distortion": 4.044120979309082,
+  "uvq_score": 4.044120979309082
+}

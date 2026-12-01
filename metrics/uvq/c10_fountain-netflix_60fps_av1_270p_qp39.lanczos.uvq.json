@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:29:35",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.lanczos.mkv",
+  "compression": 2.9065008640289305,
+  "content": 3.195367860794067,
+  "distortion": 2.8960050106048585,
+  "compression_content": 3.0086859226226808,
+  "compression_distortion": 2.7733909606933596,
+  "content_distortion": 2.8643433094024657,
+  "compression_content_distortion": 2.947660970687866,
+  "uvq_score": 2.947660970687866
+}

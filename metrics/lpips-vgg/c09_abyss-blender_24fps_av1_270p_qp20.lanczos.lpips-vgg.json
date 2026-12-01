@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:13:53",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.36009354889392853,
+  "lpips-vgg_min": 0.356830358505249,
+  "lpips-vgg_max": 0.3634403944015503,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3618451952934265,
+    0.36142176389694214,
+    0.3611924350261688,
+    0.356830358505249,
+    0.35834071040153503,
+    0.35814911127090454,
+    0.35952842235565186,
+    0.3634403944015503
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:33:23",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "high quality vs low quality": 0.8607628597956678,
+  "good content vs bad content": 0.8508363972326167,
+  "organized composition vs chaotic composition": 0.7111215134628716,
+  "vibrant color vs faded color": 0.8405884870937436,
+  "contrastive lighting vs gloomy lighting": 0.7778834144982062,
+  "consistent trajectory vs incoherent trajectory": 0.8847725172809593,
+  "good aesthetics vs bad aesthetics": 0.8612083959329376,
+  "sharp vs fuzzy": 0.8980683451733888,
+  "in-focus vs out-of-focus": 0.8612186666052134,
+  "noiseless vs noisy": 0.9026766823523279,
+  "clear-motion vs blurry-motion": 0.6948480554563862,
+  "stable vs shaky": 0.9592434450341899,
+  "well-exposed vs poorly-exposed": 0.8924102560901518,
+  "original vs compressed": 0.879662575168536,
+  "fluent vs choppy": 0.8263834652975743,
+  "clear vs severely degraded": 0.8780684604520683,
+  "overall_score": 0.8487345960579276
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:25:41",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.realesrgan.mkv",
+  "high quality vs low quality": 0.8315468344615875,
+  "good content vs bad content": 0.8259610035584445,
+  "organized composition vs chaotic composition": 0.6348015329981277,
+  "vibrant color vs faded color": 0.8274602714137557,
+  "contrastive lighting vs gloomy lighting": 0.7647461947341172,
+  "consistent trajectory vs incoherent trajectory": 0.8668147353198054,
+  "good aesthetics vs bad aesthetics": 0.8373520446014974,
+  "sharp vs fuzzy": 0.8809268444702049,
+  "in-focus vs out-of-focus": 0.8316019889567837,
+  "noiseless vs noisy": 0.8890182412905538,
+  "clear-motion vs blurry-motion": 0.5361537132219354,
+  "stable vs shaky": 0.9520981196199854,
+  "well-exposed vs poorly-exposed": 0.8747724132171794,
+  "original vs compressed": 0.8615227952112815,
+  "fluent vs choppy": 0.8125979929762828,
+  "clear vs severely degraded": 0.8357803117977847,
+  "overall_score": 0.816447189865583
+}

@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-15 22:09:47",
+  "distorted": "c02_pumpkins-ntia_30fps_uncompressed_1080p_qp0.source.mkv",
+  "frame_numbers": [
+    7,
+    22,
+    37,
+    52,
+    67,
+    82,
+    97,
+    112
+  ],
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "metric": "dists",
+  "mean_score": -2.9802322387695312e-08,
+  "min_score": -1.1920928955078125e-07,
+  "max_score": 0.0,
+  "frame_scores": {
+    "7": -1.1920928955078125e-07,
+    "22": -1.1920928955078125e-07,
+    "37": 0.0,
+    "52": 0.0,
+    "67": 0.0,
+    "82": 0.0,
+    "97": 0.0,
+    "112": 0.0
+  },
+  "stride": 15
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:08:23",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "compression": 3.9066793441772463,
+  "content": 3.4838855266571045,
+  "distortion": 3.3240333557128907,
+  "compression_content": 3.742201328277588,
+  "compression_distortion": 3.6354673862457276,
+  "content_distortion": 3.201501226425171,
+  "compression_content_distortion": 3.5107858657836912,
+  "uvq_score": 3.5107858657836912
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:51:58",
+  "distorted": "c09_abyss-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 100.0,
+  "min_score": 100.0,
+  "max_score": 100.0,
+  "frame_scores": [
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0,
+    100.0
+  ],
+  "fps": 2
+}

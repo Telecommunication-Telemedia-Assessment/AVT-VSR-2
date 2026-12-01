@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:20:03",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp20.lanczos.mkv",
+  "high quality vs low quality": 0.6972719933805976,
+  "good content vs bad content": 0.678854211367898,
+  "organized composition vs chaotic composition": 0.4873721997421147,
+  "vibrant color vs faded color": 0.7319926407109899,
+  "contrastive lighting vs gloomy lighting": 0.7021169377933955,
+  "consistent trajectory vs incoherent trajectory": 0.8220744731047891,
+  "good aesthetics vs bad aesthetics": 0.6990389880729818,
+  "sharp vs fuzzy": 0.766442164056882,
+  "in-focus vs out-of-focus": 0.6671983382747638,
+  "noiseless vs noisy": 0.8060243133454481,
+  "clear-motion vs blurry-motion": 0.33785193852689693,
+  "stable vs shaky": 0.9488320442757096,
+  "well-exposed vs poorly-exposed": 0.8058248842922818,
+  "original vs compressed": 0.7307789897530924,
+  "fluent vs choppy": 0.7606373765620897,
+  "clear vs severely degraded": 0.6457025702593495,
+  "overall_score": 0.705500878969955
+}

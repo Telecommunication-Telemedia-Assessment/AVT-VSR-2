@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:31:44",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.realbasicvsr.mkv",
+  "high quality vs low quality": 0.6652921341704789,
+  "good content vs bad content": 0.6413845404480064,
+  "organized composition vs chaotic composition": 0.2738821980873669,
+  "vibrant color vs faded color": 0.7749445407296289,
+  "contrastive lighting vs gloomy lighting": 0.7092934448697016,
+  "consistent trajectory vs incoherent trajectory": 0.5909550472844998,
+  "good aesthetics vs bad aesthetics": 0.6676680749016035,
+  "sharp vs fuzzy": 0.8344287436219284,
+  "in-focus vs out-of-focus": 0.7520886485892656,
+  "noiseless vs noisy": 0.83936019813518,
+  "clear-motion vs blurry-motion": 0.330015887841858,
+  "stable vs shaky": 0.8687171112674771,
+  "well-exposed vs poorly-exposed": 0.7906926642818917,
+  "original vs compressed": 0.8080166129459178,
+  "fluent vs choppy": 0.5646991708546117,
+  "clear vs severely degraded": 0.6441293381667039,
+  "overall_score": 0.6722230222622576
+}

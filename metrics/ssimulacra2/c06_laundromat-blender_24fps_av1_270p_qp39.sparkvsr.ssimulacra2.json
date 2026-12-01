@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:37:30",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -13.1246450425,
+  "min_score": -26.03430589,
+  "max_score": 0.91908817,
+  "frame_scores": [
+    0.91908817,
+    0.5929279,
+    -6.84146903,
+    -15.41057576,
+    -17.40013192,
+    -17.29191594,
+    -23.53077787,
+    -26.03430589
+  ],
+  "fps": 2
+}

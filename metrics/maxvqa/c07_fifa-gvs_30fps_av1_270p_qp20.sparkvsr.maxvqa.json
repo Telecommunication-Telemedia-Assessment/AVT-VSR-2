@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:06:18",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.sparkvsr.mkv",
+  "high quality vs low quality": 0.7627018798791402,
+  "good content vs bad content": 0.7356701417523115,
+  "organized composition vs chaotic composition": 0.4481124721175185,
+  "vibrant color vs faded color": 0.7921333298268225,
+  "contrastive lighting vs gloomy lighting": 0.7432479054723367,
+  "consistent trajectory vs incoherent trajectory": 0.8272129487218821,
+  "good aesthetics vs bad aesthetics": 0.746384089652414,
+  "sharp vs fuzzy": 0.8543475508564837,
+  "in-focus vs out-of-focus": 0.7902666197536531,
+  "noiseless vs noisy": 0.8653238651163581,
+  "clear-motion vs blurry-motion": 0.4266134937105883,
+  "stable vs shaky": 0.9453187086608398,
+  "well-exposed vs poorly-exposed": 0.852132175291908,
+  "original vs compressed": 0.823755910827315,
+  "fluent vs choppy": 0.804546580012354,
+  "clear vs severely degraded": 0.7538492414138371,
+  "overall_score": 0.7607260570666102
+}

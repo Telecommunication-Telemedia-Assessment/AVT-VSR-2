@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:07:59",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp20.flashvsr.mkv",
+  "compression": 4.67999677658081,
+  "content": 4.771124744415284,
+  "distortion": 4.914843273162842,
+  "compression_content": 5.318515872955322,
+  "compression_distortion": 5.053092956542969,
+  "content_distortion": 5.28488302230835,
+  "compression_content_distortion": 5.3650538444519045,
+  "uvq_score": 5.3650538444519045
+}

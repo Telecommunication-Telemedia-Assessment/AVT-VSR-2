@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:12:49",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "high quality vs low quality": 0.8065872198578391,
+  "good content vs bad content": 0.8033294997390653,
+  "organized composition vs chaotic composition": 0.5240548262989985,
+  "vibrant color vs faded color": 0.8152637679920623,
+  "contrastive lighting vs gloomy lighting": 0.7576293410330478,
+  "consistent trajectory vs incoherent trajectory": 0.84147084038809,
+  "good aesthetics vs bad aesthetics": 0.7979771012318521,
+  "sharp vs fuzzy": 0.8739446587265789,
+  "in-focus vs out-of-focus": 0.8297436413183417,
+  "noiseless vs noisy": 0.8819575592761388,
+  "clear-motion vs blurry-motion": 0.48180820187929324,
+  "stable vs shaky": 0.9426200318029153,
+  "well-exposed vs poorly-exposed": 0.8582430896922745,
+  "original vs compressed": 0.8544357080358016,
+  "fluent vs choppy": 0.8152709846114199,
+  "clear vs severely degraded": 0.8111505526739873,
+  "overall_score": 0.7934679390348567
+}

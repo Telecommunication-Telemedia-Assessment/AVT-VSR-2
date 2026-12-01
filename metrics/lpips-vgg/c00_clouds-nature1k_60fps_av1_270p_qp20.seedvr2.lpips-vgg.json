@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:34:58",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.38692620396614075,
+  "lpips-vgg_min": 0.37462928891181946,
+  "lpips-vgg_max": 0.3941121995449066,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3941121995449066,
+    0.39269477128982544,
+    0.3897005319595337,
+    0.3846801817417145,
+    0.37462928891181946,
+    0.3783152997493744,
+    0.3881455063819885,
+    0.3931318521499634
+  ]
+}

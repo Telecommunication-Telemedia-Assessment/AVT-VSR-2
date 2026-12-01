@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:36:24",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 43.834026336662504,
+  "min_score": 38.9225540161,
+  "max_score": 52.872833252,
+  "frame_scores": [
+    38.9255523682,
+    52.872833252,
+    38.9225540161,
+    40.4248962402,
+    43.1376838684,
+    39.2686653137,
+    47.6393432617,
+    49.480682373
+  ],
+  "fps": 2
+}

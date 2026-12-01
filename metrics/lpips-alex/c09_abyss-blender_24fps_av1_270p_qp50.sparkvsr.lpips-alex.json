@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:26:54",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.23455697670578957,
+  "lpips-alex_min": 0.2293153703212738,
+  "lpips-alex_max": 0.2417139708995819,
+  "num_frames": 8,
+  "frame_distances": [
+    0.2417139708995819,
+    0.23809927701950073,
+    0.23579789698123932,
+    0.23123206198215485,
+    0.2304050624370575,
+    0.23177959024906158,
+    0.2293153703212738,
+    0.23811258375644684
+  ]
+}

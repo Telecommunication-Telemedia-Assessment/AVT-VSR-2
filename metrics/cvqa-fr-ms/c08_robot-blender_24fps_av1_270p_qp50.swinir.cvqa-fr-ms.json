@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:14:39",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.swinir.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 3.1867618284297277
+}

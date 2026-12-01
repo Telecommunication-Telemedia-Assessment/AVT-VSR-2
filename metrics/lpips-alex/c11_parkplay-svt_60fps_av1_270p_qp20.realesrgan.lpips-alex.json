@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:30:48",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.realesrgan.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.3579110726714134,
+  "lpips-alex_min": 0.34382155537605286,
+  "lpips-alex_max": 0.38223594427108765,
+  "num_frames": 8,
+  "frame_distances": [
+    0.34382155537605286,
+    0.36667507886886597,
+    0.36379462480545044,
+    0.38223594427108765,
+    0.367076575756073,
+    0.34607934951782227,
+    0.34605538845062256,
+    0.34755006432533264
+  ]
+}

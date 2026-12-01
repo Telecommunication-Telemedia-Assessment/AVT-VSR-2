@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:14:43",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp50.dove.mkv",
+  "compression": 4.257761096954345,
+  "content": 4.425398540496826,
+  "distortion": 4.498098468780517,
+  "compression_content": 4.889250946044922,
+  "compression_distortion": 4.780250453948975,
+  "content_distortion": 5.023146152496338,
+  "compression_content_distortion": 5.105264377593994,
+  "uvq_score": 5.105264377593994
+}

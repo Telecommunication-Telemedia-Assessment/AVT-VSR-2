@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:55:49",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -51.2037529025,
+  "min_score": -60.67598649,
+  "max_score": -48.21009997,
+  "frame_scores": [
+    -48.39418561,
+    -60.67598649,
+    -48.21009997,
+    -49.71688747,
+    -48.68166967,
+    -48.45988097,
+    -51.67368394,
+    -53.8176291
+  ],
+  "fps": 2
+}

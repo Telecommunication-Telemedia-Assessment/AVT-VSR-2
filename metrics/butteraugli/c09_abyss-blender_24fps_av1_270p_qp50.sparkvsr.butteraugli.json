@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:15:17",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 47.393750667575,
+  "min_score": 38.1959152222,
+  "max_score": 58.6756629944,
+  "frame_scores": [
+    41.7735519409,
+    38.1959152222,
+    58.6756629944,
+    42.0261383057,
+    42.7288970947,
+    49.6388053894,
+    51.7543029785,
+    54.3567314148
+  ],
+  "fps": 2
+}

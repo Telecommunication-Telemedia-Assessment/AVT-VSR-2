@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 05:35:01",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3013681657612324,
+  "lpips-vgg_min": 0.2876651883125305,
+  "lpips-vgg_max": 0.3211473226547241,
+  "num_frames": 8,
+  "frame_distances": [
+    0.30914080142974854,
+    0.3000014126300812,
+    0.2876651883125305,
+    0.2878319025039673,
+    0.29675960540771484,
+    0.29159221053123474,
+    0.3168068826198578,
+    0.3211473226547241
+  ]
+}

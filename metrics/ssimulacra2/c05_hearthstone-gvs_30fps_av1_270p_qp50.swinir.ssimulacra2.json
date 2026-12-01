@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:34:55",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp50.swinir.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -10.4395390325,
+  "min_score": -14.27616301,
+  "max_score": -5.70641988,
+  "frame_scores": [
+    -10.42079523,
+    -11.64930937,
+    -14.27616301,
+    -13.56522198,
+    -5.70641988,
+    -6.36933713,
+    -8.23637641,
+    -13.29268925
+  ],
+  "fps": 2
+}

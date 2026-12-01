@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:59:28",
+  "distorted": "c03_flower-nature1k_60fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.8586828959400654,
+  "good content vs bad content": 0.8455698113256878,
+  "organized composition vs chaotic composition": 0.6681313537270673,
+  "vibrant color vs faded color": 0.8426630535052695,
+  "contrastive lighting vs gloomy lighting": 0.7769826876156075,
+  "consistent trajectory vs incoherent trajectory": 0.8902759398586204,
+  "good aesthetics vs bad aesthetics": 0.855278515135176,
+  "sharp vs fuzzy": 0.8828313860852122,
+  "in-focus vs out-of-focus": 0.8184532854952584,
+  "noiseless vs noisy": 0.900882759718406,
+  "clear-motion vs blurry-motion": 0.6059441500036878,
+  "stable vs shaky": 0.9569274354066084,
+  "well-exposed vs poorly-exposed": 0.8877568269364426,
+  "original vs compressed": 0.855248631275497,
+  "fluent vs choppy": 0.8267255524736706,
+  "clear vs severely degraded": 0.8700315520950915,
+  "overall_score": 0.8338991147873357
+}

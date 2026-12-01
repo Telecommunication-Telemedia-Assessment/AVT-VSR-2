@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:21:57",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 53.6648812294,
+  "min_score": 45.3204536438,
+  "max_score": 72.2644119263,
+  "frame_scores": [
+    48.343208313,
+    55.2177429199,
+    72.2644119263,
+    54.0597419739,
+    45.3204536438,
+    48.1209487915,
+    51.1975326538,
+    54.795009613
+  ],
+  "fps": 2
+}

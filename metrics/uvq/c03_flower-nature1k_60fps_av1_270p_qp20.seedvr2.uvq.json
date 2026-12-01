@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:21:08",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.seedvr2.mkv",
+  "compression": 3.9245626449584963,
+  "content": 3.2763912677764893,
+  "distortion": 4.67151288986206,
+  "compression_content": 3.693529796600342,
+  "compression_distortion": 4.277682876586914,
+  "content_distortion": 4.437967681884766,
+  "compression_content_distortion": 4.1234794616699215,
+  "uvq_score": 4.1234794616699215
+}

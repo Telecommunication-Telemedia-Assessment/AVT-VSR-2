@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 08:01:52",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.flashvsr.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.49040140584111214,
+  "lpips-vgg_min": 0.4826093018054962,
+  "lpips-vgg_max": 0.5028269290924072,
+  "num_frames": 8,
+  "frame_distances": [
+    0.48333513736724854,
+    0.5028269290924072,
+    0.4913896918296814,
+    0.4953436553478241,
+    0.4898974895477295,
+    0.4826093018054962,
+    0.4870677590370178,
+    0.4907412827014923
+  ]
+}

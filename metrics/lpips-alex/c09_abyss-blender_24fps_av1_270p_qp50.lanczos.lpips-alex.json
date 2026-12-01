@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:26:36",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.lanczos.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.47002362459897995,
+  "lpips-alex_min": 0.4576611816883087,
+  "lpips-alex_max": 0.48043736815452576,
+  "num_frames": 8,
+  "frame_distances": [
+    0.48025062680244446,
+    0.48043736815452576,
+    0.4769397974014282,
+    0.47096580266952515,
+    0.4591899514198303,
+    0.4576611816883087,
+    0.4601200819015503,
+    0.4746241867542267
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:34:30",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp50.realesrgan.mkv",
+  "high quality vs low quality": 0.8413314786762818,
+  "good content vs bad content": 0.82007579696068,
+  "organized composition vs chaotic composition": 0.6083392362621878,
+  "vibrant color vs faded color": 0.8249558679670004,
+  "contrastive lighting vs gloomy lighting": 0.7688807850155377,
+  "consistent trajectory vs incoherent trajectory": 0.8749048681358336,
+  "good aesthetics vs bad aesthetics": 0.8352757622924443,
+  "sharp vs fuzzy": 0.8858354174273837,
+  "in-focus vs out-of-focus": 0.8284151259808258,
+  "noiseless vs noisy": 0.8939024057625101,
+  "clear-motion vs blurry-motion": 0.6167934718845892,
+  "stable vs shaky": 0.9583418671420321,
+  "well-exposed vs poorly-exposed": 0.8694041076856629,
+  "original vs compressed": 0.8658643244601655,
+  "fluent vs choppy": 0.8119754422776246,
+  "clear vs severely degraded": 0.8474654252594861,
+  "overall_score": 0.8219850864493903
+}

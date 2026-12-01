@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:11:56",
+  "distorted": "c04_cafe-avt8k_60fps_uncompressed_1080p_qp0.source.mkv",
+  "uvq1p5_score": 4.18794059753418,
+  "per_frame_scores": [
+    4.050002098083496,
+    4.081151962280273,
+    4.287811279296875,
+    4.332796096801758
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

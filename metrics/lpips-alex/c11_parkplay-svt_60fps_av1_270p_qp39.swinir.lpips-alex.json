@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:32:11",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.3975728936493397,
+  "lpips-alex_min": 0.3857807219028473,
+  "lpips-alex_max": 0.41147446632385254,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3857807219028473,
+    0.4048084020614624,
+    0.41147446632385254,
+    0.402645468711853,
+    0.3933688700199127,
+    0.39261072874069214,
+    0.3977692425251007,
+    0.3921252489089966
+  ]
+}

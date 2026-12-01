@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:24:03",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.lanczos.mkv",
+  "compression": 3.3350014686584473,
+  "content": 3.089640808105469,
+  "distortion": 3.5724254608154298,
+  "compression_content": 3.3292588710784914,
+  "compression_distortion": 3.5860435009002685,
+  "content_distortion": 3.397627592086792,
+  "compression_content_distortion": 3.389071989059448,
+  "uvq_score": 3.389071989059448
+}

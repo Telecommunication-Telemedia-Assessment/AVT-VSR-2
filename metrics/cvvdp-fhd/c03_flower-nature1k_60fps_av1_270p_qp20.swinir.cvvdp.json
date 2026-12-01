@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 21:36:11",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.swinir.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "scaling": "bicubic",
+  "version": "ColorVideoVDP v0.5.4",
+  "pix_per_deg": 37.84,
+  "lpeak": 200.0,
+  "lblack": 0.2,
+  "display": "standard_fhd",
+  "score": 8.8905
+}

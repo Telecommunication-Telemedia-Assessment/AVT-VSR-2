@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:32:19",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.realesrgan.mkv",
+  "high quality vs low quality": 0.8494139428502911,
+  "good content vs bad content": 0.8393304585224717,
+  "organized composition vs chaotic composition": 0.6827694186470296,
+  "vibrant color vs faded color": 0.8349553199378094,
+  "contrastive lighting vs gloomy lighting": 0.7724164123711289,
+  "consistent trajectory vs incoherent trajectory": 0.8837263004089537,
+  "good aesthetics vs bad aesthetics": 0.850162309758001,
+  "sharp vs fuzzy": 0.8838265035061617,
+  "in-focus vs out-of-focus": 0.8218720376751183,
+  "noiseless vs noisy": 0.8973448664240806,
+  "clear-motion vs blurry-motion": 0.6303730253907224,
+  "stable vs shaky": 0.957485616328849,
+  "well-exposed vs poorly-exposed": 0.88773625875758,
+  "original vs compressed": 0.8614764523200585,
+  "fluent vs choppy": 0.8194939161669776,
+  "clear vs severely degraded": 0.8644873377833615,
+  "overall_score": 0.8335543860530371
+}

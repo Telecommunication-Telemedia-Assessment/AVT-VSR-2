@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:12:29",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.dove.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 30.875811815275,
+  "min_score": 25.1809597015,
+  "max_score": 36.0360374451,
+  "frame_scores": [
+    34.3890113831,
+    25.1809597015,
+    27.4475975037,
+    25.6992301941,
+    31.6857070923,
+    33.2423934937,
+    36.0360374451,
+    33.3255577087
+  ],
+  "fps": 2
+}

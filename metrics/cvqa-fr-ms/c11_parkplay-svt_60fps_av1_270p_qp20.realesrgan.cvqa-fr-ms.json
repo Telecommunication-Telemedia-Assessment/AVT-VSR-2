@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:28:45",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.realesrgan.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 3.1811110910467817
+}

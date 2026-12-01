@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:35:51",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 1.9354031934842675
+}

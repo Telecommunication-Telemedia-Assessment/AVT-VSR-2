@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:38:30",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp20.dove.mkv",
+  "compression": 4.347507190704346,
+  "content": 4.273579788208008,
+  "distortion": 4.695335102081299,
+  "compression_content": 4.202367210388184,
+  "compression_distortion": 4.6066234588623045,
+  "content_distortion": 4.546594524383545,
+  "compression_content_distortion": 4.525147914886475,
+  "uvq_score": 4.525147914886475
+}

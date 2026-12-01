@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:22:51",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.swinir.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 54.632989406600004,
+  "min_score": 45.3979454041,
+  "max_score": 62.0680885315,
+  "frame_scores": [
+    49.9284896851,
+    60.2861824036,
+    60.4230995178,
+    62.0680885315,
+    45.3979454041,
+    49.2331809998,
+    55.1495170593,
+    54.5774116516
+  ],
+  "fps": 2
+}

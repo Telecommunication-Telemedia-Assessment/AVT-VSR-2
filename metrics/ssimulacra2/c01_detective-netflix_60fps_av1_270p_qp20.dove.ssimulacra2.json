@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:13:50",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.dove.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 33.075011214999996,
+  "min_score": 31.70587993,
+  "max_score": 34.40665843,
+  "frame_scores": [
+    33.0773576,
+    32.61482871,
+    32.17347582,
+    31.70587993,
+    33.16389846,
+    33.54677917,
+    33.9112116,
+    34.40665843
+  ],
+  "fps": 2
+}

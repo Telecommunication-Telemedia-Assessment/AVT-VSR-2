@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:32:34",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.dove.mkv",
+  "high quality vs low quality": 0.7213454001806708,
+  "good content vs bad content": 0.6979631514876928,
+  "organized composition vs chaotic composition": 0.46513568303898895,
+  "vibrant color vs faded color": 0.7348824055569617,
+  "contrastive lighting vs gloomy lighting": 0.7128518561286962,
+  "consistent trajectory vs incoherent trajectory": 0.821412513134002,
+  "good aesthetics vs bad aesthetics": 0.7046795977283903,
+  "sharp vs fuzzy": 0.8036285052763933,
+  "in-focus vs out-of-focus": 0.7265941462788252,
+  "noiseless vs noisy": 0.8068716299485849,
+  "clear-motion vs blurry-motion": 0.3829167163290636,
+  "stable vs shaky": 0.9519521606450352,
+  "well-exposed vs poorly-exposed": 0.8340930538906999,
+  "original vs compressed": 0.7693091565511032,
+  "fluent vs choppy": 0.7897251949022754,
+  "clear vs severely degraded": 0.691756176150927,
+  "overall_score": 0.7259448342017693
+}

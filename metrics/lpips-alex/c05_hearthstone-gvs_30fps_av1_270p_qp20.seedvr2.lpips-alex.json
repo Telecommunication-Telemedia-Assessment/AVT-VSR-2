@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:16:14",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.103374850936234,
+  "lpips-alex_min": 0.09880129992961884,
+  "lpips-alex_max": 0.11032851785421371,
+  "num_frames": 8,
+  "frame_distances": [
+    0.09978915005922318,
+    0.10603674501180649,
+    0.10951752960681915,
+    0.10054056346416473,
+    0.09880129992961884,
+    0.09959574043750763,
+    0.10238926112651825,
+    0.11032851785421371
+  ]
+}

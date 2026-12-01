@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:00:07",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.flashvsr.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 3.2901455539456124
+}

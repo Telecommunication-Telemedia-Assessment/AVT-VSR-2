@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:06:37",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp39.flashvsr.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 33.3618474006875,
+  "min_score": 28.5804862976,
+  "max_score": 39.9184417725,
+  "frame_scores": [
+    30.7865028381,
+    28.5804862976,
+    33.0130386353,
+    30.0504264832,
+    33.8687553406,
+    39.9184417725,
+    31.6804542542,
+    38.996673584
+  ],
+  "fps": 2
+}

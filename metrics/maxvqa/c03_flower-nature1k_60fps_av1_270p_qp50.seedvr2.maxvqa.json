@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:56:51",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp50.seedvr2.mkv",
+  "high quality vs low quality": 0.839665571752858,
+  "good content vs bad content": 0.815866356595701,
+  "organized composition vs chaotic composition": 0.6236505760453234,
+  "vibrant color vs faded color": 0.8344126716496997,
+  "contrastive lighting vs gloomy lighting": 0.7760745857469894,
+  "consistent trajectory vs incoherent trajectory": 0.8827005517199756,
+  "good aesthetics vs bad aesthetics": 0.8247089030244884,
+  "sharp vs fuzzy": 0.8612086824727907,
+  "in-focus vs out-of-focus": 0.7919048893121321,
+  "noiseless vs noisy": 0.875755917085383,
+  "clear-motion vs blurry-motion": 0.5298122858823612,
+  "stable vs shaky": 0.9542029839977318,
+  "well-exposed vs poorly-exposed": 0.8775916675074379,
+  "original vs compressed": 0.8273392224963491,
+  "fluent vs choppy": 0.824951894820427,
+  "clear vs severely degraded": 0.8432615824293521,
+  "overall_score": 0.8114442714086875
+}

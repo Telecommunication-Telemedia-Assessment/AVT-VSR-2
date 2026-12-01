@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:05:39",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.seedvr2.mkv",
+  "high quality vs low quality": 0.7614394141348881,
+  "good content vs bad content": 0.7713224737573602,
+  "organized composition vs chaotic composition": 0.4882112892659024,
+  "vibrant color vs faded color": 0.7831923395646404,
+  "contrastive lighting vs gloomy lighting": 0.7360651022304527,
+  "consistent trajectory vs incoherent trajectory": 0.8414815526182281,
+  "good aesthetics vs bad aesthetics": 0.7613306556351102,
+  "sharp vs fuzzy": 0.8413486908867662,
+  "in-focus vs out-of-focus": 0.7794071669801977,
+  "noiseless vs noisy": 0.8545224891240663,
+  "clear-motion vs blurry-motion": 0.4089595329725523,
+  "stable vs shaky": 0.9497651667555572,
+  "well-exposed vs poorly-exposed": 0.8450578445352765,
+  "original vs compressed": 0.8108304601737293,
+  "fluent vs choppy": 0.799415439387055,
+  "clear vs severely degraded": 0.7553535795295846,
+  "overall_score": 0.7617314498469605
+}

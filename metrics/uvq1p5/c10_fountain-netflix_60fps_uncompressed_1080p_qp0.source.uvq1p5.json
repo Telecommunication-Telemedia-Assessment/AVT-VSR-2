@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:43:18",
+  "distorted": "c10_fountain-netflix_60fps_uncompressed_1080p_qp0.source.mkv",
+  "uvq1p5_score": 4.036619186401367,
+  "per_frame_scores": [
+    4.0413360595703125,
+    4.036171913146973,
+    4.07190465927124,
+    3.9970650672912598
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

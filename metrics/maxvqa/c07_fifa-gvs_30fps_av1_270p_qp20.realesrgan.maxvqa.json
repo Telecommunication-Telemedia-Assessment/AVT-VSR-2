@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:04:57",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.realesrgan.mkv",
+  "high quality vs low quality": 0.7078983679321598,
+  "good content vs bad content": 0.6963190754735835,
+  "organized composition vs chaotic composition": 0.38085283823585336,
+  "vibrant color vs faded color": 0.758803330200526,
+  "contrastive lighting vs gloomy lighting": 0.6978904329452764,
+  "consistent trajectory vs incoherent trajectory": 0.7932924214765777,
+  "good aesthetics vs bad aesthetics": 0.6959581194893832,
+  "sharp vs fuzzy": 0.8336793265841796,
+  "in-focus vs out-of-focus": 0.7664254123914652,
+  "noiseless vs noisy": 0.8503981679411325,
+  "clear-motion vs blurry-motion": 0.3897226796351181,
+  "stable vs shaky": 0.936348436985906,
+  "well-exposed vs poorly-exposed": 0.8322708059579741,
+  "original vs compressed": 0.7982628886123573,
+  "fluent vs choppy": 0.7796024537654961,
+  "clear vs severely degraded": 0.7149941968609141,
+  "overall_score": 0.727044934655494
+}

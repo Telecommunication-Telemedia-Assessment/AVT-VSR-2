@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:08:21",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.flashvsr.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 65.6291971206625,
+  "min_score": 51.9435195923,
+  "max_score": 93.2177429199,
+  "frame_scores": [
+    56.2310562134,
+    65.9161682129,
+    68.0292434692,
+    61.6587371826,
+    93.2177429199,
+    51.9435195923,
+    71.1500244141,
+    56.8870849609
+  ],
+  "fps": 2
+}

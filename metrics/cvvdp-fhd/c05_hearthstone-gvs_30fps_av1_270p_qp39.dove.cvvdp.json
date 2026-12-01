@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 23:37:07",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp39.dove.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "scaling": "bicubic",
+  "version": "ColorVideoVDP v0.5.4",
+  "pix_per_deg": 37.84,
+  "lpeak": 200.0,
+  "lblack": 0.2,
+  "display": "standard_fhd",
+  "score": 7.2435
+}

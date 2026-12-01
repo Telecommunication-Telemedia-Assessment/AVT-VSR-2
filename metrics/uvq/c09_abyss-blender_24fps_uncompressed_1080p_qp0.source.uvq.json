@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:25:44",
+  "distorted": "c09_abyss-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "compression": 4.600780773162842,
+  "content": 4.099396657943726,
+  "distortion": 4.950363826751709,
+  "compression_content": 4.453818321228027,
+  "compression_distortion": 4.82857027053833,
+  "content_distortion": 4.563419818878174,
+  "compression_content_distortion": 4.5422872543334964,
+  "uvq_score": 4.5422872543334964
+}

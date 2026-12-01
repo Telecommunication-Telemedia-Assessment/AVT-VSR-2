@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:09:36",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.seedvr2.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 32.355292558675,
+  "min_score": 29.1161804199,
+  "max_score": 35.9558067322,
+  "frame_scores": [
+    33.2204208374,
+    30.9478416443,
+    29.1161804199,
+    35.9558067322,
+    35.2307281494,
+    32.0722732544,
+    29.6886806488,
+    32.610408783
+  ],
+  "fps": 2
+}

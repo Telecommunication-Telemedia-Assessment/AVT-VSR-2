@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:14:27",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 56.2710571289,
+  "min_score": 52.5691604614,
+  "max_score": 58.9409713745,
+  "frame_scores": [
+    55.235534668,
+    57.5304031372,
+    56.8619003296,
+    54.5570640564,
+    56.8063430786,
+    52.5691604614,
+    57.6670799255,
+    58.9409713745
+  ],
+  "fps": 2
+}

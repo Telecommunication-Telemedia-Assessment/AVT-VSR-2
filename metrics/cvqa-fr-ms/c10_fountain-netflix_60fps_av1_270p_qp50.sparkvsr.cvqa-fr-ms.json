@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:26:53",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 1.8119296956370239
+}

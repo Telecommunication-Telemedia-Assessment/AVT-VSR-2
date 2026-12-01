@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:13:42",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.sparkvsr.mkv",
+  "compression": 4.851970100402832,
+  "content": 4.773029804229736,
+  "distortion": 4.9812370300292965,
+  "compression_content": 5.354615688323975,
+  "compression_distortion": 5.14640474319458,
+  "content_distortion": 5.055463027954102,
+  "compression_content_distortion": 5.246163845062256,
+  "uvq_score": 5.246163845062256
+}

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:23:00",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 2.3476600329217447
+}

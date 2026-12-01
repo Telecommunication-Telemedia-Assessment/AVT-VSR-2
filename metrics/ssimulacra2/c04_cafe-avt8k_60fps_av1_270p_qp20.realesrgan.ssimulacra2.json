@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:27:27",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.realesrgan.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 1.65733691375,
+  "min_score": -2.33358157,
+  "max_score": 3.62249734,
+  "frame_scores": [
+    3.62249734,
+    3.55891998,
+    1.32427148,
+    0.38631817,
+    2.85892241,
+    2.23424642,
+    -2.33358157,
+    1.60710108
+  ],
+  "fps": 2
+}

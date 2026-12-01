@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:27:34",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.3276156783103943,
+  "lpips-alex_min": 0.3177248239517212,
+  "lpips-alex_max": 0.3349979519844055,
+  "num_frames": 8,
+  "frame_distances": [
+    0.33027559518814087,
+    0.32778698205947876,
+    0.33223146200180054,
+    0.32179710268974304,
+    0.3177248239517212,
+    0.3252601623535156,
+    0.33085134625434875,
+    0.3349979519844055
+  ]
+}

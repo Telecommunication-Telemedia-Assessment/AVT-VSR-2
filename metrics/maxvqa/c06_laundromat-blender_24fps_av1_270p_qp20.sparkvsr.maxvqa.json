@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:50:48",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.sparkvsr.mkv",
+  "high quality vs low quality": 0.8312768060443972,
+  "good content vs bad content": 0.8234107170007621,
+  "organized composition vs chaotic composition": 0.5368994624521004,
+  "vibrant color vs faded color": 0.8339695065093933,
+  "contrastive lighting vs gloomy lighting": 0.772426403157452,
+  "consistent trajectory vs incoherent trajectory": 0.8428133843588743,
+  "good aesthetics vs bad aesthetics": 0.8219886957361441,
+  "sharp vs fuzzy": 0.8866037106810237,
+  "in-focus vs out-of-focus": 0.8314048201011146,
+  "noiseless vs noisy": 0.8849896739174947,
+  "clear-motion vs blurry-motion": 0.4782648987243784,
+  "stable vs shaky": 0.9381577118122796,
+  "well-exposed vs poorly-exposed": 0.8810977779152189,
+  "original vs compressed": 0.8636132081522658,
+  "fluent vs choppy": 0.819835221799721,
+  "clear vs severely degraded": 0.8267222356916285,
+  "overall_score": 0.8045921396283905
+}

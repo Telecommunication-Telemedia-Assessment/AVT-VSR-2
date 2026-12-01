@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:13:06",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.30859455466270447,
+  "lpips-alex_min": 0.2953453063964844,
+  "lpips-alex_max": 0.32028061151504517,
+  "num_frames": 8,
+  "frame_distances": [
+    0.2953453063964844,
+    0.30830636620521545,
+    0.30035141110420227,
+    0.3164862394332886,
+    0.3060886263847351,
+    0.30553653836250305,
+    0.32028061151504517,
+    0.31636133790016174
+  ]
+}

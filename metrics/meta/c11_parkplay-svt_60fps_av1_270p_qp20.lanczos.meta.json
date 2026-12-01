@@ -1,0 +1,23 @@
+{
+  "file": "c11_parkplay-svt_60fps_av1_270p_qp20.lanczos.mkv",
+  "name": "c11_parkplay-svt_60fps_av1_270p_qp20.lanczos",
+  "timestamp": "2026-06-15 16:03:42",
+  "width": 1920,
+  "height": 1080,
+  "framerate": 60.0,
+  "avg_framerate": 60.0,
+  "timebase": "1/1000",
+  "pixel_format": "yuv420p",
+  "color_space": "bt709",
+  "color_transfer": "bt709",
+  "color_primaries": "bt709",
+  "bit_depth": 8.0,
+  "color_range": "tv",
+  "codec": "ffv1",
+  "codec_name": "FFmpeg video codec #1",
+  "encoder": "Lavc62.28.101 ffv1",
+  "format": "matroska,webm",
+  "filesize": 150606768,
+  "bitrate": 301213536,
+  "duration": 4.0
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:49:07",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -10.14846616625,
+  "min_score": -16.89377841,
+  "max_score": -3.35598702,
+  "frame_scores": [
+    -16.89377841,
+    -16.17732332,
+    -12.8557273,
+    -3.35598702,
+    -5.16780566,
+    -6.39513814,
+    -6.36227738,
+    -13.9796921
+  ],
+  "fps": 2
+}

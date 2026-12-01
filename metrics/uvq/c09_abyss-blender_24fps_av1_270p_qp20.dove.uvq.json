@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:17:31",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.dove.mkv",
+  "compression": 4.566893863677978,
+  "content": 3.9960606575012205,
+  "distortion": 4.724787807464599,
+  "compression_content": 4.416448879241943,
+  "compression_distortion": 4.704697608947754,
+  "content_distortion": 4.4369025230407715,
+  "compression_content_distortion": 4.469849395751953,
+  "uvq_score": 4.469849395751953
+}

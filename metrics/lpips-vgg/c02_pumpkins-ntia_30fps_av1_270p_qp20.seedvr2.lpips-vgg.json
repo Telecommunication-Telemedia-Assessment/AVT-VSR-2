@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 05:10:04",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.1884155347943306,
+  "lpips-vgg_min": 0.18290039896965027,
+  "lpips-vgg_max": 0.1973239779472351,
+  "num_frames": 8,
+  "frame_distances": [
+    0.18535298109054565,
+    0.1855541616678238,
+    0.18290039896965027,
+    0.18360766768455505,
+    0.18581536412239075,
+    0.19109490513801575,
+    0.1956748217344284,
+    0.1973239779472351
+  ]
+}

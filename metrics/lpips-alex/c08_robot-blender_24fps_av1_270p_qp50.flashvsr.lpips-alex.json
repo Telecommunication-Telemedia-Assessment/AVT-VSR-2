@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:24:24",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.flashvsr.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.33172646164894104,
+  "lpips-alex_min": 0.30570513010025024,
+  "lpips-alex_max": 0.36551928520202637,
+  "num_frames": 8,
+  "frame_distances": [
+    0.36551928520202637,
+    0.3479834198951721,
+    0.32708021998405457,
+    0.3122577667236328,
+    0.30752891302108765,
+    0.30570513010025024,
+    0.35130786895751953,
+    0.33642908930778503
+  ]
+}

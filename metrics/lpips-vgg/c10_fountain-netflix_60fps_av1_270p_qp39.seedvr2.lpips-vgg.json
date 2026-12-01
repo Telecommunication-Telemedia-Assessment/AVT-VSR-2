@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:40:01",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.seedvr2.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.4440852776169777,
+  "lpips-vgg_min": 0.4352969527244568,
+  "lpips-vgg_max": 0.45935124158859253,
+  "num_frames": 8,
+  "frame_distances": [
+    0.45935124158859253,
+    0.43837106227874756,
+    0.44535934925079346,
+    0.4352969527244568,
+    0.4399123787879944,
+    0.44429904222488403,
+    0.43833014369010925,
+    0.45176205039024353
+  ]
+}

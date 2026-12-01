@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:07:16",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.seedvr2.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 43.952645301825,
+  "min_score": 33.2274551392,
+  "max_score": 51.3401374817,
+  "frame_scores": [
+    40.8427429199,
+    38.3290596008,
+    45.2564315796,
+    51.3401374817,
+    33.2274551392,
+    46.8446426392,
+    45.6031990051,
+    50.1774940491
+  ],
+  "fps": 2
+}

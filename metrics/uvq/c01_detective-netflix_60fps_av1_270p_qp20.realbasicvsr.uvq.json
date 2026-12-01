@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 18:57:33",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "compression": 4.195925998687744,
+  "content": 4.650806617736817,
+  "distortion": 4.7248022079467775,
+  "compression_content": 4.622887992858887,
+  "compression_distortion": 4.594939422607422,
+  "content_distortion": 4.462104415893554,
+  "compression_content_distortion": 4.533893299102783,
+  "uvq_score": 4.533893299102783
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:09:31",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.2727717310190201,
+  "lpips-alex_min": 0.26702094078063965,
+  "lpips-alex_max": 0.28418484330177307,
+  "num_frames": 8,
+  "frame_distances": [
+    0.26702094078063965,
+    0.26866015791893005,
+    0.26825860142707825,
+    0.2737550437450409,
+    0.27042490243911743,
+    0.27625128626823425,
+    0.27361807227134705,
+    0.28418484330177307
+  ]
+}

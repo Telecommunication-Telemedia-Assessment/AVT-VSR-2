@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:11:01",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 20.4676260948125,
+  "min_score": 19.9367389679,
+  "max_score": 20.6817264557,
+  "frame_scores": [
+    20.3426265717,
+    19.9367389679,
+    20.3713417053,
+    20.3857898712,
+    20.6741085052,
+    20.6745967865,
+    20.674079895,
+    20.6817264557
+  ],
+  "fps": 2
+}

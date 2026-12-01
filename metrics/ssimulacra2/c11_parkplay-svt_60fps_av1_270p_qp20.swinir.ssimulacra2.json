@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:00:13",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.swinir.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -32.00581367875,
+  "min_score": -35.58110116,
+  "max_score": -27.77612203,
+  "frame_scores": [
+    -29.3402343,
+    -29.64902669,
+    -32.76047783,
+    -33.04348938,
+    -27.77612203,
+    -35.58110116,
+    -33.97444307,
+    -33.92161497
+  ],
+  "fps": 2
+}

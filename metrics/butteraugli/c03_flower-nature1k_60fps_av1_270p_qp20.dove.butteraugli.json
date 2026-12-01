@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:24:35",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.dove.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 24.1180779933875,
+  "min_score": 19.2315940857,
+  "max_score": 28.3756790161,
+  "frame_scores": [
+    26.604719162,
+    25.6465702057,
+    22.1433601379,
+    19.2315940857,
+    28.3756790161,
+    23.9509220123,
+    27.348695755,
+    19.6430835724
+  ],
+  "fps": 2
+}

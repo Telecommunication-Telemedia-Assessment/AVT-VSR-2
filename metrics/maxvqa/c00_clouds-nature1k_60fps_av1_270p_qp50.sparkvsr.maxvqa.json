@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:53:49",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "high quality vs low quality": 0.7943763409280308,
+  "good content vs bad content": 0.7528508919177725,
+  "organized composition vs chaotic composition": 0.5589279578196225,
+  "vibrant color vs faded color": 0.764186272162071,
+  "contrastive lighting vs gloomy lighting": 0.7434377514119774,
+  "consistent trajectory vs incoherent trajectory": 0.862120620258856,
+  "good aesthetics vs bad aesthetics": 0.76741920250248,
+  "sharp vs fuzzy": 0.8438482938502887,
+  "in-focus vs out-of-focus": 0.7973289884822635,
+  "noiseless vs noisy": 0.827832368919265,
+  "clear-motion vs blurry-motion": 0.5347108554498563,
+  "stable vs shaky": 0.9581241493529232,
+  "well-exposed vs poorly-exposed": 0.8642234627939507,
+  "original vs compressed": 0.7937687379058616,
+  "fluent vs choppy": 0.7911125141773462,
+  "clear vs severely degraded": 0.7780027832039524,
+  "overall_score": 0.7770169494460322
+}

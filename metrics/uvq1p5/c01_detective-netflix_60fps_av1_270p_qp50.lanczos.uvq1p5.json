@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 20:54:14",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp50.lanczos.mkv",
+  "uvq1p5_score": 3.1862738132476807,
+  "per_frame_scores": [
+    3.2098371982574463,
+    3.203748941421509,
+    3.13887619972229,
+    3.1926329135894775
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

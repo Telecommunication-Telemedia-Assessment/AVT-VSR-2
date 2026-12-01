@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:48:23",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.flashvsr.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -38.86523297125,
+  "min_score": -41.9195448,
+  "max_score": -35.57986097,
+  "frame_scores": [
+    -41.9195448,
+    -41.60055487,
+    -40.51500383,
+    -35.57986097,
+    -35.74380135,
+    -37.3705422,
+    -37.18854413,
+    -41.00401162
+  ],
+  "fps": 2
+}

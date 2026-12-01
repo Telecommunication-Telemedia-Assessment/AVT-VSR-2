@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:07:35",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.dove.mkv",
+  "compression": 4.133985614776611,
+  "content": 3.7121678829193114,
+  "distortion": 4.146717262268067,
+  "compression_content": 4.143774223327637,
+  "compression_distortion": 4.271404457092285,
+  "content_distortion": 4.02219033241272,
+  "compression_content_distortion": 4.192053318023682,
+  "uvq_score": 4.192053318023682
+}

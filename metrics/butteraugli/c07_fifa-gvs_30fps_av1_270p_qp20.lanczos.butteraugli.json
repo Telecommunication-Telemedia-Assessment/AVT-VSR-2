@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:57:31",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 22.2249121666,
+  "min_score": 22.0627441406,
+  "max_score": 22.3926353455,
+  "frame_scores": [
+    22.3522930145,
+    22.3859806061,
+    22.3926353455,
+    22.3555297852,
+    22.0627441406,
+    22.1106472015,
+    22.0632839203,
+    22.0761833191
+  ],
+  "fps": 2
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:24:54",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.flashvsr.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 39.0246028900125,
+  "min_score": 29.3316955566,
+  "max_score": 53.3178863525,
+  "frame_scores": [
+    30.8364753723,
+    33.2172584534,
+    29.3316955566,
+    40.120262146,
+    41.4049530029,
+    53.3178863525,
+    42.2281570435,
+    41.7401351929
+  ],
+  "fps": 2
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:55:31",
+  "distorted": "c00_clouds-nature1k_60fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.6400242747370102,
+  "good content vs bad content": 0.5803507616292833,
+  "organized composition vs chaotic composition": 0.40079426825428427,
+  "vibrant color vs faded color": 0.6769647985805319,
+  "contrastive lighting vs gloomy lighting": 0.673391147329129,
+  "consistent trajectory vs incoherent trajectory": 0.7894849016354167,
+  "good aesthetics vs bad aesthetics": 0.609269853529017,
+  "sharp vs fuzzy": 0.7167541946085132,
+  "in-focus vs out-of-focus": 0.6584819934764722,
+  "noiseless vs noisy": 0.7089520920309026,
+  "clear-motion vs blurry-motion": 0.3358368825762235,
+  "stable vs shaky": 0.9479598107428042,
+  "well-exposed vs poorly-exposed": 0.7936861183401883,
+  "original vs compressed": 0.6943804443677485,
+  "fluent vs choppy": 0.7491276993741686,
+  "clear vs severely degraded": 0.6093583545978435,
+  "overall_score": 0.661551099738096
+}

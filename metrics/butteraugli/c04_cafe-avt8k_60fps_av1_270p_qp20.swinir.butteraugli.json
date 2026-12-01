@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:36:47",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.swinir.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 43.94027900695,
+  "min_score": 38.6639251709,
+  "max_score": 48.4300994873,
+  "frame_scores": [
+    40.9567642212,
+    41.1467437744,
+    38.6639251709,
+    39.8629837036,
+    48.3810195923,
+    47.5010757446,
+    48.4300994873,
+    46.5796203613
+  ],
+  "fps": 2
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:29:39",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.dove.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 9.912299483750001,
+  "min_score": 6.15256932,
+  "max_score": 13.84127105,
+  "frame_scores": [
+    9.59020222,
+    12.25932874,
+    12.77345709,
+    10.22528981,
+    13.84127105,
+    6.53831516,
+    6.15256932,
+    7.91796248
+  ],
+  "fps": 2
+}

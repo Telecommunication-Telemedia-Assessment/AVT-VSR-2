@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:17:15",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp50.dove.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.1295764334499836,
+  "lpips-alex_min": 0.11997883021831512,
+  "lpips-alex_max": 0.1447402536869049,
+  "num_frames": 8,
+  "frame_distances": [
+    0.13464827835559845,
+    0.13496233522891998,
+    0.1447402536869049,
+    0.1357778012752533,
+    0.12090251594781876,
+    0.11997883021831512,
+    0.12137730419635773,
+    0.12422414869070053
+  ]
+}

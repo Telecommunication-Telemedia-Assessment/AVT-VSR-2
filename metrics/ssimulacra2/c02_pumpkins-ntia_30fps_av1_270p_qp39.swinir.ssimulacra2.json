@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:20:46",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -3.1837413475000003,
+  "min_score": -6.07671488,
+  "max_score": 0.0957899,
+  "frame_scores": [
+    0.0957899,
+    -3.18289413,
+    -4.49915879,
+    -3.44020293,
+    -1.74174739,
+    -6.07671488,
+    -1.9585859,
+    -4.66641666
+  ],
+  "fps": 2
+}

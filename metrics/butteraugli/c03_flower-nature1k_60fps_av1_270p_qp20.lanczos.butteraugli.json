@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:25:15",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 10.79617118835,
+  "min_score": 9.075053215,
+  "max_score": 12.103770256,
+  "frame_scores": [
+    11.4733428955,
+    11.1559743881,
+    10.2801733017,
+    9.075053215,
+    10.5592813492,
+    11.3385629654,
+    10.3832111359,
+    12.103770256
+  ],
+  "fps": 2
+}

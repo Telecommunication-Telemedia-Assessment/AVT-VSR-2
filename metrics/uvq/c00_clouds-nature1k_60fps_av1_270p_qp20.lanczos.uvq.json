@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 18:24:37",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.lanczos.mkv",
+  "compression": 2.9574272632598877,
+  "content": 3.656024694442749,
+  "distortion": 3.2844540596008303,
+  "compression_content": 3.475163984298706,
+  "compression_distortion": 2.9658978939056397,
+  "content_distortion": 3.370738649368286,
+  "compression_content_distortion": 3.0819376945495605,
+  "uvq_score": 3.0819376945495605
+}

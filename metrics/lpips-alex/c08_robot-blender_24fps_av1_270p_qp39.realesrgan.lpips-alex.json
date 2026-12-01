@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:23:56",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.realesrgan.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.2368220966309309,
+  "lpips-alex_min": 0.20958170294761658,
+  "lpips-alex_max": 0.2582223117351532,
+  "num_frames": 8,
+  "frame_distances": [
+    0.20958170294761658,
+    0.24110376834869385,
+    0.24064402282238007,
+    0.22775860130786896,
+    0.23518680036067963,
+    0.2353878766298294,
+    0.2582223117351532,
+    0.24669168889522552
+  ]
+}

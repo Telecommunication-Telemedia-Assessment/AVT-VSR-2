@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:18:57",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.dove.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 3.5503749292648394
+}

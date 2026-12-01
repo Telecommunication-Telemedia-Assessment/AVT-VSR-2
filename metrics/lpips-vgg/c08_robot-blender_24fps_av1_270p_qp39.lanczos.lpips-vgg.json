@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:01:42",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3757672682404518,
+  "lpips-vgg_min": 0.35248762369155884,
+  "lpips-vgg_max": 0.4033612608909607,
+  "num_frames": 8,
+  "frame_distances": [
+    0.4033612608909607,
+    0.35248762369155884,
+    0.37125080823898315,
+    0.37094953656196594,
+    0.38597404956817627,
+    0.36424365639686584,
+    0.3687407076358795,
+    0.38913050293922424
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:40:51",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.sparkvsr.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -32.55469988,
+  "min_score": -41.69116395,
+  "max_score": -22.98064013,
+  "frame_scores": [
+    -27.03683107,
+    -22.98064013,
+    -24.14801199,
+    -36.74684048,
+    -35.44294958,
+    -41.69116395,
+    -38.56336796,
+    -33.82779388
+  ],
+  "fps": 2
+}

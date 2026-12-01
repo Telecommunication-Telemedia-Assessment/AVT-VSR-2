@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:18:11",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.dove.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.2819974720478058,
+  "lpips-vgg_min": 0.2776922881603241,
+  "lpips-vgg_max": 0.2879275679588318,
+  "num_frames": 8,
+  "frame_distances": [
+    0.28433936834335327,
+    0.2879275679588318,
+    0.2849908769130707,
+    0.2776922881603241,
+    0.2806422710418701,
+    0.2806437909603119,
+    0.27870628237724304,
+    0.2810373306274414
+  ]
+}

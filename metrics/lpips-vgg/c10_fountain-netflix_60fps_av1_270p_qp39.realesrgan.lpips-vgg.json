@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:39:15",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.realesrgan.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.4887427091598511,
+  "lpips-vgg_min": 0.47830086946487427,
+  "lpips-vgg_max": 0.49966001510620117,
+  "num_frames": 8,
+  "frame_distances": [
+    0.49589675664901733,
+    0.4818914532661438,
+    0.4843258857727051,
+    0.48756173253059387,
+    0.47830086946487427,
+    0.4891364276409149,
+    0.49316853284835815,
+    0.49966001510620117
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:14:26",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.2697368189692497,
+  "lpips-alex_min": 0.2576863169670105,
+  "lpips-alex_max": 0.2897316515445709,
+  "num_frames": 8,
+  "frame_distances": [
+    0.2576863169670105,
+    0.2792387902736664,
+    0.260866641998291,
+    0.26209908723831177,
+    0.26313266158103943,
+    0.2663417458534241,
+    0.2897316515445709,
+    0.2787976562976837
+  ]
+}

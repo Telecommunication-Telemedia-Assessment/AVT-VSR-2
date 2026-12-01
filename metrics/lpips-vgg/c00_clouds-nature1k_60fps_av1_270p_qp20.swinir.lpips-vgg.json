@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:36:17",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.swinir.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3449462279677391,
+  "lpips-vgg_min": 0.3406331539154053,
+  "lpips-vgg_max": 0.3474319875240326,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3439781963825226,
+    0.3464442491531372,
+    0.3474319875240326,
+    0.3469398021697998,
+    0.3406331539154053,
+    0.34318166971206665,
+    0.3453270196914673,
+    0.34563374519348145
+  ]
+}

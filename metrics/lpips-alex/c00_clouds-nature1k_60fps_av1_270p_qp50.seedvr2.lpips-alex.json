@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:03:50",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.seedvr2.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.21193264611065388,
+  "lpips-alex_min": 0.19927334785461426,
+  "lpips-alex_max": 0.2238999307155609,
+  "num_frames": 8,
+  "frame_distances": [
+    0.21913355588912964,
+    0.21704824268817902,
+    0.21270205080509186,
+    0.20274223387241364,
+    0.2019428014755249,
+    0.19927334785461426,
+    0.2238999307155609,
+    0.2187190055847168
+  ]
+}

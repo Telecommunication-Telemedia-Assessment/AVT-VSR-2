@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:35:41",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.dove.mkv",
+  "high quality vs low quality": 0.8252952462808706,
+  "good content vs bad content": 0.8022130480641245,
+  "organized composition vs chaotic composition": 0.5808523335439056,
+  "vibrant color vs faded color": 0.7667152046856944,
+  "contrastive lighting vs gloomy lighting": 0.736529961321759,
+  "consistent trajectory vs incoherent trajectory": 0.8845309597838649,
+  "good aesthetics vs bad aesthetics": 0.8049052621686354,
+  "sharp vs fuzzy": 0.8791280379322013,
+  "in-focus vs out-of-focus": 0.8449739617757355,
+  "noiseless vs noisy": 0.8871770551471055,
+  "clear-motion vs blurry-motion": 0.6098548807218196,
+  "stable vs shaky": 0.959156374800867,
+  "well-exposed vs poorly-exposed": 0.8316153314807231,
+  "original vs compressed": 0.8468571179068864,
+  "fluent vs choppy": 0.8242910677282198,
+  "clear vs severely degraded": 0.8374313322142684,
+  "overall_score": 0.8075954484722927
+}

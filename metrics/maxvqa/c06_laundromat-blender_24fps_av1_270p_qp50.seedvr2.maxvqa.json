@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:59:53",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.seedvr2.mkv",
+  "high quality vs low quality": 0.8106955025102737,
+  "good content vs bad content": 0.8083667917814503,
+  "organized composition vs chaotic composition": 0.5438848263262261,
+  "vibrant color vs faded color": 0.8318135318627006,
+  "contrastive lighting vs gloomy lighting": 0.766313394459637,
+  "consistent trajectory vs incoherent trajectory": 0.8384736095154123,
+  "good aesthetics vs bad aesthetics": 0.8031321728404935,
+  "sharp vs fuzzy": 0.8660659267950265,
+  "in-focus vs out-of-focus": 0.8062089136385755,
+  "noiseless vs noisy": 0.8700984498471455,
+  "clear-motion vs blurry-motion": 0.42226769749273213,
+  "stable vs shaky": 0.936427136084736,
+  "well-exposed vs poorly-exposed": 0.8780780209315222,
+  "original vs compressed": 0.8314965381695036,
+  "fluent vs choppy": 0.8199887873496564,
+  "clear vs severely degraded": 0.8088742916788029,
+  "overall_score": 0.7901365994552434
+}

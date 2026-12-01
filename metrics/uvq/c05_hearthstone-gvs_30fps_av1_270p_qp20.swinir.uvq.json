@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:40:28",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp20.swinir.mkv",
+  "compression": 4.430492401123047,
+  "content": 4.460079956054687,
+  "distortion": 4.539490127563477,
+  "compression_content": 4.459051132202148,
+  "compression_distortion": 4.414241600036621,
+  "content_distortion": 4.66958532333374,
+  "compression_content_distortion": 4.650258255004883,
+  "uvq_score": 4.650258255004883
+}

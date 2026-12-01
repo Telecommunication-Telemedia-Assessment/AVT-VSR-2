@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:38:10",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp20.swinir.mkv",
+  "high quality vs low quality": 0.8410578433271969,
+  "good content vs bad content": 0.8338924525569597,
+  "organized composition vs chaotic composition": 0.6446647721262211,
+  "vibrant color vs faded color": 0.8356726465187468,
+  "contrastive lighting vs gloomy lighting": 0.7697319332363439,
+  "consistent trajectory vs incoherent trajectory": 0.8782905432589154,
+  "good aesthetics vs bad aesthetics": 0.8374260090775266,
+  "sharp vs fuzzy": 0.887445568865312,
+  "in-focus vs out-of-focus": 0.8408501757709922,
+  "noiseless vs noisy": 0.8925770989425204,
+  "clear-motion vs blurry-motion": 0.6069441469088467,
+  "stable vs shaky": 0.9577934233240183,
+  "well-exposed vs poorly-exposed": 0.8785301488628627,
+  "original vs compressed": 0.8630639964808534,
+  "fluent vs choppy": 0.8196110061735735,
+  "clear vs severely degraded": 0.8459151168053927,
+  "overall_score": 0.8270916801397676
+}

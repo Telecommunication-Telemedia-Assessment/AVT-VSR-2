@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:40:06",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.swinir.mkv",
+  "high quality vs low quality": 0.8109013013574985,
+  "good content vs bad content": 0.7770673857666325,
+  "organized composition vs chaotic composition": 0.5590399451258814,
+  "vibrant color vs faded color": 0.7378755249552419,
+  "contrastive lighting vs gloomy lighting": 0.7233627714540505,
+  "consistent trajectory vs incoherent trajectory": 0.8749719746208565,
+  "good aesthetics vs bad aesthetics": 0.7696668460156687,
+  "sharp vs fuzzy": 0.8761891483750639,
+  "in-focus vs out-of-focus": 0.8370729595123156,
+  "noiseless vs noisy": 0.8806227438221637,
+  "clear-motion vs blurry-motion": 0.5763210428280313,
+  "stable vs shaky": 0.9569261905643396,
+  "well-exposed vs poorly-exposed": 0.8277038237417961,
+  "original vs compressed": 0.8483548745018561,
+  "fluent vs choppy": 0.8128803530662462,
+  "clear vs severely degraded": 0.8128212809427298,
+  "overall_score": 0.7926111354156483
+}

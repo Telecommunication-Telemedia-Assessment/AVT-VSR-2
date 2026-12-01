@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:00:03",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp39.dove.mkv",
+  "compression": 3.7551113605499267,
+  "content": 4.370664978027344,
+  "distortion": 4.434164047241211,
+  "compression_content": 4.129413223266601,
+  "compression_distortion": 3.9809306621551515,
+  "content_distortion": 4.629177093505859,
+  "compression_content_distortion": 4.237546348571778,
+  "uvq_score": 4.237546348571778
+}

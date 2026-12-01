@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:15:27",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.realbasicvsr.mkv",
+  "compression": 4.274244785308838,
+  "content": 4.132409000396729,
+  "distortion": 4.643771076202393,
+  "compression_content": 4.187853527069092,
+  "compression_distortion": 4.417742729187012,
+  "content_distortion": 4.542480373382569,
+  "compression_content_distortion": 4.352967071533203,
+  "uvq_score": 4.352967071533203
+}

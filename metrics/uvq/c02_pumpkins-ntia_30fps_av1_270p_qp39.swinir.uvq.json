@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:14:10",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.swinir.mkv",
+  "compression": 4.6992724418640135,
+  "content": 4.474218082427979,
+  "distortion": 4.935268211364746,
+  "compression_content": 5.107528972625732,
+  "compression_distortion": 5.088936901092529,
+  "content_distortion": 5.031172466278076,
+  "compression_content_distortion": 5.187567806243896,
+  "uvq_score": 5.187567806243896
+}

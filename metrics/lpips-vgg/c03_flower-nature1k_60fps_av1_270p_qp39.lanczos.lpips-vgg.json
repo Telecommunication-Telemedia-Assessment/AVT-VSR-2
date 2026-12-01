@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 05:32:02",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.30917954444885254,
+  "lpips-vgg_min": 0.30048084259033203,
+  "lpips-vgg_max": 0.3156057298183441,
+  "num_frames": 8,
+  "frame_distances": [
+    0.301858127117157,
+    0.30048084259033203,
+    0.3066841661930084,
+    0.3095698356628418,
+    0.31218284368515015,
+    0.3156057298183441,
+    0.3150280714035034,
+    0.3120267391204834
+  ]
+}

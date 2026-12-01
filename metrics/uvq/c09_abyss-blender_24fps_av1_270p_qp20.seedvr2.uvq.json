@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:19:03",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.seedvr2.mkv",
+  "compression": 4.5826798439025875,
+  "content": 4.035424518585205,
+  "distortion": 4.456182765960693,
+  "compression_content": 4.498967075347901,
+  "compression_distortion": 4.578545475006104,
+  "content_distortion": 4.316667652130127,
+  "compression_content_distortion": 4.375347900390625,
+  "uvq_score": 4.375347900390625
+}

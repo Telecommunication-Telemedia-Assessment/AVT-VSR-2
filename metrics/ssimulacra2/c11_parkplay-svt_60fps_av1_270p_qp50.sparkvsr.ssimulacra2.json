@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:03:55",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -59.25207896125,
+  "min_score": -63.58560613,
+  "max_score": -56.67286203,
+  "frame_scores": [
+    -59.16254656,
+    -63.58560613,
+    -56.91436757,
+    -57.05310008,
+    -56.67286203,
+    -59.36080369,
+    -59.64489677,
+    -61.62244886
+  ],
+  "fps": 2
+}

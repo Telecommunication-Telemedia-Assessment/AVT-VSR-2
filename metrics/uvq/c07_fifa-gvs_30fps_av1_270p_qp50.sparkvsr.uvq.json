@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:06:22",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp50.sparkvsr.mkv",
+  "compression": 4.445353984832764,
+  "content": 4.766470241546631,
+  "distortion": 4.556018543243408,
+  "compression_content": 4.582774925231933,
+  "compression_distortion": 4.51394100189209,
+  "content_distortion": 4.760133075714111,
+  "compression_content_distortion": 4.643940353393555,
+  "uvq_score": 4.643940353393555
+}

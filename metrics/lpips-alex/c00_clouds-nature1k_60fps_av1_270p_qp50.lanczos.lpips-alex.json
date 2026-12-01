@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:03:28",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.lanczos.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.29566512629389763,
+  "lpips-alex_min": 0.2929745614528656,
+  "lpips-alex_max": 0.29857560992240906,
+  "num_frames": 8,
+  "frame_distances": [
+    0.29489272832870483,
+    0.2929745614528656,
+    0.2953268587589264,
+    0.29411453008651733,
+    0.29581359028816223,
+    0.29580363631248474,
+    0.29781949520111084,
+    0.29857560992240906
+  ]
+}

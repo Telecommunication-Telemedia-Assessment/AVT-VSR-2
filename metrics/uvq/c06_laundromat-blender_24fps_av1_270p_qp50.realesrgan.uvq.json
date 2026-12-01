@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:54:57",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.realesrgan.mkv",
+  "compression": 4.5275349617004395,
+  "content": 4.877147102355957,
+  "distortion": 4.897850227355957,
+  "compression_content": 4.877796173095703,
+  "compression_distortion": 4.855841255187988,
+  "content_distortion": 5.218389797210693,
+  "compression_content_distortion": 5.28677396774292,
+  "uvq_score": 5.28677396774292
+}

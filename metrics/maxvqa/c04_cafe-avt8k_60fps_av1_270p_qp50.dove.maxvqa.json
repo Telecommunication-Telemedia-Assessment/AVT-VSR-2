@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:30:15",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.dove.mkv",
+  "high quality vs low quality": 0.8711686571986202,
+  "good content vs bad content": 0.8558212899255662,
+  "organized composition vs chaotic composition": 0.7326606160640142,
+  "vibrant color vs faded color": 0.8482965853489353,
+  "contrastive lighting vs gloomy lighting": 0.7811752806355062,
+  "consistent trajectory vs incoherent trajectory": 0.9027820347759293,
+  "good aesthetics vs bad aesthetics": 0.8718405930857084,
+  "sharp vs fuzzy": 0.8993796058945562,
+  "in-focus vs out-of-focus": 0.8561988631965499,
+  "noiseless vs noisy": 0.9085209334807507,
+  "clear-motion vs blurry-motion": 0.7031390846147867,
+  "stable vs shaky": 0.9614036624163389,
+  "well-exposed vs poorly-exposed": 0.8893280460017923,
+  "original vs compressed": 0.8772398057738621,
+  "fluent vs choppy": 0.8254415159978237,
+  "clear vs severely degraded": 0.8847748985814108,
+  "overall_score": 0.8543232170620093
+}

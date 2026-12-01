@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:20:57",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.lanczos.mkv",
+  "compression": 3.5282880783081056,
+  "content": 3.8646841526031492,
+  "distortion": 3.0479996681213377,
+  "compression_content": 3.1868961334228514,
+  "compression_distortion": 3.2119536876678465,
+  "content_distortion": 3.212182950973511,
+  "compression_content_distortion": 2.9975209712982176,
+  "uvq_score": 2.9975209712982176
+}

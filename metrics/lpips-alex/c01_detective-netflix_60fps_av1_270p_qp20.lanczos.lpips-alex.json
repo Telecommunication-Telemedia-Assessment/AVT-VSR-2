@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:04:32",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.2886647768318653,
+  "lpips-alex_min": 0.2874074876308441,
+  "lpips-alex_max": 0.29093509912490845,
+  "num_frames": 8,
+  "frame_distances": [
+    0.2874074876308441,
+    0.2889540493488312,
+    0.2886415719985962,
+    0.288163959980011,
+    0.2874998152256012,
+    0.28960341215133667,
+    0.2881128191947937,
+    0.29093509912490845
+  ]
+}

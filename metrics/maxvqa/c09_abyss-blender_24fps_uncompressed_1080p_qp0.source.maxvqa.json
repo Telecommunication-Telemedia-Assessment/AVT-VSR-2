@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:50:46",
+  "distorted": "c09_abyss-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.8168740488243471,
+  "good content vs bad content": 0.7919120216699347,
+  "organized composition vs chaotic composition": 0.5564605556327611,
+  "vibrant color vs faded color": 0.7510511057191142,
+  "contrastive lighting vs gloomy lighting": 0.7405483917476984,
+  "consistent trajectory vs incoherent trajectory": 0.8776554666715615,
+  "good aesthetics vs bad aesthetics": 0.7904209906551848,
+  "sharp vs fuzzy": 0.8806019137508487,
+  "in-focus vs out-of-focus": 0.8438387013890508,
+  "noiseless vs noisy": 0.8932036240141481,
+  "clear-motion vs blurry-motion": 0.6017115756404262,
+  "stable vs shaky": 0.9578048006584894,
+  "well-exposed vs poorly-exposed": 0.8271433795377262,
+  "original vs compressed": 0.8554791687523975,
+  "fluent vs choppy": 0.8234986069465288,
+  "clear vs severely degraded": 0.8311932073751659,
+  "overall_score": 0.8024623474365866
+}

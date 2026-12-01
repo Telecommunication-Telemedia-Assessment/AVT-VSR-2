@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:37:38",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp39.lanczos.mkv",
+  "compression": 3.508214521408081,
+  "content": 3.4386583805084228,
+  "distortion": 3.0155200481414797,
+  "compression_content": 3.3435208320617678,
+  "compression_distortion": 3.198517608642578,
+  "content_distortion": 3.061137580871582,
+  "compression_content_distortion": 3.2680532455444338,
+  "uvq_score": 3.2680532455444338
+}

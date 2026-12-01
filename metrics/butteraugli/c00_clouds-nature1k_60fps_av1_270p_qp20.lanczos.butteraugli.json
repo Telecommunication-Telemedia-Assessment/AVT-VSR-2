@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:04:42",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 5.6144562363625,
+  "min_score": 3.7810416222,
+  "max_score": 9.6918258667,
+  "frame_scores": [
+    7.6913843155,
+    4.4628944397,
+    3.9101510048,
+    3.7810416222,
+    4.8878202438,
+    5.2927508354,
+    5.1977815628,
+    9.6918258667
+  ],
+  "fps": 2
+}

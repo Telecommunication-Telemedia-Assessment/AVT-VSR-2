@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:14:09",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp50.lanczos.mkv",
+  "high quality vs low quality": 0.40412145405246785,
+  "good content vs bad content": 0.3906998635640556,
+  "organized composition vs chaotic composition": 0.24386276716889943,
+  "vibrant color vs faded color": 0.4358239795022276,
+  "contrastive lighting vs gloomy lighting": 0.47724461493258646,
+  "consistent trajectory vs incoherent trajectory": 0.6977094906888147,
+  "good aesthetics vs bad aesthetics": 0.43524424391807665,
+  "sharp vs fuzzy": 0.5067255498628263,
+  "in-focus vs out-of-focus": 0.46382763110455244,
+  "noiseless vs noisy": 0.5672560160200001,
+  "clear-motion vs blurry-motion": 0.17041298657736736,
+  "stable vs shaky": 0.9336729732874673,
+  "well-exposed vs poorly-exposed": 0.6933382694702434,
+  "original vs compressed": 0.5000847696433091,
+  "fluent vs choppy": 0.5932567479097168,
+  "clear vs severely degraded": 0.3537415206728646,
+  "overall_score": 0.4916889298984672
+}

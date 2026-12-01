@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:08:47",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.18931673280894756,
+  "lpips-alex_min": 0.18504828214645386,
+  "lpips-alex_max": 0.19364742934703827,
+  "num_frames": 8,
+  "frame_distances": [
+    0.18575145304203033,
+    0.19364742934703827,
+    0.18937920033931732,
+    0.18504828214645386,
+    0.18939289450645447,
+    0.19191309809684753,
+    0.18717631697654724,
+    0.19222518801689148
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:23:16",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 14.63765986,
+  "min_score": 9.52607371,
+  "max_score": 20.11752572,
+  "frame_scores": [
+    16.38295506,
+    19.64378259,
+    13.44275307,
+    9.63900897,
+    15.54690413,
+    12.80227563,
+    20.11752572,
+    9.52607371
+  ],
+  "fps": 2
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:00:25",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp39.dove.mkv",
+  "compression": 4.342005252838135,
+  "content": 4.761361217498779,
+  "distortion": 4.749324226379395,
+  "compression_content": 4.492193126678467,
+  "compression_distortion": 4.624074554443359,
+  "content_distortion": 4.697933101654053,
+  "compression_content_distortion": 4.510236930847168,
+  "uvq_score": 4.510236930847168
+}

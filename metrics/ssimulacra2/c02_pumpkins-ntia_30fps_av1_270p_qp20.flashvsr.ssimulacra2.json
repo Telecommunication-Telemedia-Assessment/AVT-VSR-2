@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:18:37",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp20.flashvsr.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -27.473594286249998,
+  "min_score": -28.44894905,
+  "max_score": -26.77949691,
+  "frame_scores": [
+    -26.77949691,
+    -27.80412822,
+    -27.70402861,
+    -27.5305035,
+    -27.53895165,
+    -28.44894905,
+    -26.95679715,
+    -27.0258992
+  ],
+  "fps": 2
+}

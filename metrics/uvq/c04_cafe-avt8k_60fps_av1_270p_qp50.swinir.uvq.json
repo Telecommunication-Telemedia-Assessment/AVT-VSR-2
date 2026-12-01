@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:37:53",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.swinir.mkv",
+  "compression": 4.473271083831787,
+  "content": 4.242711353302002,
+  "distortion": 4.978264904022216,
+  "compression_content": 4.603502368927002,
+  "compression_distortion": 4.78407096862793,
+  "content_distortion": 4.731062889099121,
+  "compression_content_distortion": 4.724931049346924,
+  "uvq_score": 4.724931049346924
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:41:40",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.realesrgan.mkv",
+  "high quality vs low quality": 0.8318726126460886,
+  "good content vs bad content": 0.8200835743647145,
+  "organized composition vs chaotic composition": 0.6327811317055194,
+  "vibrant color vs faded color": 0.8254006606256539,
+  "contrastive lighting vs gloomy lighting": 0.7713838671823575,
+  "consistent trajectory vs incoherent trajectory": 0.8703584223234666,
+  "good aesthetics vs bad aesthetics": 0.8268606104462292,
+  "sharp vs fuzzy": 0.859706931321246,
+  "in-focus vs out-of-focus": 0.7919875338601692,
+  "noiseless vs noisy": 0.8740274700175379,
+  "clear-motion vs blurry-motion": 0.5258887401113771,
+  "stable vs shaky": 0.9525265184691841,
+  "well-exposed vs poorly-exposed": 0.8631798320025393,
+  "original vs compressed": 0.8298863539937357,
+  "fluent vs choppy": 0.8188147701574794,
+  "clear vs severely degraded": 0.8367132480433046,
+  "overall_score": 0.8082170173294126
+}

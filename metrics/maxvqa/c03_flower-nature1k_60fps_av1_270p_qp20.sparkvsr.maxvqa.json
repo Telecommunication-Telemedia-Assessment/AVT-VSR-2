@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:43:19",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "high quality vs low quality": 0.8303675991056829,
+  "good content vs bad content": 0.8187735149383375,
+  "organized composition vs chaotic composition": 0.6098475233340753,
+  "vibrant color vs faded color": 0.8175390544318182,
+  "contrastive lighting vs gloomy lighting": 0.7583481174687151,
+  "consistent trajectory vs incoherent trajectory": 0.8712069935728861,
+  "good aesthetics vs bad aesthetics": 0.8257126976990316,
+  "sharp vs fuzzy": 0.8733326804067908,
+  "in-focus vs out-of-focus": 0.8230224770315564,
+  "noiseless vs noisy": 0.8807807538240785,
+  "clear-motion vs blurry-motion": 0.5470742104051375,
+  "stable vs shaky": 0.9536772121885786,
+  "well-exposed vs poorly-exposed": 0.8766258472181568,
+  "original vs compressed": 0.8503695362140282,
+  "fluent vs choppy": 0.8226709187630139,
+  "clear vs severely degraded": 0.8382340861894065,
+  "overall_score": 0.812348951424456
+}

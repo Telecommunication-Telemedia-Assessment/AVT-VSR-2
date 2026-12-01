@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:26:50",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.seedvr2.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.17968854680657387,
+  "lpips-alex_min": 0.165818452835083,
+  "lpips-alex_max": 0.20851601660251617,
+  "num_frames": 8,
+  "frame_distances": [
+    0.20851601660251617,
+    0.19471919536590576,
+    0.18157804012298584,
+    0.16702795028686523,
+    0.17230324447155,
+    0.1676161289215088,
+    0.165818452835083,
+    0.17992934584617615
+  ]
+}

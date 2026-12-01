@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:22:59",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.dove.mkv",
+  "compression": 3.92104229927063,
+  "content": 3.348137950897217,
+  "distortion": 4.474786281585693,
+  "compression_content": 3.7857159614562987,
+  "compression_distortion": 4.2963643074035645,
+  "content_distortion": 4.348270606994629,
+  "compression_content_distortion": 4.243488216400147,
+  "uvq_score": 4.243488216400147
+}

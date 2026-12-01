@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:12:01",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 31.62899661065,
+  "min_score": 26.3389892578,
+  "max_score": 34.412147522,
+  "frame_scores": [
+    34.2167243958,
+    34.412147522,
+    33.5187263489,
+    32.676486969,
+    32.4013290405,
+    31.0904216766,
+    28.3771476746,
+    26.3389892578
+  ],
+  "fps": 2
+}

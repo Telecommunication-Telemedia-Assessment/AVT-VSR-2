@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:31:57",
+  "distorted": "c08_robot-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "uvq1p5_score": 3.9477334022521973,
+  "per_frame_scores": [
+    3.7988638877868652,
+    3.8499977588653564,
+    4.120035171508789,
+    4.022036552429199
+  ],
+  "frame_indices": [
+    0,
+    24,
+    48,
+    72
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:48:01",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "compression": 4.093890953063965,
+  "content": 4.729393005371094,
+  "distortion": 3.570855903625488,
+  "compression_content": 4.760988235473633,
+  "compression_distortion": 3.963081645965576,
+  "content_distortion": 4.092438697814941,
+  "compression_content_distortion": 4.502469539642334,
+  "uvq_score": 4.502469539642334
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:24:13",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.23326655849814415,
+  "lpips-alex_min": 0.2108568549156189,
+  "lpips-alex_max": 0.24788621068000793,
+  "num_frames": 8,
+  "frame_distances": [
+    0.22532671689987183,
+    0.23877385258674622,
+    0.22633028030395508,
+    0.2108568549156189,
+    0.23776257038116455,
+    0.23396724462509155,
+    0.24788621068000793,
+    0.24522873759269714
+  ]
+}

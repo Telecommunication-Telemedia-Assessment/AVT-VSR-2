@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:30:17",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.dove.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.34922224655747414,
+  "lpips-alex_min": 0.32938557863235474,
+  "lpips-alex_max": 0.3780835270881653,
+  "num_frames": 8,
+  "frame_distances": [
+    0.34852612018585205,
+    0.36045557260513306,
+    0.3411506712436676,
+    0.3780835270881653,
+    0.3722253441810608,
+    0.330893337726593,
+    0.32938557863235474,
+    0.33305782079696655
+  ]
+}

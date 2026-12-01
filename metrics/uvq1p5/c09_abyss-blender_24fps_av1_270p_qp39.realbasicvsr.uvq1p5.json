@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:33:29",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.realbasicvsr.mkv",
+  "uvq1p5_score": 4.24271821975708,
+  "per_frame_scores": [
+    4.251303195953369,
+    4.212418556213379,
+    4.225765705108643,
+    4.2813849449157715
+  ],
+  "frame_indices": [
+    0,
+    24,
+    48,
+    72
+  ]
+}

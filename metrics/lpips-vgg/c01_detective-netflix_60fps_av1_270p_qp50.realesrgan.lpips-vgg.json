@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 05:02:37",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.34492914751172066,
+  "lpips-vgg_min": 0.3431454300880432,
+  "lpips-vgg_max": 0.3464919924736023,
+  "num_frames": 8,
+  "frame_distances": [
+    0.34425222873687744,
+    0.3464919924736023,
+    0.3455839157104492,
+    0.34622323513031006,
+    0.3438166677951813,
+    0.34596437215805054,
+    0.3439553380012512,
+    0.3431454300880432
+  ]
+}

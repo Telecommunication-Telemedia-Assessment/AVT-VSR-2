@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:08:55",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.swinir.mkv",
+  "high quality vs low quality": 0.714110542884333,
+  "good content vs bad content": 0.670155546910355,
+  "organized composition vs chaotic composition": 0.3407184478346738,
+  "vibrant color vs faded color": 0.7687741393265956,
+  "contrastive lighting vs gloomy lighting": 0.7149091204358454,
+  "consistent trajectory vs incoherent trajectory": 0.7932618053480681,
+  "good aesthetics vs bad aesthetics": 0.6923022251935266,
+  "sharp vs fuzzy": 0.8194725072450795,
+  "in-focus vs out-of-focus": 0.7274871049659898,
+  "noiseless vs noisy": 0.8376619765470494,
+  "clear-motion vs blurry-motion": 0.36668802725729244,
+  "stable vs shaky": 0.9353517860243347,
+  "well-exposed vs poorly-exposed": 0.8436798744712628,
+  "original vs compressed": 0.7983458996387933,
+  "fluent vs choppy": 0.7763067129048763,
+  "clear vs severely degraded": 0.7079411829866162,
+  "overall_score": 0.7191979312484182
+}

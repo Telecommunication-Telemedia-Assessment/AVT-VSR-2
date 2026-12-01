@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:04:50",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 2.8017085072864645
+}

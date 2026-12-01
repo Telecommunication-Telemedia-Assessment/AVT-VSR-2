@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:12:14",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.swinir.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 38.2083158493125,
+  "min_score": 37.8337402344,
+  "max_score": 39.3324890137,
+  "frame_scores": [
+    38.5012283325,
+    39.3324890137,
+    38.1212310791,
+    38.133682251,
+    37.9650192261,
+    37.8337402344,
+    37.8390007019,
+    37.9401359558
+  ],
+  "fps": 2
+}

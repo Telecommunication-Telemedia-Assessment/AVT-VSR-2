@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:09:11",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.realesrgan.mkv",
+  "compression": 4.3091706275939945,
+  "content": 3.90582537651062,
+  "distortion": 4.795449066162109,
+  "compression_content": 4.23190746307373,
+  "compression_distortion": 4.630620670318604,
+  "content_distortion": 4.4764985084533695,
+  "compression_content_distortion": 4.40849609375,
+  "uvq_score": 4.40849609375
+}

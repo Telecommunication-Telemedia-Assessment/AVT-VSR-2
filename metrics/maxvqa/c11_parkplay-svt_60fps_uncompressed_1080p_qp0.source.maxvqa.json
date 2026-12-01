@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:28:47",
+  "distorted": "c11_parkplay-svt_60fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.7225911473191042,
+  "good content vs bad content": 0.7239861896952908,
+  "organized composition vs chaotic composition": 0.381536942606125,
+  "vibrant color vs faded color": 0.7912780381610779,
+  "contrastive lighting vs gloomy lighting": 0.7345972924643188,
+  "consistent trajectory vs incoherent trajectory": 0.7536869834256402,
+  "good aesthetics vs bad aesthetics": 0.7121265412178871,
+  "sharp vs fuzzy": 0.8347823683184009,
+  "in-focus vs out-of-focus": 0.7810703237929512,
+  "noiseless vs noisy": 0.8373506846590375,
+  "clear-motion vs blurry-motion": 0.36023133059183454,
+  "stable vs shaky": 0.9242850244234649,
+  "well-exposed vs poorly-exposed": 0.8312487214711121,
+  "original vs compressed": 0.8111670515984037,
+  "fluent vs choppy": 0.764095638014311,
+  "clear vs severely degraded": 0.7197934905485119,
+  "overall_score": 0.730239235519217
+}

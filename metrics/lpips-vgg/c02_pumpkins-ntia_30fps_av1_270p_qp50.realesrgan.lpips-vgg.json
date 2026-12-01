@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 05:20:59",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3370876722037792,
+  "lpips-vgg_min": 0.33227482438087463,
+  "lpips-vgg_max": 0.34226086735725403,
+  "num_frames": 8,
+  "frame_distances": [
+    0.33227482438087463,
+    0.33710169792175293,
+    0.33622080087661743,
+    0.3350890874862671,
+    0.33373501896858215,
+    0.34226086735725403,
+    0.3395468294620514,
+    0.3404722511768341
+  ]
+}

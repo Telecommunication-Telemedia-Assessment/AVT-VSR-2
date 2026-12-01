@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:02:58",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.lanczos.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -56.93698908625,
+  "min_score": -59.5598338,
+  "max_score": -52.88517771,
+  "frame_scores": [
+    -58.10805666,
+    -57.24208275,
+    -57.12709484,
+    -55.81881666,
+    -52.88517771,
+    -59.5598338,
+    -56.62841781,
+    -58.12643246
+  ],
+  "fps": 2
+}

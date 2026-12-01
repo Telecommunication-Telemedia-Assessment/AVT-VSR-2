@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:14:00",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.swinir.mkv",
+  "compression": 4.273476409912109,
+  "content": 3.9337556838989256,
+  "distortion": 4.619889736175537,
+  "compression_content": 4.177759075164795,
+  "compression_distortion": 4.519819545745849,
+  "content_distortion": 4.490846061706543,
+  "compression_content_distortion": 4.475420570373535,
+  "uvq_score": 4.475420570373535
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:04:22",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.realbasicvsr.mkv",
+  "high quality vs low quality": 0.7361282658830338,
+  "good content vs bad content": 0.7268040943807297,
+  "organized composition vs chaotic composition": 0.41672974568460047,
+  "vibrant color vs faded color": 0.7655762760377481,
+  "contrastive lighting vs gloomy lighting": 0.7212623750364301,
+  "consistent trajectory vs incoherent trajectory": 0.7905324341625967,
+  "good aesthetics vs bad aesthetics": 0.7278250869209778,
+  "sharp vs fuzzy": 0.8315100724085139,
+  "in-focus vs out-of-focus": 0.7705101090479857,
+  "noiseless vs noisy": 0.84063033684945,
+  "clear-motion vs blurry-motion": 0.4038657005530912,
+  "stable vs shaky": 0.9367227454589229,
+  "well-exposed vs poorly-exposed": 0.8344143678816738,
+  "original vs compressed": 0.8016945600330679,
+  "fluent vs choppy": 0.7787284722839326,
+  "clear vs severely degraded": 0.733408256786955,
+  "overall_score": 0.7385214312131069
+}

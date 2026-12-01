@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:26:57",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.realesrgan.mkv",
+  "high quality vs low quality": 0.7403295722205283,
+  "good content vs bad content": 0.7101108411249814,
+  "organized composition vs chaotic composition": 0.3662793899327258,
+  "vibrant color vs faded color": 0.8181601498094622,
+  "contrastive lighting vs gloomy lighting": 0.7420804313976401,
+  "consistent trajectory vs incoherent trajectory": 0.6421254754396684,
+  "good aesthetics vs bad aesthetics": 0.7276937234599573,
+  "sharp vs fuzzy": 0.872286873307213,
+  "in-focus vs out-of-focus": 0.7866848892682691,
+  "noiseless vs noisy": 0.8658523622618273,
+  "clear-motion vs blurry-motion": 0.3684472479332404,
+  "stable vs shaky": 0.8804471586075759,
+  "well-exposed vs poorly-exposed": 0.8271128633332125,
+  "original vs compressed": 0.8545326136514994,
+  "fluent vs choppy": 0.6410540826096073,
+  "clear vs severely degraded": 0.7218370684671294,
+  "overall_score": 0.7228146714265336
+}

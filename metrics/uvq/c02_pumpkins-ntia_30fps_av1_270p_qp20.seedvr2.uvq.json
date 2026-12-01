@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:09:28",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp20.seedvr2.mkv",
+  "compression": 4.56742639541626,
+  "content": 4.427875137329101,
+  "distortion": 4.627698802947998,
+  "compression_content": 5.121776390075683,
+  "compression_distortion": 4.8934326171875,
+  "content_distortion": 5.060557174682617,
+  "compression_content_distortion": 5.230098819732666,
+  "uvq_score": 5.230098819732666
+}

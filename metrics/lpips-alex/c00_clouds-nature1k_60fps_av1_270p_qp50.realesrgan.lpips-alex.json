@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:03:43",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.17027968727052212,
+  "lpips-alex_min": 0.16696210205554962,
+  "lpips-alex_max": 0.1741129606962204,
+  "num_frames": 8,
+  "frame_distances": [
+    0.16754953563213348,
+    0.16696210205554962,
+    0.17066170275211334,
+    0.16919931769371033,
+    0.17068032920360565,
+    0.16896502673625946,
+    0.17410652339458466,
+    0.1741129606962204
+  ]
+}

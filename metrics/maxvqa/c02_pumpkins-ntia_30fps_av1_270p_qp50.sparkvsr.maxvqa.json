@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:36:07",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp50.sparkvsr.mkv",
+  "high quality vs low quality": 0.8350548542317805,
+  "good content vs bad content": 0.8270062922069386,
+  "organized composition vs chaotic composition": 0.6055807179676739,
+  "vibrant color vs faded color": 0.827011680008402,
+  "contrastive lighting vs gloomy lighting": 0.765667417428155,
+  "consistent trajectory vs incoherent trajectory": 0.8649111661436222,
+  "good aesthetics vs bad aesthetics": 0.8320958083740193,
+  "sharp vs fuzzy": 0.8828441742593154,
+  "in-focus vs out-of-focus": 0.8438258110423997,
+  "noiseless vs noisy": 0.887365492165669,
+  "clear-motion vs blurry-motion": 0.5805743173895518,
+  "stable vs shaky": 0.9532791376203517,
+  "well-exposed vs poorly-exposed": 0.8741120554557817,
+  "original vs compressed": 0.8615774482704813,
+  "fluent vs choppy": 0.813421815629963,
+  "clear vs severely degraded": 0.836530200421998,
+  "overall_score": 0.8181786492885065
+}

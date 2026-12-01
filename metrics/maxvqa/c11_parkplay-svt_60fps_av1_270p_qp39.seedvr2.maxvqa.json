@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:20:26",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp39.seedvr2.mkv",
+  "high quality vs low quality": 0.7989185168251269,
+  "good content vs bad content": 0.7853899293908195,
+  "organized composition vs chaotic composition": 0.5308615921395359,
+  "vibrant color vs faded color": 0.8191020252836949,
+  "contrastive lighting vs gloomy lighting": 0.7577634235622075,
+  "consistent trajectory vs incoherent trajectory": 0.8410029558303835,
+  "good aesthetics vs bad aesthetics": 0.7930312031354698,
+  "sharp vs fuzzy": 0.8690044017180708,
+  "in-focus vs out-of-focus": 0.7961704920297534,
+  "noiseless vs noisy": 0.876730624816974,
+  "clear-motion vs blurry-motion": 0.4523164947464022,
+  "stable vs shaky": 0.9476311151953563,
+  "well-exposed vs poorly-exposed": 0.8587483684101774,
+  "original vs compressed": 0.844330048539272,
+  "fluent vs choppy": 0.813528716240424,
+  "clear vs severely degraded": 0.7911408910069185,
+  "overall_score": 0.7859794249294115
+}

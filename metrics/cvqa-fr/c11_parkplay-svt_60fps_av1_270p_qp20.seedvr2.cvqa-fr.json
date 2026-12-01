@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:12:56",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.5274314880371094
+}

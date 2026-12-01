@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 06:16:47",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.36389417201280594,
+  "lpips-vgg_min": 0.3518463373184204,
+  "lpips-vgg_max": 0.37994295358657837,
+  "num_frames": 8,
+  "frame_distances": [
+    0.37994295358657837,
+    0.37589603662490845,
+    0.3736169934272766,
+    0.3568955659866333,
+    0.3518463373184204,
+    0.3521479666233063,
+    0.3579437732696533,
+    0.3628637492656708
+  ]
+}

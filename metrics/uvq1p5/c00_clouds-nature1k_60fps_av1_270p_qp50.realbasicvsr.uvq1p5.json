@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 20:48:44",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.realbasicvsr.mkv",
+  "uvq1p5_score": 4.176911354064941,
+  "per_frame_scores": [
+    4.137808799743652,
+    4.159030914306641,
+    4.184473037719727,
+    4.226332187652588
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

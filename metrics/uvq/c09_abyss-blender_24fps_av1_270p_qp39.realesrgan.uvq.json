@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:21:36",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.realesrgan.mkv",
+  "compression": 4.578579902648926,
+  "content": 3.850869083404541,
+  "distortion": 5.323551082611084,
+  "compression_content": 4.209495162963867,
+  "compression_distortion": 4.807965469360352,
+  "content_distortion": 4.70765790939331,
+  "compression_content_distortion": 4.583729457855225,
+  "uvq_score": 4.583729457855225
+}

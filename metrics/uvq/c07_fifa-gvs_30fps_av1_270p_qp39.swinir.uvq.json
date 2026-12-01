@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:03:13",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp39.swinir.mkv",
+  "compression": 4.38743953704834,
+  "content": 4.815382480621338,
+  "distortion": 4.6215513229370115,
+  "compression_content": 4.549390506744385,
+  "compression_distortion": 4.453427982330322,
+  "content_distortion": 4.614390659332275,
+  "compression_content_distortion": 4.459247779846192,
+  "uvq_score": 4.459247779846192
+}

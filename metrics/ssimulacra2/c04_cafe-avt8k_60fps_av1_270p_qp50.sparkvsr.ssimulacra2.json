@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:30:54",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -21.17899071625,
+  "min_score": -32.9857753,
+  "max_score": -14.35967055,
+  "frame_scores": [
+    -15.64030321,
+    -24.90483205,
+    -14.35967055,
+    -16.16078002,
+    -17.87969771,
+    -16.89902161,
+    -30.60184528,
+    -32.9857753
+  ],
+  "fps": 2
+}

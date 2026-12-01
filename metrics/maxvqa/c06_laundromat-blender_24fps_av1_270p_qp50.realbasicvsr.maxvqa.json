@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:58:38",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.realbasicvsr.mkv",
+  "high quality vs low quality": 0.7843783621969562,
+  "good content vs bad content": 0.7671690962772294,
+  "organized composition vs chaotic composition": 0.4000100641964373,
+  "vibrant color vs faded color": 0.8172319067457391,
+  "contrastive lighting vs gloomy lighting": 0.7546507233652204,
+  "consistent trajectory vs incoherent trajectory": 0.7830767430590331,
+  "good aesthetics vs bad aesthetics": 0.7694784506939049,
+  "sharp vs fuzzy": 0.8698667397126786,
+  "in-focus vs out-of-focus": 0.8054208669147492,
+  "noiseless vs noisy": 0.8737474836052365,
+  "clear-motion vs blurry-motion": 0.3770807912331767,
+  "stable vs shaky": 0.9205966101447943,
+  "well-exposed vs poorly-exposed": 0.8647849575217111,
+  "original vs compressed": 0.8456804871499454,
+  "fluent vs choppy": 0.8187175692518515,
+  "clear vs severely degraded": 0.7902615934830856,
+  "overall_score": 0.7651345278469844
+}

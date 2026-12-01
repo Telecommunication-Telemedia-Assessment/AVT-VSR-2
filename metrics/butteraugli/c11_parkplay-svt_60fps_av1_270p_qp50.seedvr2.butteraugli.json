@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:29:40",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.seedvr2.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 42.73976945875,
+  "min_score": 37.3025474548,
+  "max_score": 53.8244171143,
+  "frame_scores": [
+    41.2488327026,
+    43.5512771606,
+    44.1803359985,
+    37.3025474548,
+    38.2482719421,
+    45.4552192688,
+    38.1072540283,
+    53.8244171143
+  ],
+  "fps": 2
+}

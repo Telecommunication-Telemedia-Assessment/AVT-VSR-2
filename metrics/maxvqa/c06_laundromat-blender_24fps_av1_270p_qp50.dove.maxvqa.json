@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:56:47",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.dove.mkv",
+  "high quality vs low quality": 0.8300888440818011,
+  "good content vs bad content": 0.8104109386003339,
+  "organized composition vs chaotic composition": 0.5302372196261833,
+  "vibrant color vs faded color": 0.8362571355303492,
+  "contrastive lighting vs gloomy lighting": 0.7738985610900595,
+  "consistent trajectory vs incoherent trajectory": 0.8431298478530277,
+  "good aesthetics vs bad aesthetics": 0.8165003245642071,
+  "sharp vs fuzzy": 0.8811063261185313,
+  "in-focus vs out-of-focus": 0.8255022712754027,
+  "noiseless vs noisy": 0.8958184487436673,
+  "clear-motion vs blurry-motion": 0.4815310084895446,
+  "stable vs shaky": 0.9404668198937837,
+  "well-exposed vs poorly-exposed": 0.8769390849069785,
+  "original vs compressed": 0.8571022978596058,
+  "fluent vs choppy": 0.818440180617488,
+  "clear vs severely degraded": 0.8307727629739188,
+  "overall_score": 0.8030126295140552
+}

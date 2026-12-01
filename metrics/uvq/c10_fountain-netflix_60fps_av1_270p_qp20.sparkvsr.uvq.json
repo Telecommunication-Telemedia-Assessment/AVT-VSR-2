@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:28:16",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "compression": 4.160401725769043,
+  "content": 3.6287229537963865,
+  "distortion": 3.990614318847656,
+  "compression_content": 4.091961097717285,
+  "compression_distortion": 4.1600670337677,
+  "content_distortion": 4.150002288818359,
+  "compression_content_distortion": 4.340994834899902,
+  "uvq_score": 4.340994834899902
+}

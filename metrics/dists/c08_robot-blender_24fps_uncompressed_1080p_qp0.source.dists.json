@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-16 01:47:57",
+  "distorted": "c08_robot-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "frame_numbers": [
+    6,
+    18,
+    30,
+    42,
+    54,
+    66,
+    78,
+    90
+  ],
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "dists",
+  "mean_score": -2.9802322387695312e-08,
+  "min_score": -1.1920928955078125e-07,
+  "max_score": 0.0,
+  "frame_scores": {
+    "6": 0.0,
+    "18": 0.0,
+    "30": 0.0,
+    "42": 0.0,
+    "54": 0.0,
+    "66": -1.1920928955078125e-07,
+    "78": -1.1920928955078125e-07,
+    "90": 0.0
+  },
+  "stride": 12
+}

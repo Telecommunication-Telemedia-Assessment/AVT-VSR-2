@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:43:47",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.seedvr2.mkv",
+  "high quality vs low quality": 0.8049254789553046,
+  "good content vs bad content": 0.779663091224594,
+  "organized composition vs chaotic composition": 0.5769037784855442,
+  "vibrant color vs faded color": 0.7164431097178753,
+  "contrastive lighting vs gloomy lighting": 0.7176021566631396,
+  "consistent trajectory vs incoherent trajectory": 0.8762039209232951,
+  "good aesthetics vs bad aesthetics": 0.7813298036791112,
+  "sharp vs fuzzy": 0.8556251793153061,
+  "in-focus vs out-of-focus": 0.8285941311379319,
+  "noiseless vs noisy": 0.8672719662980198,
+  "clear-motion vs blurry-motion": 0.585735293719892,
+  "stable vs shaky": 0.9580633741698719,
+  "well-exposed vs poorly-exposed": 0.8257820895329934,
+  "original vs compressed": 0.8286578143845851,
+  "fluent vs choppy": 0.8212798764394164,
+  "clear vs severely degraded": 0.8137520428679397,
+  "overall_score": 0.7898645692196762
+}

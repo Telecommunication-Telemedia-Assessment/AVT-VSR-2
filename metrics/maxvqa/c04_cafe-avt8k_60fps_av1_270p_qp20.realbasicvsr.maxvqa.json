@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 23:02:50",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "high quality vs low quality": 0.833282151145159,
+  "good content vs bad content": 0.8181047010240234,
+  "organized composition vs chaotic composition": 0.5455901875500423,
+  "vibrant color vs faded color": 0.8237316104427896,
+  "contrastive lighting vs gloomy lighting": 0.7682607554498115,
+  "consistent trajectory vs incoherent trajectory": 0.8625463433116324,
+  "good aesthetics vs bad aesthetics": 0.8124562029255173,
+  "sharp vs fuzzy": 0.8870589939699796,
+  "in-focus vs out-of-focus": 0.8421384494197331,
+  "noiseless vs noisy": 0.8943343263478369,
+  "clear-motion vs blurry-motion": 0.5733577352135272,
+  "stable vs shaky": 0.9504866256419133,
+  "well-exposed vs poorly-exposed": 0.8606207208615143,
+  "original vs compressed": 0.8682480585708552,
+  "fluent vs choppy": 0.824022076983424,
+  "clear vs severely degraded": 0.8474443547349118,
+  "overall_score": 0.8132302058495419
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:55:41",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 51.8888669014,
+  "min_score": 45.5126914978,
+  "max_score": 59.3576431274,
+  "frame_scores": [
+    49.2541503906,
+    46.8340606689,
+    46.0671272278,
+    45.5126914978,
+    52.3507804871,
+    57.1504440308,
+    59.3576431274,
+    58.5840377808
+  ],
+  "fps": 2
+}

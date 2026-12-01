@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 06:54:34",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.dove.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3156001716852188,
+  "lpips-vgg_min": 0.2953283488750458,
+  "lpips-vgg_max": 0.3540108799934387,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3540108799934387,
+    0.3004317879676819,
+    0.31062057614326477,
+    0.3240669369697571,
+    0.31771546602249146,
+    0.3081701397895813,
+    0.2953283488750458,
+    0.3144572377204895
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:32:57",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.seedvr2.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.45562977716326714,
+  "lpips-alex_min": 0.43301865458488464,
+  "lpips-alex_max": 0.4782443344593048,
+  "num_frames": 8,
+  "frame_distances": [
+    0.43301865458488464,
+    0.44885534048080444,
+    0.4497797191143036,
+    0.4695829153060913,
+    0.4782443344593048,
+    0.45557522773742676,
+    0.4582134187221527,
+    0.4517686069011688
+  ]
+}

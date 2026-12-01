@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:33:31",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp39.dove.mkv",
+  "compression": 4.5218230247497555,
+  "content": 4.123827981948852,
+  "distortion": 4.695559883117676,
+  "compression_content": 4.610565280914306,
+  "compression_distortion": 4.3880537986755375,
+  "content_distortion": 4.272148513793946,
+  "compression_content_distortion": 4.184643650054932,
+  "uvq_score": 4.184643650054932
+}

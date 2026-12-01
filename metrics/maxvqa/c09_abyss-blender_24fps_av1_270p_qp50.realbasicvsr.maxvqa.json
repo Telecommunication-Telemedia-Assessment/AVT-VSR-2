@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:47:37",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.realbasicvsr.mkv",
+  "high quality vs low quality": 0.7116294469027081,
+  "good content vs bad content": 0.635032210743253,
+  "organized composition vs chaotic composition": 0.383412133405868,
+  "vibrant color vs faded color": 0.6241888988813185,
+  "contrastive lighting vs gloomy lighting": 0.6693343762105148,
+  "consistent trajectory vs incoherent trajectory": 0.8362938836799938,
+  "good aesthetics vs bad aesthetics": 0.6451810057180966,
+  "sharp vs fuzzy": 0.8287038954773086,
+  "in-focus vs out-of-focus": 0.8071336724519735,
+  "noiseless vs noisy": 0.8263606275094518,
+  "clear-motion vs blurry-motion": 0.45305036482148064,
+  "stable vs shaky": 0.9541129602301277,
+  "well-exposed vs poorly-exposed": 0.780349642165357,
+  "original vs compressed": 0.7844546039100724,
+  "fluent vs choppy": 0.7663336209737547,
+  "clear vs severely degraded": 0.7136193147185365,
+  "overall_score": 0.7136994161124885
+}

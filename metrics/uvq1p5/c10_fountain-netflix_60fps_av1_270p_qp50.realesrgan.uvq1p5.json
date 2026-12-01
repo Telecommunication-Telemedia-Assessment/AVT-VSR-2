@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:42:13",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.realesrgan.mkv",
+  "uvq1p5_score": 3.722719669342041,
+  "per_frame_scores": [
+    3.683713912963867,
+    3.612281560897827,
+    3.8023834228515625,
+    3.792499303817749
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

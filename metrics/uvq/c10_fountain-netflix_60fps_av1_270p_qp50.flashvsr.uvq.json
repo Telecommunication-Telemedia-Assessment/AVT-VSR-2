@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:31:56",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.flashvsr.mkv",
+  "compression": 3.7476447582244874,
+  "content": 3.9040112018585207,
+  "distortion": 4.249638366699219,
+  "compression_content": 4.09280424118042,
+  "compression_distortion": 4.056836557388306,
+  "content_distortion": 4.466600322723389,
+  "compression_content_distortion": 4.4200968742370605,
+  "uvq_score": 4.4200968742370605
+}

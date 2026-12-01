@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:08:06",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.dove.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 48.957234859475,
+  "min_score": 38.1118965149,
+  "max_score": 65.7609100342,
+  "frame_scores": [
+    39.7602348328,
+    44.3647613525,
+    65.7609100342,
+    46.3202056885,
+    54.7332420349,
+    47.5288085938,
+    55.0778198242,
+    38.1118965149
+  ],
+  "fps": 2
+}

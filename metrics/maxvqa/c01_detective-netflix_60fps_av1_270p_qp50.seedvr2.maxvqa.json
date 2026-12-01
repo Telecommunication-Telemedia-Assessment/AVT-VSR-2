@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:15:14",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp50.seedvr2.mkv",
+  "high quality vs low quality": 0.6052760939510982,
+  "good content vs bad content": 0.5284957759910628,
+  "organized composition vs chaotic composition": 0.3146527670797112,
+  "vibrant color vs faded color": 0.652403992921225,
+  "contrastive lighting vs gloomy lighting": 0.6511828122364859,
+  "consistent trajectory vs incoherent trajectory": 0.7435562822252291,
+  "good aesthetics vs bad aesthetics": 0.5694217513027108,
+  "sharp vs fuzzy": 0.7838909083533679,
+  "in-focus vs out-of-focus": 0.6781834617837534,
+  "noiseless vs noisy": 0.7657525498941951,
+  "clear-motion vs blurry-motion": 0.3506554483639501,
+  "stable vs shaky": 0.9463197640064033,
+  "well-exposed vs poorly-exposed": 0.7772080866510499,
+  "original vs compressed": 0.737611402396917,
+  "fluent vs choppy": 0.5784912679708171,
+  "clear vs severely degraded": 0.5741474458318783,
+  "overall_score": 0.6410781131849909
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:19:17",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp39.seedvr2.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.20058967731893063,
+  "lpips-alex_min": 0.19591712951660156,
+  "lpips-alex_max": 0.21378175914287567,
+  "num_frames": 8,
+  "frame_distances": [
+    0.21378175914287567,
+    0.20947076380252838,
+    0.19744132459163666,
+    0.19826902449131012,
+    0.1959771066904068,
+    0.19593128561973572,
+    0.19591712951660156,
+    0.1979290246963501
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:37:16",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.seedvr2.mkv",
+  "compression": 4.566788196563721,
+  "content": 4.06463942527771,
+  "distortion": 4.742725563049317,
+  "compression_content": 4.611800861358643,
+  "compression_distortion": 4.30559892654419,
+  "content_distortion": 4.434130096435547,
+  "compression_content_distortion": 4.244787502288818,
+  "uvq_score": 4.244787502288818
+}

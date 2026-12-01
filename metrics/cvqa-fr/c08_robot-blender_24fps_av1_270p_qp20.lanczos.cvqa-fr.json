@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:09:30",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.570970058441162
+}

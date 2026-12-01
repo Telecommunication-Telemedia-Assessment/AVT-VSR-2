@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 06:27:26",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp39.realesrgan.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.30665313825011253,
+  "lpips-vgg_min": 0.3011132478713989,
+  "lpips-vgg_max": 0.3153168559074402,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3153168559074402,
+    0.3085281550884247,
+    0.3044136166572571,
+    0.30372151732444763,
+    0.3024008572101593,
+    0.3011132478713989,
+    0.30765533447265625,
+    0.3100755214691162
+  ]
+}

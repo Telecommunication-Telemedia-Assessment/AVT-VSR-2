@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:09:02",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.4515204429626465
+}

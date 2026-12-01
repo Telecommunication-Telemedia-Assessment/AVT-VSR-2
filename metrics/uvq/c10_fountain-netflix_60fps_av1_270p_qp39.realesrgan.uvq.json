@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:30:16",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.realesrgan.mkv",
+  "compression": 3.898605394363403,
+  "content": 3.8764383792877197,
+  "distortion": 4.340078639984131,
+  "compression_content": 4.032999515533447,
+  "compression_distortion": 4.122264719009399,
+  "content_distortion": 4.307069778442383,
+  "compression_content_distortion": 4.371512126922608,
+  "uvq_score": 4.371512126922608
+}

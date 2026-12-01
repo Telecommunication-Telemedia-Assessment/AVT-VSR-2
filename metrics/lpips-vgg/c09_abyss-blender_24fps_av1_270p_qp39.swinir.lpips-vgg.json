@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:23:07",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3219463936984539,
+  "lpips-vgg_min": 0.3150898814201355,
+  "lpips-vgg_max": 0.32847779989242554,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3207380771636963,
+    0.3271907567977905,
+    0.32138314843177795,
+    0.3150898814201355,
+    0.3221164643764496,
+    0.32096412777900696,
+    0.3196108937263489,
+    0.32847779989242554
+  ]
+}

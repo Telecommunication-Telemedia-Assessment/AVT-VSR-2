@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:29:46",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp39.swinir.mkv",
+  "high quality vs low quality": 0.8565778356341932,
+  "good content vs bad content": 0.8450402130614547,
+  "organized composition vs chaotic composition": 0.6754246197859884,
+  "vibrant color vs faded color": 0.8333701586030716,
+  "contrastive lighting vs gloomy lighting": 0.7738832289692538,
+  "consistent trajectory vs incoherent trajectory": 0.8868993160906767,
+  "good aesthetics vs bad aesthetics": 0.8612490562259865,
+  "sharp vs fuzzy": 0.8961868803347198,
+  "in-focus vs out-of-focus": 0.8494826763744535,
+  "noiseless vs noisy": 0.9096450257600946,
+  "clear-motion vs blurry-motion": 0.6659793168705314,
+  "stable vs shaky": 0.9572487117080494,
+  "well-exposed vs poorly-exposed": 0.8865491933415479,
+  "original vs compressed": 0.871819606097668,
+  "fluent vs choppy": 0.8250731001593072,
+  "clear vs severely degraded": 0.8709579354132814,
+  "overall_score": 0.8415866796518924
+}

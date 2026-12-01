@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:05:34",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.swinir.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 38.0920929908875,
+  "min_score": 32.3602523804,
+  "max_score": 44.6795501709,
+  "frame_scores": [
+    40.8317871094,
+    44.6795501709,
+    32.3602523804,
+    35.1866531372,
+    38.2784461975,
+    34.372467041,
+    42.4170608521,
+    36.6105270386
+  ],
+  "fps": 2
+}

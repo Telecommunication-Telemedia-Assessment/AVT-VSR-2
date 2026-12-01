@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:54:28",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp39.realesrgan.mkv",
+  "high quality vs low quality": 0.8069105647487308,
+  "good content vs bad content": 0.7975148099199786,
+  "organized composition vs chaotic composition": 0.47702780195614947,
+  "vibrant color vs faded color": 0.8247399645060703,
+  "contrastive lighting vs gloomy lighting": 0.760912053331553,
+  "consistent trajectory vs incoherent trajectory": 0.8129465273666058,
+  "good aesthetics vs bad aesthetics": 0.7881205615378052,
+  "sharp vs fuzzy": 0.8687667646086691,
+  "in-focus vs out-of-focus": 0.813539886971366,
+  "noiseless vs noisy": 0.8816090694480567,
+  "clear-motion vs blurry-motion": 0.4113288035598197,
+  "stable vs shaky": 0.9237674150230616,
+  "well-exposed vs poorly-exposed": 0.8693097024566238,
+  "original vs compressed": 0.8440965558908257,
+  "fluent vs choppy": 0.8142972607662282,
+  "clear vs severely degraded": 0.7945249739062051,
+  "overall_score": 0.7805882947498592
+}

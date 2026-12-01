@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:47:17",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.dove.mkv",
+  "compression": 4.4978021621704105,
+  "content": 4.94173526763916,
+  "distortion": 4.680461406707764,
+  "compression_content": 4.980995082855225,
+  "compression_distortion": 4.763884830474853,
+  "content_distortion": 5.166727924346924,
+  "compression_content_distortion": 5.307452297210693,
+  "uvq_score": 5.307452297210693
+}

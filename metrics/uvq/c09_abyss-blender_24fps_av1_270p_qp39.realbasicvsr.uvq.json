@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:21:14",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.realbasicvsr.mkv",
+  "compression": 4.51697187423706,
+  "content": 4.006226634979248,
+  "distortion": 5.101562023162842,
+  "compression_content": 4.197585582733154,
+  "compression_distortion": 4.535247325897217,
+  "content_distortion": 4.595643997192383,
+  "compression_content_distortion": 4.363083553314209,
+  "uvq_score": 4.363083553314209
+}

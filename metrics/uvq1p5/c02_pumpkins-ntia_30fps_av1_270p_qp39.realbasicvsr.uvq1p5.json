@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 20:58:12",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.realbasicvsr.mkv",
+  "uvq1p5_score": 4.58681583404541,
+  "per_frame_scores": [
+    4.560130596160889,
+    4.570755958557129,
+    4.609021186828613,
+    4.607357025146484
+  ],
+  "frame_indices": [
+    0,
+    30,
+    60,
+    90
+  ]
+}

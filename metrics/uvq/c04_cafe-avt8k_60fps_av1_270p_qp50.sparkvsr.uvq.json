@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:37:34",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "compression": 4.602631950378418,
+  "content": 4.526424884796143,
+  "distortion": 4.900622463226318,
+  "compression_content": 4.8668828964233395,
+  "compression_distortion": 4.778417110443115,
+  "content_distortion": 4.7064821243286135,
+  "compression_content_distortion": 4.738238048553467,
+  "uvq_score": 4.738238048553467
+}

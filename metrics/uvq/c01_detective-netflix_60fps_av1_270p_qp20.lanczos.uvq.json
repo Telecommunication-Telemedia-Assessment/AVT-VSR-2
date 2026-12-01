@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 18:56:59",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.lanczos.mkv",
+  "compression": 3.2984515190124513,
+  "content": 4.1128684997558596,
+  "distortion": 3.76608943939209,
+  "compression_content": 3.6058752059936525,
+  "compression_distortion": 3.499820613861084,
+  "content_distortion": 3.869738292694092,
+  "compression_content_distortion": 3.6082916259765625,
+  "uvq_score": 3.6082916259765625
+}

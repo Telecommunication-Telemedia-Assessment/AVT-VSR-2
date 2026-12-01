@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:42:32",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp50.dove.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -21.45538814875,
+  "min_score": -24.43299564,
+  "max_score": -17.74864473,
+  "frame_scores": [
+    -20.80788192,
+    -22.41006529,
+    -21.69551991,
+    -24.43299564,
+    -21.67548989,
+    -17.74864473,
+    -21.79423901,
+    -21.0782688
+  ],
+  "fps": 2
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:18:01",
+  "distorted": "c05_hearthstone-gvs_30fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.0,
+  "lpips-alex_min": 0.0,
+  "lpips-alex_max": 0.0,
+  "num_frames": 8,
+  "frame_distances": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

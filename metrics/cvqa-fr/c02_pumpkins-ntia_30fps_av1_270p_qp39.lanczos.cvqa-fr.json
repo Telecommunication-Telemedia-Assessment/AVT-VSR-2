@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:03:10",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.266761302947998
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:26:45",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.swinir.mkv",
+  "compression": 4.008233880996704,
+  "content": 3.394523048400879,
+  "distortion": 4.310481071472168,
+  "compression_content": 3.9690856456756594,
+  "compression_distortion": 4.172945117950439,
+  "content_distortion": 4.380361652374267,
+  "compression_content_distortion": 4.31826343536377,
+  "uvq_score": 4.31826343536377
+}

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:53:03",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp39.swinir.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 3.767190993771307
+}

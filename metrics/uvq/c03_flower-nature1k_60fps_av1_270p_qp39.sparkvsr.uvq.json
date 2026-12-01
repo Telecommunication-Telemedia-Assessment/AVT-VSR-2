@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:26:14",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.sparkvsr.mkv",
+  "compression": 4.3133221626281735,
+  "content": 3.5301448345184325,
+  "distortion": 4.620620155334473,
+  "compression_content": 4.162992238998413,
+  "compression_distortion": 4.567755889892578,
+  "content_distortion": 4.498223781585693,
+  "compression_content_distortion": 4.514230442047119,
+  "uvq_score": 4.514230442047119
+}

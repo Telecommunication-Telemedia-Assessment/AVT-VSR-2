@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:15:59",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp20.dove.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 31.00973796845,
+  "min_score": 25.1950302124,
+  "max_score": 34.0962562561,
+  "frame_scores": [
+    33.0601081848,
+    33.6542129517,
+    34.0962562561,
+    29.7244148254,
+    30.8270053864,
+    31.0487155914,
+    30.4721603394,
+    25.1950302124
+  ],
+  "fps": 2
+}

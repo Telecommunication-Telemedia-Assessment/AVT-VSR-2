@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 18:45:50",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "compression": 4.108059072494507,
+  "content": 4.079078960418701,
+  "distortion": 3.7024723052978517,
+  "compression_content": 4.3442634582519535,
+  "compression_distortion": 3.7964639186859133,
+  "content_distortion": 3.4238179206848143,
+  "compression_content_distortion": 3.4215322971343993,
+  "uvq_score": 3.4215322971343993
+}

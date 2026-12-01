@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:32:50",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.seedvr2.mkv",
+  "high quality vs low quality": 0.8635539333782747,
+  "good content vs bad content": 0.8625190169766507,
+  "organized composition vs chaotic composition": 0.7283578695601512,
+  "vibrant color vs faded color": 0.8458162697773661,
+  "contrastive lighting vs gloomy lighting": 0.780601696287064,
+  "consistent trajectory vs incoherent trajectory": 0.8927696668516552,
+  "good aesthetics vs bad aesthetics": 0.869307510358228,
+  "sharp vs fuzzy": 0.8928915724367673,
+  "in-focus vs out-of-focus": 0.8462089897345808,
+  "noiseless vs noisy": 0.9004977286527815,
+  "clear-motion vs blurry-motion": 0.643941122745573,
+  "stable vs shaky": 0.957080355430315,
+  "well-exposed vs poorly-exposed": 0.8901311076259945,
+  "original vs compressed": 0.8629600238044682,
+  "fluent vs choppy": 0.8271606558830201,
+  "clear vs severely degraded": 0.8741192611371653,
+  "overall_score": 0.8461197987900035
+}

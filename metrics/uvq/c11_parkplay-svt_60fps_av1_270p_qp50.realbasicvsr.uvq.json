@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:42:37",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.realbasicvsr.mkv",
+  "compression": 4.144559764862061,
+  "content": 3.77620530128479,
+  "distortion": 4.631541061401367,
+  "compression_content": 4.205231189727783,
+  "compression_distortion": 4.4441625595092775,
+  "content_distortion": 4.511462116241455,
+  "compression_content_distortion": 4.363026237487793,
+  "uvq_score": 4.363026237487793
+}

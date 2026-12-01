@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:33:29",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 2.5066505041725105
+}

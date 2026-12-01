@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:50:06",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.lanczos.mkv",
+  "high quality vs low quality": 0.40098389786899413,
+  "good content vs bad content": 0.29404508545595975,
+  "organized composition vs chaotic composition": 0.1937308149946622,
+  "vibrant color vs faded color": 0.47189671052441506,
+  "contrastive lighting vs gloomy lighting": 0.5265492428830307,
+  "consistent trajectory vs incoherent trajectory": 0.6631085264428179,
+  "good aesthetics vs bad aesthetics": 0.3623844417058578,
+  "sharp vs fuzzy": 0.5797571308118136,
+  "in-focus vs out-of-focus": 0.44311864581175686,
+  "noiseless vs noisy": 0.6058179175243437,
+  "clear-motion vs blurry-motion": 0.1876121761982719,
+  "stable vs shaky": 0.9304593228852968,
+  "well-exposed vs poorly-exposed": 0.7090409150760306,
+  "original vs compressed": 0.5855345227561085,
+  "fluent vs choppy": 0.5586931039967701,
+  "clear vs severely degraded": 0.35495881758808884,
+  "overall_score": 0.4917307045327637
+}

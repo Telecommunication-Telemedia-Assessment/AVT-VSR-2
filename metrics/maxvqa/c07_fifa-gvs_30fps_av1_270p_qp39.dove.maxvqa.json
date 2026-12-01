@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:07:37",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp39.dove.mkv",
+  "high quality vs low quality": 0.7504473568107056,
+  "good content vs bad content": 0.7523311943864712,
+  "organized composition vs chaotic composition": 0.4559771052091663,
+  "vibrant color vs faded color": 0.7769822888197386,
+  "contrastive lighting vs gloomy lighting": 0.7209976856245224,
+  "consistent trajectory vs incoherent trajectory": 0.8213113453133792,
+  "good aesthetics vs bad aesthetics": 0.7451652809270768,
+  "sharp vs fuzzy": 0.8378100847766858,
+  "in-focus vs out-of-focus": 0.7672915380082107,
+  "noiseless vs noisy": 0.838449762091616,
+  "clear-motion vs blurry-motion": 0.39632587075537,
+  "stable vs shaky": 0.9466966790754118,
+  "well-exposed vs poorly-exposed": 0.8538040149610739,
+  "original vs compressed": 0.8085350378456727,
+  "fluent vs choppy": 0.794383591281583,
+  "clear vs severely degraded": 0.7398774805575663,
+  "overall_score": 0.7503991447777658
+}

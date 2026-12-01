@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:26:25",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 22.27079200745,
+  "min_score": 20.0302524567,
+  "max_score": 25.0458221436,
+  "frame_scores": [
+    25.0458221436,
+    22.8838615417,
+    21.4299182892,
+    21.9077396393,
+    20.5557403564,
+    23.0114479065,
+    23.3015537262,
+    20.0302524567
+  ],
+  "fps": 2
+}

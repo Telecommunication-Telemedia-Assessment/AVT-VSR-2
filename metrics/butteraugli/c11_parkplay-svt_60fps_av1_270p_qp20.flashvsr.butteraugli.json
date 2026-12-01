@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:23:46",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.flashvsr.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 45.9441957473875,
+  "min_score": 43.2621040344,
+  "max_score": 54.6011924744,
+  "frame_scores": [
+    44.3042411804,
+    54.6011924744,
+    44.6725883484,
+    44.6948013306,
+    43.4786605835,
+    45.9583435059,
+    46.5816345215,
+    43.2621040344
+  ],
+  "fps": 2
+}

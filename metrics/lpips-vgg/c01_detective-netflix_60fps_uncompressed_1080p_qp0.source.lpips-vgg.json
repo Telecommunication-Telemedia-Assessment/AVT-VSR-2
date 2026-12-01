@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 05:05:41",
+  "distorted": "c01_detective-netflix_60fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.0,
+  "lpips-vgg_min": 0.0,
+  "lpips-vgg_max": 0.0,
+  "num_frames": 8,
+  "frame_distances": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:11:09",
+  "distorted": "c09_abyss-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 4.672545909881592
+}

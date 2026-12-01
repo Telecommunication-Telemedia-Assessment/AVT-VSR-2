@@ -1,0 +1,20 @@
+{
+  "file": "c07_fifa-gvs_30fps_av1_270p_qp50.seedvr2.mkv",
+  "name": "c07_fifa-gvs_30fps_av1_270p_qp50.seedvr2",
+  "timestamp": "2026-06-15 15:58:49",
+  "width": 1920,
+  "height": 1080,
+  "framerate": 30.0,
+  "avg_framerate": 30.0,
+  "timebase": "1/1000",
+  "pixel_format": "yuv420p",
+  "bit_depth": 8.0,
+  "color_range": "tv",
+  "codec": "ffv1",
+  "codec_name": "FFmpeg video codec #1",
+  "encoder": "Lavc62.28.101 ffv1",
+  "format": "matroska,webm",
+  "filesize": 88202660,
+  "bitrate": 176405320,
+  "duration": 4.0
+}

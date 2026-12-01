@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:03:52",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.realesrgan.mkv",
+  "uvq1p5_score": 4.403135776519775,
+  "per_frame_scores": [
+    4.360012054443359,
+    4.287752151489258,
+    4.4401397705078125,
+    4.524638652801514
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

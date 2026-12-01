@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:25:50",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 4.1703846024999995,
+  "min_score": 0.17191942,
+  "max_score": 9.36443166,
+  "frame_scores": [
+    8.60356694,
+    9.36443166,
+    5.89446424,
+    1.83030773,
+    4.63107595,
+    1.77687678,
+    0.17191942,
+    1.0904341
+  ],
+  "fps": 2
+}

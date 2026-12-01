@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:35:49",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.seedvr2.mkv",
+  "compression": 4.201161670684814,
+  "content": 3.611533689498901,
+  "distortion": 4.315569972991943,
+  "compression_content": 3.9714962005615235,
+  "compression_distortion": 4.397510147094726,
+  "content_distortion": 4.04219331741333,
+  "compression_content_distortion": 4.114847087860108,
+  "uvq_score": 4.114847087860108
+}

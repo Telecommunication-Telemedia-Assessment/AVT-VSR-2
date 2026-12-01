@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:36:52",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp50.swinir.mkv",
+  "high quality vs low quality": 0.8583090248679254,
+  "good content vs bad content": 0.8475535794761524,
+  "organized composition vs chaotic composition": 0.6815929696591745,
+  "vibrant color vs faded color": 0.8385541654843869,
+  "contrastive lighting vs gloomy lighting": 0.777667218553851,
+  "consistent trajectory vs incoherent trajectory": 0.8885927408130092,
+  "good aesthetics vs bad aesthetics": 0.8651001133811705,
+  "sharp vs fuzzy": 0.8919560590477067,
+  "in-focus vs out-of-focus": 0.8450539119098003,
+  "noiseless vs noisy": 0.9056560523236582,
+  "clear-motion vs blurry-motion": 0.6690680830203783,
+  "stable vs shaky": 0.9590876648858128,
+  "well-exposed vs poorly-exposed": 0.8854136533823596,
+  "original vs compressed": 0.8740451724994824,
+  "fluent vs choppy": 0.8231379587187623,
+  "clear vs severely degraded": 0.8723287148246757,
+  "overall_score": 0.842694817678019
+}

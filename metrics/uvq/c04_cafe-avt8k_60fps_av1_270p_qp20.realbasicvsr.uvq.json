@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:32:12",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "compression": 4.54726619720459,
+  "content": 4.6111163139343265,
+  "distortion": 4.8561616897583,
+  "compression_content": 5.02844820022583,
+  "compression_distortion": 4.680127048492432,
+  "content_distortion": 4.716508960723877,
+  "compression_content_distortion": 4.897154045104981,
+  "uvq_score": 4.897154045104981
+}

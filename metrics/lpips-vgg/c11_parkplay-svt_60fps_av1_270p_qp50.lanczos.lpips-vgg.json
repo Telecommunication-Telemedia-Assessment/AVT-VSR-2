@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 08:02:38",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.lanczos.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.5729068517684937,
+  "lpips-vgg_min": 0.5585136413574219,
+  "lpips-vgg_max": 0.5854963660240173,
+  "num_frames": 8,
+  "frame_distances": [
+    0.5585136413574219,
+    0.567154049873352,
+    0.5761053562164307,
+    0.5727494359016418,
+    0.5676697492599487,
+    0.5854963660240173,
+    0.5794228315353394,
+    0.5761433839797974
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:13:28",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.sparkvsr.mkv",
+  "compression": 4.356991004943848,
+  "content": 3.8835299968719483,
+  "distortion": 4.63515338897705,
+  "compression_content": 4.241377067565918,
+  "compression_distortion": 4.509748268127441,
+  "content_distortion": 4.521822357177735,
+  "compression_content_distortion": 4.55949182510376,
+  "uvq_score": 4.55949182510376
+}

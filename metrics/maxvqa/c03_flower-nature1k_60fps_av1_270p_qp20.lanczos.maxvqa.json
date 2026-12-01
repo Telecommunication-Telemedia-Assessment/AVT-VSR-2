@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:39:57",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.lanczos.mkv",
+  "high quality vs low quality": 0.7484162232166639,
+  "good content vs bad content": 0.717664450555522,
+  "organized composition vs chaotic composition": 0.5176328012344323,
+  "vibrant color vs faded color": 0.7702902866110092,
+  "contrastive lighting vs gloomy lighting": 0.7297317400804391,
+  "consistent trajectory vs incoherent trajectory": 0.8373882567082007,
+  "good aesthetics vs bad aesthetics": 0.7270005565285822,
+  "sharp vs fuzzy": 0.790283653011529,
+  "in-focus vs out-of-focus": 0.7011210352863366,
+  "noiseless vs noisy": 0.8184280006355549,
+  "clear-motion vs blurry-motion": 0.3930492547806579,
+  "stable vs shaky": 0.9495311601393309,
+  "well-exposed vs poorly-exposed": 0.8438131541606236,
+  "original vs compressed": 0.775574666611128,
+  "fluent vs choppy": 0.7983833986185357,
+  "clear vs severely degraded": 0.7234359129371374,
+  "overall_score": 0.7401090344447302
+}

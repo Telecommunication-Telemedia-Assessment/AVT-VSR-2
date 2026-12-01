@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:24:25",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.dove.mkv",
+  "high quality vs low quality": 0.7337337587982194,
+  "good content vs bad content": 0.7131486892955343,
+  "organized composition vs chaotic composition": 0.4194632047563656,
+  "vibrant color vs faded color": 0.8068494683101686,
+  "contrastive lighting vs gloomy lighting": 0.7332501007069844,
+  "consistent trajectory vs incoherent trajectory": 0.7176128301422036,
+  "good aesthetics vs bad aesthetics": 0.7333822177304874,
+  "sharp vs fuzzy": 0.8483391888446988,
+  "in-focus vs out-of-focus": 0.7373573355718199,
+  "noiseless vs noisy": 0.8566359038750713,
+  "clear-motion vs blurry-motion": 0.366041374891244,
+  "stable vs shaky": 0.9031513341273899,
+  "well-exposed vs poorly-exposed": 0.8252514767147882,
+  "original vs compressed": 0.824920268227613,
+  "fluent vs choppy": 0.6368385739677452,
+  "clear vs severely degraded": 0.7129950491566294,
+  "overall_score": 0.7230606734448103
+}

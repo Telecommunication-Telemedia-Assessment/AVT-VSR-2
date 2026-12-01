@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:28:20",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.sparkvsr.mkv",
+  "high quality vs low quality": 0.743151655812793,
+  "good content vs bad content": 0.7312938320505834,
+  "organized composition vs chaotic composition": 0.4013763762711717,
+  "vibrant color vs faded color": 0.7961177400272322,
+  "contrastive lighting vs gloomy lighting": 0.7408243910189246,
+  "consistent trajectory vs incoherent trajectory": 0.7161261657397693,
+  "good aesthetics vs bad aesthetics": 0.7349056842998685,
+  "sharp vs fuzzy": 0.8572056260537275,
+  "in-focus vs out-of-focus": 0.788221920083144,
+  "noiseless vs noisy": 0.8602447147900085,
+  "clear-motion vs blurry-motion": 0.37116321676900615,
+  "stable vs shaky": 0.9072436034021445,
+  "well-exposed vs poorly-exposed": 0.8275083732347933,
+  "original vs compressed": 0.8349434794292088,
+  "fluent vs choppy": 0.6583143627455033,
+  "clear vs severely degraded": 0.7144179495092476,
+  "overall_score": 0.7301911932023204
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:17:12",
+  "distorted": "c08_robot-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "compression": 4.182956981658935,
+  "content": 3.5557580947875977,
+  "distortion": 4.492207813262939,
+  "compression_content": 4.087586307525635,
+  "compression_distortion": 4.330273818969727,
+  "content_distortion": 4.15208854675293,
+  "compression_content_distortion": 4.1744325160980225,
+  "uvq_score": 4.1744325160980225
+}

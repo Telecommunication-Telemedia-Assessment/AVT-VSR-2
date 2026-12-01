@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:35:31",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "high quality vs low quality": 0.7486907908076218,
+  "good content vs bad content": 0.7437493234882862,
+  "organized composition vs chaotic composition": 0.4492091779321068,
+  "vibrant color vs faded color": 0.7486954597728891,
+  "contrastive lighting vs gloomy lighting": 0.7198304212860459,
+  "consistent trajectory vs incoherent trajectory": 0.8363923883297502,
+  "good aesthetics vs bad aesthetics": 0.7330640716777621,
+  "sharp vs fuzzy": 0.8281123588741636,
+  "in-focus vs out-of-focus": 0.7882488549185604,
+  "noiseless vs noisy": 0.8318443272803291,
+  "clear-motion vs blurry-motion": 0.45237640462478723,
+  "stable vs shaky": 0.9509934997761477,
+  "well-exposed vs poorly-exposed": 0.8314760171711624,
+  "original vs compressed": 0.7991048720998484,
+  "fluent vs choppy": 0.8084272905991741,
+  "clear vs severely degraded": 0.745120814226656,
+  "overall_score": 0.7509585045540808
+}

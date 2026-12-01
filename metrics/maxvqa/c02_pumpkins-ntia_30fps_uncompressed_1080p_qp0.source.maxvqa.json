@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:37:40",
+  "distorted": "c02_pumpkins-ntia_30fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.8693153541206204,
+  "good content vs bad content": 0.8587604719500046,
+  "organized composition vs chaotic composition": 0.7421593004462078,
+  "vibrant color vs faded color": 0.8451922487514777,
+  "contrastive lighting vs gloomy lighting": 0.7819853497684818,
+  "consistent trajectory vs incoherent trajectory": 0.8943629525403605,
+  "good aesthetics vs bad aesthetics": 0.8781395354444076,
+  "sharp vs fuzzy": 0.9008124448467921,
+  "in-focus vs out-of-focus": 0.86478092057025,
+  "noiseless vs noisy": 0.9136501126216683,
+  "clear-motion vs blurry-motion": 0.707007944440891,
+  "stable vs shaky": 0.9611163152878174,
+  "well-exposed vs poorly-exposed": 0.8930262681799271,
+  "original vs compressed": 0.8863198472210068,
+  "fluent vs choppy": 0.826925867496608,
+  "clear vs severely degraded": 0.8832672800969295,
+  "overall_score": 0.8566763883614655
+}

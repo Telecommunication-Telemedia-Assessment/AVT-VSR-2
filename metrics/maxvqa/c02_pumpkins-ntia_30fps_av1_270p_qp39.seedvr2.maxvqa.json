@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:28:58",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.seedvr2.mkv",
+  "high quality vs low quality": 0.8699051686772185,
+  "good content vs bad content": 0.8732358865687238,
+  "organized composition vs chaotic composition": 0.7271002776304591,
+  "vibrant color vs faded color": 0.8475666354600662,
+  "contrastive lighting vs gloomy lighting": 0.7845792869066535,
+  "consistent trajectory vs incoherent trajectory": 0.8965279914885341,
+  "good aesthetics vs bad aesthetics": 0.8805920133868129,
+  "sharp vs fuzzy": 0.8981536606336858,
+  "in-focus vs out-of-focus": 0.8512611575373665,
+  "noiseless vs noisy": 0.9137864519708696,
+  "clear-motion vs blurry-motion": 0.6804458537586553,
+  "stable vs shaky": 0.9594809746493308,
+  "well-exposed vs poorly-exposed": 0.8942955799962878,
+  "original vs compressed": 0.8771485685837198,
+  "fluent vs choppy": 0.8266194362481456,
+  "clear vs severely degraded": 0.8822581165438327,
+  "overall_score": 0.8539348162525227
+}

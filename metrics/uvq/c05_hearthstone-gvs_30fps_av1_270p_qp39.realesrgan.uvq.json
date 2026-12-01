@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:41:49",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp39.realesrgan.mkv",
+  "compression": 4.374250984191894,
+  "content": 4.527566528320312,
+  "distortion": 4.473961257934571,
+  "compression_content": 4.4278099060058596,
+  "compression_distortion": 4.332050037384033,
+  "content_distortion": 4.481459999084473,
+  "compression_content_distortion": 4.387383937835693,
+  "uvq_score": 4.387383937835693
+}

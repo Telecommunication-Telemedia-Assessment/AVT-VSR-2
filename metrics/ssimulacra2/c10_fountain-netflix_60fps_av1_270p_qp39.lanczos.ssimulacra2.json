@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:54:48",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -46.00303537875,
+  "min_score": -48.23380996,
+  "max_score": -42.61829664,
+  "frame_scores": [
+    -44.55835848,
+    -46.215643,
+    -45.95261106,
+    -46.96000258,
+    -42.61829664,
+    -46.5600672,
+    -46.92549411,
+    -48.23380996
+  ],
+  "fps": 2
+}

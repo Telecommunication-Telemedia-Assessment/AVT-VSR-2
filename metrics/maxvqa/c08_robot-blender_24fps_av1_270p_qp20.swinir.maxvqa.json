@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:23:46",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.swinir.mkv",
+  "high quality vs low quality": 0.7939917700630867,
+  "good content vs bad content": 0.7988289860288333,
+  "organized composition vs chaotic composition": 0.4596588554946222,
+  "vibrant color vs faded color": 0.8323682346765299,
+  "contrastive lighting vs gloomy lighting": 0.7670076506247954,
+  "consistent trajectory vs incoherent trajectory": 0.7601045954692762,
+  "good aesthetics vs bad aesthetics": 0.8038119924146584,
+  "sharp vs fuzzy": 0.8850274379323925,
+  "in-focus vs out-of-focus": 0.8204043544038604,
+  "noiseless vs noisy": 0.8859336131130529,
+  "clear-motion vs blurry-motion": 0.4375261290661947,
+  "stable vs shaky": 0.9112922353158857,
+  "well-exposed vs poorly-exposed": 0.8694609036109717,
+  "original vs compressed": 0.8656500036929041,
+  "fluent vs choppy": 0.7295312341521877,
+  "clear vs severely degraded": 0.7773156528188596,
+  "overall_score": 0.774869603054882
+}

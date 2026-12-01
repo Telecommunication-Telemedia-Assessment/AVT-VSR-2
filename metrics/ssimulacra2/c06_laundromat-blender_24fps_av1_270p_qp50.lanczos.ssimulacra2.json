@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:38:22",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.lanczos.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 6.41069878125,
+  "min_score": 4.23613537,
+  "max_score": 11.70577338,
+  "frame_scores": [
+    11.70577338,
+    4.75870833,
+    4.34851406,
+    4.81613864,
+    4.23613537,
+    8.6763823,
+    4.64453556,
+    8.09940261
+  ],
+  "fps": 2
+}

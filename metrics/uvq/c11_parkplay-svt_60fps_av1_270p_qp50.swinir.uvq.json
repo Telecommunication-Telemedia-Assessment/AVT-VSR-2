@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:44:48",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.swinir.mkv",
+  "compression": 4.153585529327392,
+  "content": 3.602598857879639,
+  "distortion": 4.415573024749756,
+  "compression_content": 4.071889877319336,
+  "compression_distortion": 4.437034225463867,
+  "content_distortion": 4.299487018585205,
+  "compression_content_distortion": 4.246150493621826,
+  "uvq_score": 4.246150493621826
+}

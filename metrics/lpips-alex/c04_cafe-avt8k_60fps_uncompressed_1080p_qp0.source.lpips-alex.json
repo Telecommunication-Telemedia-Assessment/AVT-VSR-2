@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:15:39",
+  "distorted": "c04_cafe-avt8k_60fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.0,
+  "lpips-alex_min": 0.0,
+  "lpips-alex_max": 0.0,
+  "num_frames": 8,
+  "frame_distances": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

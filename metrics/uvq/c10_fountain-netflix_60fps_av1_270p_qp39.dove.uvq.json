@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:28:58",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.dove.mkv",
+  "compression": 3.865719223022461,
+  "content": 3.55745849609375,
+  "distortion": 3.988598108291626,
+  "compression_content": 3.92982702255249,
+  "compression_distortion": 4.046947336196899,
+  "content_distortion": 4.163459205627442,
+  "compression_content_distortion": 4.319981098175049,
+  "uvq_score": 4.319981098175049
+}

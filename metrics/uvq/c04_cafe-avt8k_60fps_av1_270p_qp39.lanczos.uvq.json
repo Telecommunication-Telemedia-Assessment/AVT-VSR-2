@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:33:59",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp39.lanczos.mkv",
+  "compression": 3.7604233264923095,
+  "content": 3.882565498352051,
+  "distortion": 3.699800157546997,
+  "compression_content": 3.907324695587158,
+  "compression_distortion": 3.709315872192383,
+  "content_distortion": 3.5021387100219727,
+  "compression_content_distortion": 3.625237798690796,
+  "uvq_score": 3.625237798690796
+}

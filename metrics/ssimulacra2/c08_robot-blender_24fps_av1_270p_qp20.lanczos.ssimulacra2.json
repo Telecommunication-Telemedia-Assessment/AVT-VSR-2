@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:44:28",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 37.12571393625,
+  "min_score": 33.77120946,
+  "max_score": 43.05608046,
+  "frame_scores": [
+    38.12784609,
+    43.05608046,
+    35.17756954,
+    37.19922622,
+    34.18595299,
+    38.67345817,
+    36.81436856,
+    33.77120946
+  ],
+  "fps": 2
+}

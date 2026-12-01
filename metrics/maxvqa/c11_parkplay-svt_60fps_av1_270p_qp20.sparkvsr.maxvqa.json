@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:15:11",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "high quality vs low quality": 0.7722734350503881,
+  "good content vs bad content": 0.7545270243982073,
+  "organized composition vs chaotic composition": 0.4412574781023492,
+  "vibrant color vs faded color": 0.8091860384189832,
+  "contrastive lighting vs gloomy lighting": 0.7515403275077202,
+  "consistent trajectory vs incoherent trajectory": 0.8145688709180487,
+  "good aesthetics vs bad aesthetics": 0.753034779237521,
+  "sharp vs fuzzy": 0.8581631321571233,
+  "in-focus vs out-of-focus": 0.7994433802326596,
+  "noiseless vs noisy": 0.8613031404175597,
+  "clear-motion vs blurry-motion": 0.4082083077220389,
+  "stable vs shaky": 0.9393481714220645,
+  "well-exposed vs poorly-exposed": 0.8528221157734588,
+  "original vs compressed": 0.8369685816601342,
+  "fluent vs choppy": 0.8086833142323788,
+  "clear vs severely degraded": 0.7664946022914302,
+  "overall_score": 0.7642389187213791
+}

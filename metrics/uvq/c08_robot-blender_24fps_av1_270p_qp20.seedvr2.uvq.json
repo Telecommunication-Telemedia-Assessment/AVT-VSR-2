@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:09:37",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.seedvr2.mkv",
+  "compression": 4.151133918762207,
+  "content": 3.696412992477417,
+  "distortion": 4.653923892974854,
+  "compression_content": 4.166325092315674,
+  "compression_distortion": 4.416848087310791,
+  "content_distortion": 4.328946876525879,
+  "compression_content_distortion": 4.296734619140625,
+  "uvq_score": 4.296734619140625
+}

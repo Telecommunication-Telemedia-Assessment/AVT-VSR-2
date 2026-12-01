@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:46:58",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.lanczos.mkv",
+  "high quality vs low quality": 0.4957454792544116,
+  "good content vs bad content": 0.4503064488375365,
+  "organized composition vs chaotic composition": 0.28040736083712703,
+  "vibrant color vs faded color": 0.346636019806847,
+  "contrastive lighting vs gloomy lighting": 0.4585558177648949,
+  "consistent trajectory vs incoherent trajectory": 0.7548011089078543,
+  "good aesthetics vs bad aesthetics": 0.4635192119904678,
+  "sharp vs fuzzy": 0.5893196252070032,
+  "in-focus vs out-of-focus": 0.6011974265482403,
+  "noiseless vs noisy": 0.6203015384066546,
+  "clear-motion vs blurry-motion": 0.26561749880697605,
+  "stable vs shaky": 0.9447107361072151,
+  "well-exposed vs poorly-exposed": 0.6691065768447229,
+  "original vs compressed": 0.5651459889671627,
+  "fluent vs choppy": 0.641451746190356,
+  "clear vs severely degraded": 0.4456127048495678,
+  "overall_score": 0.5370272055829398
+}

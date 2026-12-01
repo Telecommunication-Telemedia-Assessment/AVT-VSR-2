@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:22:18",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.sparkvsr.mkv",
+  "compression": 4.65348711013794,
+  "content": 3.9053234577178957,
+  "distortion": 4.685537815093994,
+  "compression_content": 4.141543006896972,
+  "compression_distortion": 4.499921894073486,
+  "content_distortion": 4.695961856842041,
+  "compression_content_distortion": 4.503708457946777,
+  "uvq_score": 4.503708457946777
+}

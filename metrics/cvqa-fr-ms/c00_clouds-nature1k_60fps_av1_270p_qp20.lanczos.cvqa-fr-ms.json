@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:14:54",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 4.140116450153073
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:05:00",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp50.realbasicvsr.mkv",
+  "compression": 4.472295665740967,
+  "content": 4.539632415771484,
+  "distortion": 4.567432308197022,
+  "compression_content": 4.336429595947266,
+  "compression_distortion": 4.345912265777588,
+  "content_distortion": 4.642855548858643,
+  "compression_content_distortion": 4.4439996719360355,
+  "uvq_score": 4.4439996719360355
+}

@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:36:00",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.flashvsr.mkv",
+  "compression": 4.39289493560791,
+  "content": 4.13971357345581,
+  "distortion": 4.524117660522461,
+  "compression_content": 4.577054500579834,
+  "compression_distortion": 4.340317153930664,
+  "content_distortion": 4.39334774017334,
+  "compression_content_distortion": 4.244081592559814,
+  "uvq_score": 4.244081592559814
+}

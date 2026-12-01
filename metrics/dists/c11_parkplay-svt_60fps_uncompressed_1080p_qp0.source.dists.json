@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-16 03:00:08",
+  "distorted": "c11_parkplay-svt_60fps_uncompressed_1080p_qp0.source.mkv",
+  "frame_numbers": [
+    15,
+    45,
+    75,
+    105,
+    135,
+    165,
+    195,
+    225
+  ],
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "dists",
+  "mean_score": -4.470348358154297e-08,
+  "min_score": -1.1920928955078125e-07,
+  "max_score": 0.0,
+  "frame_scores": {
+    "15": 0.0,
+    "45": -1.1920928955078125e-07,
+    "75": 0.0,
+    "105": -1.1920928955078125e-07,
+    "135": -1.1920928955078125e-07,
+    "165": 0.0,
+    "195": 0.0,
+    "225": 0.0
+  },
+  "stride": 30
+}

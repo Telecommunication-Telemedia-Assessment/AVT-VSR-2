@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:07:13",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp50.flashvsr.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.454299211502075
+}

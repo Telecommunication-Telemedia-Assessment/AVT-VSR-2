@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:48:05",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp50.dove.mkv",
+  "reference": "c05_hearthstone-gvs_30fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 31.9371275901875,
+  "min_score": 25.0045681,
+  "max_score": 43.217880249,
+  "frame_scores": [
+    28.7466259003,
+    41.0668487549,
+    33.7108078003,
+    25.7976913452,
+    25.0344657898,
+    25.0045681,
+    32.918132782,
+    43.217880249
+  ],
+  "fps": 2
+}

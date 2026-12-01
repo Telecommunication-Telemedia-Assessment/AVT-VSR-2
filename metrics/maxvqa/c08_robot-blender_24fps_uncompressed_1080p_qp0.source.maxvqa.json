@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:35:01",
+  "distorted": "c08_robot-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.6796282871534388,
+  "good content vs bad content": 0.682581334488146,
+  "organized composition vs chaotic composition": 0.35358187563890453,
+  "vibrant color vs faded color": 0.8032843947600565,
+  "contrastive lighting vs gloomy lighting": 0.7245616919448788,
+  "consistent trajectory vs incoherent trajectory": 0.6255753218422755,
+  "good aesthetics vs bad aesthetics": 0.6906172450323551,
+  "sharp vs fuzzy": 0.839302426925739,
+  "in-focus vs out-of-focus": 0.7081102488806927,
+  "noiseless vs noisy": 0.8505944440215464,
+  "clear-motion vs blurry-motion": 0.2853736495769343,
+  "stable vs shaky": 0.8597678091985915,
+  "well-exposed vs poorly-exposed": 0.8098860630236089,
+  "original vs compressed": 0.8032088404963913,
+  "fluent vs choppy": 0.6034875591731946,
+  "clear vs severely degraded": 0.6551961766443064,
+  "overall_score": 0.6859223355500662
+}

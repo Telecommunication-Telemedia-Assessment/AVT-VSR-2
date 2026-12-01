@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:23:34",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.flashvsr.mkv",
+  "high quality vs low quality": 0.8117018916548697,
+  "good content vs bad content": 0.7950230154980681,
+  "organized composition vs chaotic composition": 0.5414432101646537,
+  "vibrant color vs faded color": 0.8069681709890791,
+  "contrastive lighting vs gloomy lighting": 0.757756990144978,
+  "consistent trajectory vs incoherent trajectory": 0.8456198085679507,
+  "good aesthetics vs bad aesthetics": 0.801219642535394,
+  "sharp vs fuzzy": 0.8695073219728511,
+  "in-focus vs out-of-focus": 0.8270916281862402,
+  "noiseless vs noisy": 0.8804511502891845,
+  "clear-motion vs blurry-motion": 0.48772849670583523,
+  "stable vs shaky": 0.9480983360269533,
+  "well-exposed vs poorly-exposed": 0.8484663225184851,
+  "original vs compressed": 0.8478547640296209,
+  "fluent vs choppy": 0.8151949304733179,
+  "clear vs severely degraded": 0.8142065675118761,
+  "overall_score": 0.793645765454335
+}

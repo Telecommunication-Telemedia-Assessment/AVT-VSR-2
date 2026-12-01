@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 00:48:30",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "high quality vs low quality": 0.7031775048800616,
+  "good content vs bad content": 0.7134781348368898,
+  "organized composition vs chaotic composition": 0.5059783641065054,
+  "vibrant color vs faded color": 0.7555867882259759,
+  "contrastive lighting vs gloomy lighting": 0.7171474727238987,
+  "consistent trajectory vs incoherent trajectory": 0.803218453825088,
+  "good aesthetics vs bad aesthetics": 0.7136997231085238,
+  "sharp vs fuzzy": 0.7874086699480944,
+  "in-focus vs out-of-focus": 0.6699450117849282,
+  "noiseless vs noisy": 0.8163103372585028,
+  "clear-motion vs blurry-motion": 0.32546201902381244,
+  "stable vs shaky": 0.938476431112564,
+  "well-exposed vs poorly-exposed": 0.8310615311768095,
+  "original vs compressed": 0.7528002289114053,
+  "fluent vs choppy": 0.7593283872937774,
+  "clear vs severely degraded": 0.673790276334871,
+  "overall_score": 0.7166793334094818
+}

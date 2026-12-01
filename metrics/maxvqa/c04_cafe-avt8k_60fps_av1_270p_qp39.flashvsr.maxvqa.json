@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 23:08:11",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp39.flashvsr.mkv",
+  "high quality vs low quality": 0.874021642062526,
+  "good content vs bad content": 0.876344811525213,
+  "organized composition vs chaotic composition": 0.7865764604776324,
+  "vibrant color vs faded color": 0.8480795476392899,
+  "contrastive lighting vs gloomy lighting": 0.7841113514175075,
+  "consistent trajectory vs incoherent trajectory": 0.8991036911822109,
+  "good aesthetics vs bad aesthetics": 0.8875053558829539,
+  "sharp vs fuzzy": 0.9071400067026066,
+  "in-focus vs out-of-focus": 0.8608330889947043,
+  "noiseless vs noisy": 0.9176943835900189,
+  "clear-motion vs blurry-motion": 0.7500905680062928,
+  "stable vs shaky": 0.960447188006093,
+  "well-exposed vs poorly-exposed": 0.8949047098987366,
+  "original vs compressed": 0.8921404376327928,
+  "fluent vs choppy": 0.8270044782871933,
+  "clear vs severely degraded": 0.8925099570087789,
+  "overall_score": 0.8661567298946594
+}

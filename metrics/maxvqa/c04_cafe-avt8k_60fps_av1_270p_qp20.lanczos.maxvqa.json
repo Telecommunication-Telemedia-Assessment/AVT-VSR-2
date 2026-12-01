@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 23:01:58",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.lanczos.mkv",
+  "high quality vs low quality": 0.8355115821001594,
+  "good content vs bad content": 0.8289823738538656,
+  "organized composition vs chaotic composition": 0.7125633009426616,
+  "vibrant color vs faded color": 0.8262091515195118,
+  "contrastive lighting vs gloomy lighting": 0.7653026658353018,
+  "consistent trajectory vs incoherent trajectory": 0.8835518502382842,
+  "good aesthetics vs bad aesthetics": 0.8361067619093299,
+  "sharp vs fuzzy": 0.8700814341702683,
+  "in-focus vs out-of-focus": 0.796257496319604,
+  "noiseless vs noisy": 0.8828367207843447,
+  "clear-motion vs blurry-motion": 0.5530559546199386,
+  "stable vs shaky": 0.9584643250769085,
+  "well-exposed vs poorly-exposed": 0.8785749925123905,
+  "original vs compressed": 0.8392108186632559,
+  "fluent vs choppy": 0.7961822357780104,
+  "clear vs severely degraded": 0.8284129810683106,
+  "overall_score": 0.8182065403370092
+}

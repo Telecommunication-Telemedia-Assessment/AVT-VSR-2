@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:29:04",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp39.seedvr2.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": 14.63920485375,
+  "min_score": 11.55174724,
+  "max_score": 17.85667827,
+  "frame_scores": [
+    12.37278046,
+    16.17795974,
+    16.35711486,
+    16.80449323,
+    17.85667827,
+    13.88029582,
+    11.55174724,
+    12.11256921
+  ],
+  "fps": 2
+}

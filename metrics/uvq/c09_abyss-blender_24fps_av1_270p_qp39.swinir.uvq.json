@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:22:38",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.swinir.mkv",
+  "compression": 4.599257564544677,
+  "content": 3.9483402729034425,
+  "distortion": 4.980152225494384,
+  "compression_content": 4.32516450881958,
+  "compression_distortion": 4.67147159576416,
+  "content_distortion": 4.602720069885254,
+  "compression_content_distortion": 4.535267353057861,
+  "uvq_score": 4.535267353057861
+}

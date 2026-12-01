@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:49:42",
+  "distorted": "c11_parkplay-svt_60fps_uncompressed_1080p_qp0.source.mkv",
+  "uvq1p5_score": 4.1953840255737305,
+  "per_frame_scores": [
+    4.142003536224365,
+    4.175516128540039,
+    4.246384620666504,
+    4.217632293701172
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

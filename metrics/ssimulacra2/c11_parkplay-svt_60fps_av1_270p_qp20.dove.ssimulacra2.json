@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:58:30",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.dove.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -19.57977106875,
+  "min_score": -24.74059216,
+  "max_score": -15.47768,
+  "frame_scores": [
+    -18.61892904,
+    -23.65176857,
+    -15.47768,
+    -19.71022909,
+    -16.06447516,
+    -24.74059216,
+    -18.48632821,
+    -19.88816632
+  ],
+  "fps": 2
+}

@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:14:57",
+  "distorted": "c05_hearthstone-gvs_30fps_av1_270p_qp39.realesrgan.mkv",
+  "uvq1p5_score": 4.220612525939941,
+  "per_frame_scores": [
+    4.202395439147949,
+    4.212025165557861,
+    4.2544965744018555,
+    4.213532447814941
+  ],
+  "frame_indices": [
+    0,
+    30,
+    60,
+    90
+  ]
+}

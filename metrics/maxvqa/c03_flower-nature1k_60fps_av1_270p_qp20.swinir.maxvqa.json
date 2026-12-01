@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:44:41",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.swinir.mkv",
+  "high quality vs low quality": 0.850450171630976,
+  "good content vs bad content": 0.8474986240237823,
+  "organized composition vs chaotic composition": 0.6601932609996107,
+  "vibrant color vs faded color": 0.8340479128400375,
+  "contrastive lighting vs gloomy lighting": 0.7776469092117811,
+  "consistent trajectory vs incoherent trajectory": 0.8895882315681707,
+  "good aesthetics vs bad aesthetics": 0.8557021213061575,
+  "sharp vs fuzzy": 0.8814984016842328,
+  "in-focus vs out-of-focus": 0.8131592094527885,
+  "noiseless vs noisy": 0.8887724916207144,
+  "clear-motion vs blurry-motion": 0.5979521650177587,
+  "stable vs shaky": 0.9584308872692667,
+  "well-exposed vs poorly-exposed": 0.8804059626213558,
+  "original vs compressed": 0.851620697754213,
+  "fluent vs choppy": 0.8251673790286765,
+  "clear vs severely degraded": 0.8618304204868659,
+  "overall_score": 0.8296228029072743
+}

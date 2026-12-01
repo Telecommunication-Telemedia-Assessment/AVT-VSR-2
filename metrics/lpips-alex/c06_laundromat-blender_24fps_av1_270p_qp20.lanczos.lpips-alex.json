@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:18:17",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.29971443861722946,
+  "lpips-alex_min": 0.29026690125465393,
+  "lpips-alex_max": 0.3087778687477112,
+  "num_frames": 8,
+  "frame_distances": [
+    0.29306796193122864,
+    0.2913012206554413,
+    0.29026690125465393,
+    0.2941909730434418,
+    0.3070891499519348,
+    0.3042651414871216,
+    0.3087778687477112,
+    0.3087562918663025
+  ]
+}

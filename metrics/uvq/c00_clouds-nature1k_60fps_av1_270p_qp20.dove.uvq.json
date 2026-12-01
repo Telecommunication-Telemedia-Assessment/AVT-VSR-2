@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 18:24:04",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.dove.mkv",
+  "compression": 3.559355926513672,
+  "content": 3.6546985626220705,
+  "distortion": 3.6062142848968506,
+  "compression_content": 4.0338043689727785,
+  "compression_distortion": 3.447159194946289,
+  "content_distortion": 3.804231357574463,
+  "compression_content_distortion": 3.65932674407959,
+  "uvq_score": 3.65932674407959
+}

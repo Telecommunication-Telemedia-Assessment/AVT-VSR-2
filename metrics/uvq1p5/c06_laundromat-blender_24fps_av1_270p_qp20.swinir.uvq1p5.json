@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:19:24",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.swinir.mkv",
+  "uvq1p5_score": 4.275653839111328,
+  "per_frame_scores": [
+    4.166675567626953,
+    4.139760494232178,
+    4.381007671356201,
+    4.415171146392822
+  ],
+  "frame_indices": [
+    0,
+    24,
+    48,
+    72
+  ]
+}

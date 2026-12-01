@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:00:48",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 2.603634834289551
+}

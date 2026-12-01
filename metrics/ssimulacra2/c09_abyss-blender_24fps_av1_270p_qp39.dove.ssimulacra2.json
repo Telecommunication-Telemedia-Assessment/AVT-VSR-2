@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:49:35",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.dove.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -26.65779335375,
+  "min_score": -35.39936206,
+  "max_score": -18.82544833,
+  "frame_scores": [
+    -35.39936206,
+    -30.66844174,
+    -29.55132343,
+    -18.82544833,
+    -20.6137341,
+    -22.37177801,
+    -25.09564899,
+    -30.73661017
+  ],
+  "fps": 2
+}

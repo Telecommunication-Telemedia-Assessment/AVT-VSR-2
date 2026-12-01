@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:25:53",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.flashvsr.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.1808638572692871,
+  "lpips-alex_min": 0.17304308712482452,
+  "lpips-alex_max": 0.190352663397789,
+  "num_frames": 8,
+  "frame_distances": [
+    0.18909990787506104,
+    0.190352663397789,
+    0.18471679091453552,
+    0.1785263568162918,
+    0.17584139108657837,
+    0.17513297498226166,
+    0.17304308712482452,
+    0.18019768595695496
+  ]
+}

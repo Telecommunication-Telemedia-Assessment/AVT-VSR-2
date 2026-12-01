@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:44:20",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "uvq1p5_score": 4.3196024894714355,
+  "per_frame_scores": [
+    4.243334770202637,
+    4.263267517089844,
+    4.391434192657471,
+    4.380372524261475
+  ],
+  "frame_indices": [
+    0,
+    60,
+    120,
+    180
+  ]
+}

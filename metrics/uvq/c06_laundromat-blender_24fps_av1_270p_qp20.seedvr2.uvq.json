@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:49:17",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.seedvr2.mkv",
+  "compression": 4.399408531188965,
+  "content": 4.8995438575744625,
+  "distortion": 4.4357935905456545,
+  "compression_content": 4.970329856872558,
+  "compression_distortion": 4.647802543640137,
+  "content_distortion": 5.118308734893799,
+  "compression_content_distortion": 5.2078125,
+  "uvq_score": 5.2078125
+}

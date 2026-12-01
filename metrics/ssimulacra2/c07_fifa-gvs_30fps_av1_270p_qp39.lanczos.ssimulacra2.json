@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:41:32",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp39.lanczos.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -4.42399975625,
+  "min_score": -8.84599583,
+  "max_score": 0.10236971,
+  "frame_scores": [
+    0.10236971,
+    -4.32199962,
+    -6.39547837,
+    -8.84599583,
+    -2.78706101,
+    -3.23021738,
+    -5.97538587,
+    -3.93822968
+  ],
+  "fps": 2
+}

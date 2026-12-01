@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:14:53",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.realesrgan.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 46.8316817283625,
+  "min_score": 39.5048751831,
+  "max_score": 54.3884277344,
+  "frame_scores": [
+    39.5048751831,
+    54.3884277344,
+    43.7699203491,
+    53.6730003357,
+    41.9591560364,
+    49.8392868042,
+    46.6410560608,
+    44.8777313232
+  ],
+  "fps": 2
+}

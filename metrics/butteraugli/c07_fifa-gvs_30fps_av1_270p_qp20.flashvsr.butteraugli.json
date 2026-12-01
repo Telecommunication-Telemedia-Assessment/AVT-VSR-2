@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 20:57:16",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp20.flashvsr.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 55.183665752425,
+  "min_score": 45.9492492676,
+  "max_score": 71.7069396973,
+  "frame_scores": [
+    51.0866012573,
+    51.5961608887,
+    63.6058273315,
+    71.7069396973,
+    50.8816070557,
+    48.8232841492,
+    45.9492492676,
+    57.8196563721
+  ],
+  "fps": 2
+}

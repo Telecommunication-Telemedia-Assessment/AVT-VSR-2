@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:36:55",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp39.dove.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.37065691128373146,
+  "lpips-vgg_min": 0.3679105043411255,
+  "lpips-vgg_max": 0.3747692108154297,
+  "num_frames": 8,
+  "frame_distances": [
+    0.3679105043411255,
+    0.3698735237121582,
+    0.3747692108154297,
+    0.37174227833747864,
+    0.36849018931388855,
+    0.3689194321632385,
+    0.3738251030445099,
+    0.3697250485420227
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:07:32",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 44.3065528869625,
+  "min_score": 34.3644523621,
+  "max_score": 52.7798919678,
+  "frame_scores": [
+    39.3091964722,
+    38.2791213989,
+    34.3644523621,
+    52.7798919678,
+    47.2790908813,
+    52.4289474487,
+    48.3704872131,
+    41.6412353516
+  ],
+  "fps": 2
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:06:36",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.realesrgan.mkv",
+  "high quality vs low quality": 0.6707252765195023,
+  "good content vs bad content": 0.6050503775259385,
+  "organized composition vs chaotic composition": 0.3112621752463799,
+  "vibrant color vs faded color": 0.7397300395803291,
+  "contrastive lighting vs gloomy lighting": 0.6803708793602915,
+  "consistent trajectory vs incoherent trajectory": 0.7665300557964911,
+  "good aesthetics vs bad aesthetics": 0.6423312365191298,
+  "sharp vs fuzzy": 0.7826873541519301,
+  "in-focus vs out-of-focus": 0.6803683326713162,
+  "noiseless vs noisy": 0.8027687926186663,
+  "clear-motion vs blurry-motion": 0.3295263063242415,
+  "stable vs shaky": 0.9359351574074665,
+  "well-exposed vs poorly-exposed": 0.8069289591153914,
+  "original vs compressed": 0.7693150573740042,
+  "fluent vs choppy": 0.783591029688844,
+  "clear vs severely degraded": 0.6537029781057305,
+  "overall_score": 0.6850515005003533
+}

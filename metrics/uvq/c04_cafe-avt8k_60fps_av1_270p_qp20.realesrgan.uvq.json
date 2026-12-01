@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:32:28",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp20.realesrgan.mkv",
+  "compression": 4.617913913726807,
+  "content": 4.402306270599365,
+  "distortion": 4.9273981094360355,
+  "compression_content": 4.809447383880615,
+  "compression_distortion": 4.675878620147705,
+  "content_distortion": 4.705373382568359,
+  "compression_content_distortion": 4.711113166809082,
+  "uvq_score": 4.711113166809082
+}

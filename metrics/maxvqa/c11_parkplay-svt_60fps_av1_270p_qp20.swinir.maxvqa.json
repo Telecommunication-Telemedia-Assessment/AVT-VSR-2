@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:15:57",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp20.swinir.mkv",
+  "high quality vs low quality": 0.8190932101489775,
+  "good content vs bad content": 0.8025136353946374,
+  "organized composition vs chaotic composition": 0.5575521129647475,
+  "vibrant color vs faded color": 0.8278787155337044,
+  "contrastive lighting vs gloomy lighting": 0.7628562269904975,
+  "consistent trajectory vs incoherent trajectory": 0.8486037062276394,
+  "good aesthetics vs bad aesthetics": 0.8045877355778158,
+  "sharp vs fuzzy": 0.8827433771896326,
+  "in-focus vs out-of-focus": 0.8223755656771096,
+  "noiseless vs noisy": 0.8831709063311791,
+  "clear-motion vs blurry-motion": 0.4875331223350659,
+  "stable vs shaky": 0.9473813953882517,
+  "well-exposed vs poorly-exposed": 0.8724872997230141,
+  "original vs compressed": 0.856970366255395,
+  "fluent vs choppy": 0.8225651782236916,
+  "clear vs severely degraded": 0.8161923867418005,
+  "overall_score": 0.8009065587939475
+}

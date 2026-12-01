@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:42:19",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.dove.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.5390300750732422,
+  "lpips-vgg_min": 0.5326961278915405,
+  "lpips-vgg_max": 0.5470535755157471,
+  "num_frames": 8,
+  "frame_distances": [
+    0.5432314276695251,
+    0.5336858034133911,
+    0.5330742001533508,
+    0.535765528678894,
+    0.5326961278915405,
+    0.5416523814201355,
+    0.5450815558433533,
+    0.5470535755157471
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:47:35",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp50.swinir.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.5441602766513824,
+  "lpips-vgg_min": 0.5317521691322327,
+  "lpips-vgg_max": 0.5503404140472412,
+  "num_frames": 8,
+  "frame_distances": [
+    0.5494621992111206,
+    0.542061984539032,
+    0.5429889559745789,
+    0.5491116046905518,
+    0.5317521691322327,
+    0.5445846319198608,
+    0.5429802536964417,
+    0.5503404140472412
+  ]
+}

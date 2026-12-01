@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:47:30",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp39.swinir.mkv",
+  "high quality vs low quality": 0.6741981499218878,
+  "good content vs bad content": 0.6788846686905098,
+  "organized composition vs chaotic composition": 0.428476593543853,
+  "vibrant color vs faded color": 0.7229182970445545,
+  "contrastive lighting vs gloomy lighting": 0.6938651916336499,
+  "consistent trajectory vs incoherent trajectory": 0.8005663365184548,
+  "good aesthetics vs bad aesthetics": 0.6729706240687188,
+  "sharp vs fuzzy": 0.796375982123197,
+  "in-focus vs out-of-focus": 0.7264895273879236,
+  "noiseless vs noisy": 0.7996015491044899,
+  "clear-motion vs blurry-motion": 0.3645129589321332,
+  "stable vs shaky": 0.9487117346146448,
+  "well-exposed vs poorly-exposed": 0.8068178842266918,
+  "original vs compressed": 0.7692550715595216,
+  "fluent vs choppy": 0.7677132546488478,
+  "clear vs severely degraded": 0.6623733235288162,
+  "overall_score": 0.7071081967217435
+}

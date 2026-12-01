@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-06-16 00:58:57",
+  "distorted": "c06_laundromat-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "frame_numbers": [
+    6,
+    18,
+    30,
+    42,
+    54,
+    66,
+    78,
+    90
+  ],
+  "reference": "c06_laundromat-blender_24fps.mkv",
+  "metric": "dists",
+  "mean_score": -8.940696716308594e-08,
+  "min_score": -2.384185791015625e-07,
+  "max_score": 0.0,
+  "frame_scores": {
+    "6": -1.1920928955078125e-07,
+    "18": 0.0,
+    "30": 0.0,
+    "42": -1.1920928955078125e-07,
+    "54": 0.0,
+    "66": -2.384185791015625e-07,
+    "78": -1.1920928955078125e-07,
+    "90": -1.1920928955078125e-07
+  },
+  "stride": 12
+}

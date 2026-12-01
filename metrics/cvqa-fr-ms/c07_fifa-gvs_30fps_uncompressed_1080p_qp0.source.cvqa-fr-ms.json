@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:08:33",
+  "distorted": "c07_fifa-gvs_30fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 4.6732695565932145
+}

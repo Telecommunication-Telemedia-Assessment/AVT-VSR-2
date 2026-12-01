@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:04:54",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp20.seedvr2.mkv",
+  "reference": "c01_detective-netflix_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.19062219001352787,
+  "lpips-alex_min": 0.18386982381343842,
+  "lpips-alex_max": 0.19649386405944824,
+  "num_frames": 8,
+  "frame_distances": [
+    0.19574250280857086,
+    0.19649386405944824,
+    0.19098684191703796,
+    0.19376619160175323,
+    0.1840502768754959,
+    0.18386982381343842,
+    0.19444338977336884,
+    0.1856246292591095
+  ]
+}

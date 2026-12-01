@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:11:40",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp39.dove.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 2.109442949295044
+}

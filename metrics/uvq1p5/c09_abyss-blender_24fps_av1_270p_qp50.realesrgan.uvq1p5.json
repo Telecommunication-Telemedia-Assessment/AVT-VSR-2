@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:35:36",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp50.realesrgan.mkv",
+  "uvq1p5_score": 4.247162342071533,
+  "per_frame_scores": [
+    4.247143268585205,
+    4.2221999168396,
+    4.233999252319336,
+    4.28530740737915
+  ],
+  "frame_indices": [
+    0,
+    24,
+    48,
+    72
+  ]
+}

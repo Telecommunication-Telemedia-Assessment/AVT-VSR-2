@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:43:10",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.realesrgan.mkv",
+  "high quality vs low quality": 0.7414430225220205,
+  "good content vs bad content": 0.6708748281556471,
+  "organized composition vs chaotic composition": 0.40505737595471,
+  "vibrant color vs faded color": 0.6330261010631173,
+  "contrastive lighting vs gloomy lighting": 0.6476009735265043,
+  "consistent trajectory vs incoherent trajectory": 0.8428576283567052,
+  "good aesthetics vs bad aesthetics": 0.669093451438626,
+  "sharp vs fuzzy": 0.8534046629836401,
+  "in-focus vs out-of-focus": 0.8146221625616147,
+  "noiseless vs noisy": 0.855754844908416,
+  "clear-motion vs blurry-motion": 0.4888424339770161,
+  "stable vs shaky": 0.9529273473453354,
+  "well-exposed vs poorly-exposed": 0.7742234864979316,
+  "original vs compressed": 0.8125759957446637,
+  "fluent vs choppy": 0.7836245935924312,
+  "clear vs severely degraded": 0.7537669294249938,
+  "overall_score": 0.7312309898783359
+}

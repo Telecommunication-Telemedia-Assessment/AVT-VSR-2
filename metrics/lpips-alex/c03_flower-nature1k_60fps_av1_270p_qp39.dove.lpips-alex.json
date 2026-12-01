@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:10:46",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp39.dove.mkv",
+  "reference": "c03_flower-nature1k_60fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.09782425500452518,
+  "lpips-alex_min": 0.09049814194440842,
+  "lpips-alex_max": 0.103690505027771,
+  "num_frames": 8,
+  "frame_distances": [
+    0.09353062510490417,
+    0.09049814194440842,
+    0.10070958733558655,
+    0.09575457125902176,
+    0.09964030981063843,
+    0.10172732174396515,
+    0.103690505027771,
+    0.097042977809906
+  ]
+}

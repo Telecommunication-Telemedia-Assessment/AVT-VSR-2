@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:47:35",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.seedvr2.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -35.30368349375,
+  "min_score": -41.10832297,
+  "max_score": -24.94366985,
+  "frame_scores": [
+    -40.31806902,
+    -35.02056561,
+    -31.09325787,
+    -34.30585775,
+    -41.10832297,
+    -24.94366985,
+    -37.88641311,
+    -37.75331177
+  ],
+  "fps": 2
+}

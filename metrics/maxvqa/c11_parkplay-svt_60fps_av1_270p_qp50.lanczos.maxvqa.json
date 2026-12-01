@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:24:16",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.lanczos.mkv",
+  "high quality vs low quality": 0.5750413997581678,
+  "good content vs bad content": 0.5799834193945542,
+  "organized composition vs chaotic composition": 0.3669106905162202,
+  "vibrant color vs faded color": 0.6766570468165198,
+  "contrastive lighting vs gloomy lighting": 0.6273009055155866,
+  "consistent trajectory vs incoherent trajectory": 0.7488094550874335,
+  "good aesthetics vs bad aesthetics": 0.5877963189087659,
+  "sharp vs fuzzy": 0.6946669425801104,
+  "in-focus vs out-of-focus": 0.6043277661965176,
+  "noiseless vs noisy": 0.7243594056771014,
+  "clear-motion vs blurry-motion": 0.24015496836716185,
+  "stable vs shaky": 0.9241750456090524,
+  "well-exposed vs poorly-exposed": 0.7238832842177599,
+  "original vs compressed": 0.6662485016365772,
+  "fluent vs choppy": 0.6817053979939451,
+  "clear vs severely degraded": 0.5255022813339455,
+  "overall_score": 0.6217201768505887
+}

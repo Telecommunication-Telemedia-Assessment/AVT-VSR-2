@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 02:09:44",
+  "distorted": "c10_fountain-netflix_60fps_uncompressed_1080p_qp0.source.mkv",
+  "high quality vs low quality": 0.5764465002019458,
+  "good content vs bad content": 0.5260285516766442,
+  "organized composition vs chaotic composition": 0.20147569151553643,
+  "vibrant color vs faded color": 0.754176195205607,
+  "contrastive lighting vs gloomy lighting": 0.6710818713987992,
+  "consistent trajectory vs incoherent trajectory": 0.6783829183804733,
+  "good aesthetics vs bad aesthetics": 0.5685895969471435,
+  "sharp vs fuzzy": 0.7466313828417215,
+  "in-focus vs out-of-focus": 0.6415728151671958,
+  "noiseless vs noisy": 0.7482381037505843,
+  "clear-motion vs blurry-motion": 0.26172836832666346,
+  "stable vs shaky": 0.9036739716157803,
+  "well-exposed vs poorly-exposed": 0.7704767807549185,
+  "original vs compressed": 0.7205869474539207,
+  "fluent vs choppy": 0.7817145971975951,
+  "clear vs severely degraded": 0.6019329273238658,
+  "overall_score": 0.6345460762348997
+}

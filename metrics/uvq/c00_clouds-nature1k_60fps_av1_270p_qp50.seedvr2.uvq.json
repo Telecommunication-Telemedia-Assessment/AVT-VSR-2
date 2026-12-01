@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 18:53:35",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp50.seedvr2.mkv",
+  "compression": 3.258159303665161,
+  "content": 3.27670955657959,
+  "distortion": 3.3852887630462645,
+  "compression_content": 3.528347682952881,
+  "compression_distortion": 3.157322549819946,
+  "content_distortion": 3.4142166137695313,
+  "compression_content_distortion": 3.1533217430114746,
+  "uvq_score": 3.1533217430114746
+}

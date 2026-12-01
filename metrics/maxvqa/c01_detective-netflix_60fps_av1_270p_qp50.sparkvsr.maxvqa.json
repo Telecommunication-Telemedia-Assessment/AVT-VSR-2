@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 22:16:04",
+  "distorted": "c01_detective-netflix_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "high quality vs low quality": 0.8153322006891361,
+  "good content vs bad content": 0.7780289398555944,
+  "organized composition vs chaotic composition": 0.5751152411516793,
+  "vibrant color vs faded color": 0.7979777204177528,
+  "contrastive lighting vs gloomy lighting": 0.7549318450962981,
+  "consistent trajectory vs incoherent trajectory": 0.8546460342425309,
+  "good aesthetics vs bad aesthetics": 0.7849691172215376,
+  "sharp vs fuzzy": 0.872980488412734,
+  "in-focus vs out-of-focus": 0.8307166433759178,
+  "noiseless vs noisy": 0.8637609079409547,
+  "clear-motion vs blurry-motion": 0.5545455994421383,
+  "stable vs shaky": 0.956961563890339,
+  "well-exposed vs poorly-exposed": 0.8604503024543956,
+  "original vs compressed": 0.8328226123799758,
+  "fluent vs choppy": 0.8017549426628185,
+  "clear vs severely degraded": 0.8051713562534761,
+  "overall_score": 0.7962603447179549
+}

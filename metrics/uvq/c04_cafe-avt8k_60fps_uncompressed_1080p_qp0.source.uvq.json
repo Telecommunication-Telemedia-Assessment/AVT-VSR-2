@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:38:13",
+  "distorted": "c04_cafe-avt8k_60fps_uncompressed_1080p_qp0.source.mkv",
+  "compression": 4.633026027679444,
+  "content": 4.034500455856323,
+  "distortion": 4.893524265289306,
+  "compression_content": 4.592362689971924,
+  "compression_distortion": 4.362168216705323,
+  "content_distortion": 4.351828098297119,
+  "compression_content_distortion": 4.135019969940186,
+  "uvq_score": 4.135019969940186
+}

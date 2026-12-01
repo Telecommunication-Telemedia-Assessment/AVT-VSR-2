@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:20:20",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp20.lanczos.mkv",
+  "high quality vs low quality": 0.611147068825843,
+  "good content vs bad content": 0.6528409175442365,
+  "organized composition vs chaotic composition": 0.3545501965332657,
+  "vibrant color vs faded color": 0.756918434742601,
+  "contrastive lighting vs gloomy lighting": 0.7026323747339245,
+  "consistent trajectory vs incoherent trajectory": 0.6523338726089093,
+  "good aesthetics vs bad aesthetics": 0.6468700374182669,
+  "sharp vs fuzzy": 0.7836051217095575,
+  "in-focus vs out-of-focus": 0.6292442013479532,
+  "noiseless vs noisy": 0.7940858024573638,
+  "clear-motion vs blurry-motion": 0.2376520801412864,
+  "stable vs shaky": 0.8794136180118358,
+  "well-exposed vs poorly-exposed": 0.7906378969123881,
+  "original vs compressed": 0.7494894744379542,
+  "fluent vs choppy": 0.5882267515466504,
+  "clear vs severely degraded": 0.5557406098580285,
+  "overall_score": 0.6490867786768791
+}

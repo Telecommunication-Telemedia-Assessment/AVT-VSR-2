@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:08:21",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp20.lanczos.mkv",
+  "compression": 3.753528118133545,
+  "content": 4.261717128753662,
+  "distortion": 2.8810786247253417,
+  "compression_content": 4.380655670166016,
+  "compression_distortion": 3.349693012237549,
+  "content_distortion": 3.8075311183929443,
+  "compression_content_distortion": 4.271510410308838,
+  "uvq_score": 4.271510410308838
+}

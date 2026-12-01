@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 21:28:11",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp50.dove.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "metric": "butteraugli",
+  "mean_score": 38.1448841095,
+  "min_score": 30.2580871582,
+  "max_score": 42.0332870483,
+  "frame_scores": [
+    39.1809844971,
+    41.2059364319,
+    41.9737815857,
+    30.2580871582,
+    33.3950233459,
+    37.7376441956,
+    39.3743286133,
+    42.0332870483
+  ],
+  "fps": 2
+}

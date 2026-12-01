@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:24:02",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp39.seedvr2.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.18635587207973003,
+  "lpips-alex_min": 0.16737982630729675,
+  "lpips-alex_max": 0.21871168911457062,
+  "num_frames": 8,
+  "frame_distances": [
+    0.21871168911457062,
+    0.19090966880321503,
+    0.1737097203731537,
+    0.17792552709579468,
+    0.1791205108165741,
+    0.16737982630729675,
+    0.18983693420886993,
+    0.19325309991836548
+  ]
+}

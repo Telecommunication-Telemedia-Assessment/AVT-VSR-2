@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:50:01",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp20.swinir.mkv",
+  "compression": 4.4974617004394535,
+  "content": 5.007351303100586,
+  "distortion": 4.781085872650147,
+  "compression_content": 4.948828125,
+  "compression_distortion": 4.795387077331543,
+  "content_distortion": 5.118348503112793,
+  "compression_content_distortion": 5.258747673034668,
+  "uvq_score": 5.258747673034668
+}

@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-15 21:37:39",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.seedvr2.mkv",
+  "high quality vs low quality": 0.7135856018276571,
+  "good content vs bad content": 0.7150918299499105,
+  "organized composition vs chaotic composition": 0.5371170416147855,
+  "vibrant color vs faded color": 0.7298166370827912,
+  "contrastive lighting vs gloomy lighting": 0.7009739411482638,
+  "consistent trajectory vs incoherent trajectory": 0.8244212491796838,
+  "good aesthetics vs bad aesthetics": 0.713338494450495,
+  "sharp vs fuzzy": 0.7899862264682435,
+  "in-focus vs out-of-focus": 0.7385743278733115,
+  "noiseless vs noisy": 0.791739330938431,
+  "clear-motion vs blurry-motion": 0.40223555752318896,
+  "stable vs shaky": 0.952628514283874,
+  "well-exposed vs poorly-exposed": 0.8275885912671999,
+  "original vs compressed": 0.7547783379369408,
+  "fluent vs choppy": 0.7778496937212771,
+  "clear vs severely degraded": 0.6765638022367365,
+  "overall_score": 0.7278930735939243
+}

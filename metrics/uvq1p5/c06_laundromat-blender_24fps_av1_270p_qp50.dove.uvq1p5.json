@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:21:19",
+  "distorted": "c06_laundromat-blender_24fps_av1_270p_qp50.dove.mkv",
+  "uvq1p5_score": 4.145876884460449,
+  "per_frame_scores": [
+    4.039422035217285,
+    4.038482666015625,
+    4.207200050354004,
+    4.298401832580566
+  ],
+  "frame_indices": [
+    0,
+    24,
+    48,
+    72
+  ]
+}

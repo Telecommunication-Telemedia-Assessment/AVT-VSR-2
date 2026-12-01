@@ -1,0 +1,20 @@
+{
+  "file": "c02_pumpkins-ntia_30fps_av1_270p_qp20.sparkvsr.mkv",
+  "name": "c02_pumpkins-ntia_30fps_av1_270p_qp20.sparkvsr",
+  "timestamp": "2026-06-15 16:03:13",
+  "width": 1920,
+  "height": 1080,
+  "framerate": 30.0,
+  "avg_framerate": 30.0,
+  "timebase": "1/1000",
+  "pixel_format": "yuv420p",
+  "bit_depth": 8.0,
+  "color_range": "tv",
+  "codec": "ffv1",
+  "codec_name": "FFmpeg video codec #1",
+  "encoder": "Lavc62.28.101 ffv1",
+  "format": "matroska,webm",
+  "filesize": 159962549,
+  "bitrate": 319925098,
+  "duration": 4.0
+}

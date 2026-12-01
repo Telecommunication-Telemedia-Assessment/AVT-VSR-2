@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:52:59",
+  "distorted": "c10_fountain-netflix_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "reference": "c10_fountain-netflix_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -26.67993898375,
+  "min_score": -30.20376686,
+  "max_score": -24.28799057,
+  "frame_scores": [
+    -24.64489176,
+    -24.28799057,
+    -27.3430675,
+    -26.94425078,
+    -24.36393886,
+    -25.71016637,
+    -29.94143917,
+    -30.20376686
+  ],
+  "fps": 2
+}

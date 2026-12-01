@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 20:29:48",
+  "distorted": "c11_parkplay-svt_60fps_av1_270p_qp39.dove.mkv",
+  "reference": "c11_parkplay-svt_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 2.907775835677897
+}

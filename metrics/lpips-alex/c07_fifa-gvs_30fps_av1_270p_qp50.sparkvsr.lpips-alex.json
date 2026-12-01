@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:22:30",
+  "distorted": "c07_fifa-gvs_30fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c07_fifa-gvs_30fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.2826465852558613,
+  "lpips-alex_min": 0.2581428587436676,
+  "lpips-alex_max": 0.30478435754776,
+  "num_frames": 8,
+  "frame_distances": [
+    0.2581428587436676,
+    0.2658434510231018,
+    0.2770470976829529,
+    0.3044539988040924,
+    0.30478435754776,
+    0.29013851284980774,
+    0.28081706166267395,
+    0.27994534373283386
+  ]
+}

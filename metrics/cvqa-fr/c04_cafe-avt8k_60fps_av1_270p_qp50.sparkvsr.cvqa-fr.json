@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:06:23",
+  "distorted": "c04_cafe-avt8k_60fps_av1_270p_qp50.sparkvsr.mkv",
+  "reference": "c04_cafe-avt8k_60fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 3.173187017440796
+}

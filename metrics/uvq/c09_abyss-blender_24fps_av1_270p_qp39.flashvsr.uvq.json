@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 20:20:32",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp39.flashvsr.mkv",
+  "compression": 4.557486057281494,
+  "content": 3.825919437408447,
+  "distortion": 4.306355667114258,
+  "compression_content": 4.350048828125,
+  "compression_distortion": 4.41739559173584,
+  "content_distortion": 4.252652359008789,
+  "compression_content_distortion": 4.286995220184326,
+  "uvq_score": 4.286995220184326
+}

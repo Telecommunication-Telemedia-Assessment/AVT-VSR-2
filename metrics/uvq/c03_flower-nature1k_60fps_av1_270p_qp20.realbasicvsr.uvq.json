@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-06-15 19:20:02",
+  "distorted": "c03_flower-nature1k_60fps_av1_270p_qp20.realbasicvsr.mkv",
+  "compression": 4.134873676300049,
+  "content": 3.650556802749634,
+  "distortion": 4.663733100891113,
+  "compression_content": 4.1662036895751955,
+  "compression_distortion": 4.6007648468017575,
+  "content_distortion": 4.6784592628479,
+  "compression_content_distortion": 4.74165563583374,
+  "uvq_score": 4.74165563583374
+}

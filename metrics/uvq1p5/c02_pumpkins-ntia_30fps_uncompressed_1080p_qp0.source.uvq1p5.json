@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-06-15 21:00:52",
+  "distorted": "c02_pumpkins-ntia_30fps_uncompressed_1080p_qp0.source.mkv",
+  "uvq1p5_score": 4.580848693847656,
+  "per_frame_scores": [
+    4.569698810577393,
+    4.567502975463867,
+    4.601487159729004,
+    4.584706783294678
+  ],
+  "frame_indices": [
+    0,
+    30,
+    60,
+    90
+  ]
+}

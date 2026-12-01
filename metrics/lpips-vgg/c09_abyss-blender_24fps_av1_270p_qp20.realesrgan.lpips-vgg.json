@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 07:15:18",
+  "distorted": "c09_abyss-blender_24fps_av1_270p_qp20.realesrgan.mkv",
+  "reference": "c09_abyss-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "vgg",
+  "fps": 2,
+  "lpips-vgg": 0.3056763857603073,
+  "lpips-vgg_min": 0.30247822403907776,
+  "lpips-vgg_max": 0.30904582142829895,
+  "num_frames": 8,
+  "frame_distances": [
+    0.30899113416671753,
+    0.3090057969093323,
+    0.30904582142829895,
+    0.30247822403907776,
+    0.30311325192451477,
+    0.3039574921131134,
+    0.30335575342178345,
+    0.30546361207962036
+  ]
+}

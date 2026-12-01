@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-06-16 01:33:05",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.seedvr2.mkv",
+  "high quality vs low quality": 0.6196386650240007,
+  "good content vs bad content": 0.6409424241818974,
+  "organized composition vs chaotic composition": 0.33137129723985015,
+  "vibrant color vs faded color": 0.7633315885710353,
+  "contrastive lighting vs gloomy lighting": 0.7016489762836098,
+  "consistent trajectory vs incoherent trajectory": 0.621504086865786,
+  "good aesthetics vs bad aesthetics": 0.6419446890982741,
+  "sharp vs fuzzy": 0.8069009643745978,
+  "in-focus vs out-of-focus": 0.6549913789075369,
+  "noiseless vs noisy": 0.8097277761519274,
+  "clear-motion vs blurry-motion": 0.2648745503534802,
+  "stable vs shaky": 0.8915480823078457,
+  "well-exposed vs poorly-exposed": 0.7976750126265743,
+  "original vs compressed": 0.7800598492599089,
+  "fluent vs choppy": 0.4776203346625376,
+  "clear vs severely degraded": 0.5714951080461288,
+  "overall_score": 0.6484546739971868
+}

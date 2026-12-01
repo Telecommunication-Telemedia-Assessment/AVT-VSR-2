@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-06-15 19:10:30",
+  "distorted": "c00_clouds-nature1k_60fps_av1_270p_qp20.sparkvsr.mkv",
+  "reference": "c00_clouds-nature1k_60fps.mkv",
+  "metric": "ssimulacra2",
+  "mean_score": -0.7588232987500001,
+  "min_score": -7.53907566,
+  "max_score": 10.1950022,
+  "frame_scores": [
+    -2.31786293,
+    -7.02075419,
+    2.81912781,
+    10.1950022,
+    1.02341095,
+    1.12719065,
+    -7.53907566,
+    -4.35762522
+  ],
+  "fps": 2
+}

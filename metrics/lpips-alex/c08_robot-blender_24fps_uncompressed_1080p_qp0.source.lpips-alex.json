@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-06-16 04:25:04",
+  "distorted": "c08_robot-blender_24fps_uncompressed_1080p_qp0.source.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "lpips_version": "0.1",
+  "device": "cpu",
+  "net": "alex",
+  "fps": 2,
+  "lpips-alex": 0.0,
+  "lpips-alex_min": 0.0,
+  "lpips-alex_max": 0.0,
+  "num_frames": 8,
+  "frame_distances": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

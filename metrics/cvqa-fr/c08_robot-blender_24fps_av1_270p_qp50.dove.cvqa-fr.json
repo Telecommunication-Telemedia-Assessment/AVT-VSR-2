@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:10:01",
+  "distorted": "c08_robot-blender_24fps_av1_270p_qp50.dove.mkv",
+  "reference": "c08_robot-blender_24fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": false,
+  "score": 2.973658561706543
+}

@@ -1,0 +1,8 @@
+{
+  "timestamp": "2026-06-15 19:32:05",
+  "distorted": "c02_pumpkins-ntia_30fps_av1_270p_qp39.sparkvsr.mkv",
+  "reference": "c02_pumpkins-ntia_30fps.mkv",
+  "model": "UGCVQA_FR",
+  "multiscale": true,
+  "score": 3.450946706215178
+}
